@@ -119,7 +119,7 @@ export function organizationSchema(locale: Locale = "en") {
         email: SITE.email,
         telephone: SITE.phoneDisplay,
         areaServed: ["US", "IT", "DE", "AT", "CH", "FR", "BE", "LU", "AE", "SA", "QA", "Worldwide"],
-        availableLanguage: ["English", "Italian", "German", "French", "Arabic"],
+        availableLanguage: ["English", "Italian", "German", "French"],
       },
     ],
     areaServed: [
