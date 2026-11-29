@@ -13,7 +13,7 @@ export const LOCALE_CONFIG: Record<Locale, {
   hreflang: string[];
 }> = {
   en: { htmlLang: "en-US", ogLocale: "en_US", dir: "ltr", hreflang: ["en-US", "en-GB"] },
-  it: { htmlLang: "it-IT", ogLocale: "it_IT", dir: "ltr", hreflang: ["it-IT"] },
+  it: { htmlLang: "it-IT", ogLocale: "it_IT", dir: "ltr", hreflang: ["it-IT", "it-CH"] },
   de: { htmlLang: "de-DE", ogLocale: "de_DE", dir: "ltr", hreflang: ["de-DE", "de-AT", "de-CH"] },
   fr: { htmlLang: "fr-FR", ogLocale: "fr_FR", dir: "ltr", hreflang: ["fr-FR", "fr-BE", "fr-CH", "fr-LU"] },
   ar: { htmlLang: "ar", ogLocale: "ar_AE", dir: "rtl", hreflang: ["ar-AE", "ar-SA", "ar-QA"] },

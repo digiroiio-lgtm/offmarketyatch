@@ -5,7 +5,7 @@
 | Locale | Target markets | hreflang |
 |---|---|---|
 | English | United States, United Kingdom, global default | en-US, en-GB, x-default |
-| Italian | Italy | it-IT |
+| Italian | Italy, Italian-speaking Switzerland | it-IT, it-CH |
 | German | Germany, Austria, German-speaking Switzerland | de-DE, de-AT, de-CH |
 | French | France, Belgium, French-speaking Switzerland, Luxembourg | fr-FR, fr-BE, fr-CH, fr-LU |
 | Arabic | Deferred to a later wave | Not published |
