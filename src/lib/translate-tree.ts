@@ -8,7 +8,7 @@ import { canonical, SITE } from "@/lib/site";
 const SKIP_KEYS = new Set([
   "href", "src", "slug", "path", "id", "key", "value", "type", "kind", "role",
   "name", "reference", "email", "phone", "price", "date", "dateTime",
-  "published", "updated", "timestamp", "query", "opportunities", "sources",
+  "published", "updated", "timestamp", "query", "options", "priceLabel", "opportunities", "sources",
   "related", "source", "country", "location", "className", "style", "target", "rel",
   "method", "action", "htmlFor", "tabIndex", "width", "height", "seed", "treatment",
   "image", "images", "onClick", "onChange", "dangerouslySetInnerHTML",
