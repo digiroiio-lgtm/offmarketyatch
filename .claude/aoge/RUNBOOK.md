@@ -14,7 +14,8 @@ end the run immediately with `SKIPPED (cadence gate)` — no further tool calls.
   If the branch does not exist yet: `git worktree add ../aoge-memory origin/main -B aoge-memory`
   and create the `seo-intelligence/` skeleton (see `seo-intelligence/README.md` on main, or create the folders from the spec).
 - You are explicitly authorised to push to exactly two kinds of branch: `aoge-memory` (only files under
-  `seo-intelligence/`) and `aoge/<task>-YYYYMMDD` implementation branches. Never push to `main`.
+  `seo-intelligence/`) and `aoge/<task>-YYYYMMDD` implementation branches. Never push directly to `main`;
+  `main` changes only by merging a low-risk PR (GOVERNANCE.md auto-merge policy) or its revert.
 
 ## 2. Lock
 - Read `../aoge-memory/seo-intelligence/lock.json`.
@@ -36,8 +37,11 @@ max three in parallel. The primary model keeps diagnosis, decisions, implementat
 ## 5. Implementation (only if the spec allows and evidence supports it)
 - Branch `aoge/<task>-YYYYMMDD` from `origin/main`. Keep the change scoped.
 - Run the build/lint/tests listed in the spec. If critical tests fail, do not open a "success" PR; report the failure.
-- Push and open a **draft** pull request. Body: evidence, expected impact, measurement window, tests run.
-- Never merge or deploy.
+- Split the work: low-risk fixes (GOVERNANCE.md definition) in one branch, everything else in another.
+- Low-risk branch: open a ready PR `AOGE auto-fix: …`, wait for checks, squash-merge, verify the production deployment
+  and the changed URLs; on failure open and merge a revert PR at once.
+- Other branch: open a **draft** PR. Body: evidence, expected impact, measurement window, tests run. Do not merge it.
+- Record every merge and revert in `technical/change-log.json` (or the task's history file) and in the report.
 
 ## 6. Write memory
 - Update the task's JSON files (keep schemas stable; append history rather than overwrite).

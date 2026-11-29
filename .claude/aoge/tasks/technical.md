@@ -35,7 +35,8 @@ HTML extractability, visibility of important content without JS, entity consiste
 Keep search-crawler permissions separate from AI-training-crawler permissions. Never expose private yacht records,
 buyer data, private API endpoints or internal commercial data (run `npm run audit:confidentiality`).
 
-## Automatic implementation (draft PR only)
+## Automatic implementation
+Low-risk fixes that meet the GOVERNANCE.md auto-merge policy are merged to main automatically; everything else is a draft PR.
 Allowed: broken internal links, incorrect metadata, invalid structured data, hreflang errors, sitemap generation errors,
 canonical conflicts, missing translation keys, accidental noindex where intended status is documented.
 Not allowed without approval: inventory, prices, availability, verification status, brokerage relationships, URL architecture.

@@ -45,7 +45,7 @@ combinations; GSC and buyer-demand evidence beat speculative volume.
 - Conversion: request rate, qualified rate, landing-page conversion, form completion, device, language/country, budget, timeline, broker progression; optimise Confidential Buyer Request, Private Yacht Details, Find My Yacht, Buyer Mandate, Brokerage Partner CTAs and trust/confidentiality messaging. No personal data in analytics.
 
 ## Implementation
-3–5 high-impact, evidence-backed changes per run (more only for critical issues), one draft PR per run. Don't re-touch pages
+3–5 high-impact, evidence-backed changes per run (more only for critical issues), one draft PR per run for content/conversion changes; any purely low-risk technical fix found on the way follows the GOVERNANCE.md auto-merge policy. Don't re-touch pages
 inside their 28–56-day measurement window (see `experiments.json`). No crawls (Technical owns them), no competitor research
 (Competitive owns it). No Opus escalation. Tests: lint, type-check, build, `npm run verify` where feasible.
 

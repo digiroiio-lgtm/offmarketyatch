@@ -33,11 +33,27 @@ The run protocol is in `.claude/aoge/RUNBOOK.md`; each task's spec is in `.claud
 - Always read the latest history, scorecards, experiments and backlog before analysis.
 
 ## Change governance
-- Low-risk technical fixes: implement with tests in a draft pull request.
+- Low-risk technical fixes (definition below): implement, test and auto-merge to main.
 - Content and conversion improvements: scoped draft pull requests.
 - Major architectural, commercial or business changes: GitHub issue / recommendation only, explicit owner approval required.
-- Never merge, deploy, send outreach or emails, buy links, or use the Google Indexing API for ordinary pages.
+- Never merge anything except low-risk fixes (and their reverts). Never send outreach or emails, buy links, or use the Google Indexing API for ordinary pages.
 - Never change real inventory, prices, availability, service capabilities, locations or confidential records.
+
+## Low-risk auto-merge policy (owner-approved)
+A change is **low-risk** only if ALL of these hold:
+- It fixes a confirmed defect in one of: broken internal links, missing/duplicate/over-length titles or meta descriptions,
+  Open Graph tags, invalid structured-data syntax or missing required properties, hreflang/x-default errors, canonical errors,
+  sitemap generation errors, missing translation keys, missing image alt text.
+- It does not touch: routes or URL structure, redirects, robots/noindex policy, middleware/proxy, next.config, vercel.json,
+  package dependencies, API routes, database, forms or lead flow, analytics/tracking, prices, inventory, availability,
+  service capabilities, locations, legal pages, or visible commercial claims.
+- At most 10 files and about 200 changed lines; every QA step in the task spec passes (build, lint, type-check, task scripts).
+
+Low-risk changes are **merged to main automatically**: open a ready (non-draft) PR titled `AOGE auto-fix: …`, wait for checks,
+squash-merge it with the GitHub tools, then confirm the production deployment succeeded (Vercel) and smoke-test the changed URLs.
+If the deployment fails or a changed URL breaks, immediately open and merge a revert PR and report it.
+Everything else (content, conversion, new pages, experiments, anything doubtful) stays a **draft PR** for owner review.
+When in doubt, it is not low-risk.
 
 ## Optimisation discipline
 - Do not change things just because a run started. Change only on credible evidence, commercial potential or a confirmed defect.
