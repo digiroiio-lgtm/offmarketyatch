@@ -29,6 +29,11 @@ Read `master-scorecard.json`, `shared-backlog.json`, the last entries of `execut
 every file in `seo-intelligence/<task>/`, and the latest report of each other task. Note open AOGE pull
 requests (GitHub) so you do not duplicate or conflict with them.
 
+## 3b. Search Console / GA4 data
+Scheduled sessions in this account cannot attach connectors. If GSC/GA4 connector tools are not available,
+use the newest `seo-intelligence/data-feed/gsc-ga4-YYYY-MM-DD.json` on `aoge-memory` (written weekly by the
+"AOGE - GSC/GA4 Data Feed" task). Report its date and limitations; never present it as live or complete data.
+
 ## 4. Work
 Execute the task spec. Run deterministic scripts (`npm run …`, `scripts/`) before AI analysis.
 Delegate collection and classification to the Haiku subagents in `.claude/agents/` — only those needed,
