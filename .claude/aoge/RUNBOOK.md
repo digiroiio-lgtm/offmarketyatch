@@ -30,9 +30,12 @@ every file in `seo-intelligence/<task>/`, and the latest report of each other ta
 requests (GitHub) so you do not duplicate or conflict with them.
 
 ## 3b. Search Console / GA4 data
-Scheduled sessions in this account cannot attach connectors. If GSC/GA4 connector tools are not available,
-use the newest `seo-intelligence/data-feed/gsc-ga4-YYYY-MM-DD.json` on `aoge-memory` (written weekly by the
-"AOGE - GSC/GA4 Data Feed" task). Report its date and limitations; never present it as live or complete data.
+Live data comes from the project MCP servers in `.mcp.json`: `gsc` (tools `mcp__gsc__*`: list_sites, search_analytics,
+query_performance, page_performance, compare_periods, diagnose_gsc_access) and `ga4` (tools `mcp__ga4__*`: list_properties,
+run_report, run_realtime_report, get_property_details, diagnose_ga4_access). Their URLs come from the environment variables
+`GSC_MCP_URL` / `GA4_MCP_URL` set on this cloud environment — never write the URLs into the repository (the servers have no auth).
+If these tools are missing or fail, run the `diagnose_*` tool if available, report the blocker, and fall back to the newest
+`seo-intelligence/data-feed/gsc-ga4-YYYY-MM-DD.json` on `aoge-memory`, stating its date and limitations.
 
 ## 4. Work
 Execute the task spec. Run deterministic scripts (`npm run …`, `scripts/`) before AI analysis.
