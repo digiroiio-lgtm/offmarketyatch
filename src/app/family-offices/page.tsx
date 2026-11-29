@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
 
+import AnswerBlock from "@/components/AnswerBlock";
 import Breadcrumb from "@/components/Breadcrumb";
 import FAQSection from "@/components/FAQSection";
 import FinalCTA from "@/components/FinalCTA";
+import KeyTakeaway from "@/components/KeyTakeaway";
 import PageHero from "@/components/PageHero";
 import SchemaOrg from "@/components/SchemaOrg";
 import PrivateAccessForm from "@/components/forms/PrivateAccessForm";
@@ -36,7 +38,20 @@ const FAQS = [
     answer:
       "We coordinate with maritime counsel and tax advisors who do. Vessels above roughly $10 million are commonly held in a special purpose company, and transactions are frequently structured as share sales, which changes the diligence materially.",
   },
+  {
+    question: "How long does an off-market acquisition search take?",
+    answer:
+      "It depends on how narrow the brief is and how many owners are willing to engage. A focused search typically needs several weeks to build and approach the target universe, and closing then follows the normal sequence of offer, survey, sea trial and completion. We give a realistic timeline once the brief is defined, not before.",
+  },
+  {
+    question: "How is confidentiality protected on both sides?",
+    answer:
+      "Vessels are described in masked form first, and identities are released only to parties who qualify and agree to appropriate terms, typically under a non-disclosure agreement. The principal can remain unnamed through search and initial negotiation.",
+  },
 ];
+
+const KEY_TAKEAWAY =
+  "Family offices acquire yachts off-market by treating the purchase like a private company acquisition: a written brief, a target list of every suitable vessel whether or not it is for sale, discreet representative-led approaches to owners, structured diligence, and closing through counsel, often via a special purpose company.";
 
 export default function FamilyOfficesPage() {
   return (
@@ -58,6 +73,11 @@ export default function FamilyOfficesPage() {
       />
 
       <section className="section">
+        <div className="container-prose">
+          <div className="mb-10">
+            <KeyTakeaway text={KEY_TAKEAWAY} />
+          </div>
+        </div>
         <div className="container-prose prose-editorial">
           <p>
             A yacht purchase above ten million dollars has more in common with a private company
@@ -104,6 +124,24 @@ export default function FamilyOfficesPage() {
             published. Any valuation is a triangulation, and we will show you the working rather
             than present a number as settled fact.
           </p>
+        </div>
+      </section>
+
+      <section className="section-tight">
+        <div className="container-site">
+          <h2 className="display mb-10 text-[30px] text-ink sm:text-[36px]">Direct answers</h2>
+          <div className="grid gap-9 lg:grid-cols-2">
+            <AnswerBlock
+              as="h3"
+              question="How do family offices buy a yacht off-market?"
+              answer="By defining a brief, mapping every vessel worldwide that fits it, and approaching owners discreetly through a representative, whether or not the yacht is for sale. Serious engagements then go through independent survey, class and flag checks and, on a share sale, diligence on the owning company."
+            />
+            <AnswerBlock
+              as="h3"
+              question="Why use an off-market search rather than public listings?"
+              answer="Because the right vessel is often not listed. A targeted approach reaches owners who would sell to a qualified buyer but will not advertise, and it avoids the price anchoring of long-listed yachts. Public listings remain the right place to build comparables."
+            />
+          </div>
         </div>
       </section>
 

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 
-import { SITE, canonical } from "@/lib/site";
+import { SAME_AS, SITE, canonical } from "@/lib/site";
 import type { PublicOpportunity } from "@/lib/types";
 
 /**
@@ -76,6 +76,7 @@ export function organizationSchema() {
     logo: { "@type": "ImageObject", url: `${SITE.url}/logo.png` },
     image: `${SITE.url}/og-default.jpg`,
     description: SITE.description,
+    ...(SAME_AS.length ? { sameAs: SAME_AS } : {}),
     email: SITE.email,
     telephone: SITE.phoneDisplay,
     contactPoint: [
