@@ -1,0 +1,295 @@
+{
+ "collected_at": "2026-11-29",
+ "collected_by": "AOGE data feed (session with GSC/GA4 connectors)",
+ "period_current": "2026-11-01..2026-11-28",
+ "period_previous": "2026-10-04..2026-10-31",
+ "limitations": [
+  "GSC rows are row-limited (top 60 pages / 15 countries per period, ordered by clicks then URL) — not complete totals",
+  "Last 2-3 days of GSC data may be preliminary",
+  "GA4 default range 28daysAgo..yesterday"
+ ],
+ "site": "sc-domain:offmarketyacht.com",
+ "ga4_property": "558372243",
+ "gsc_pages_current": [
+  [
+   "/",
+   9,
+   494,
+   40.2
+  ],
+  [
+   "/private-market-intelligence/how-to-buy-a-10-million-dollar-yacht",
+   2,
+   515,
+   14.7
+  ],
+  [
+   "/yachts-for-sale-under-10-million",
+   2,
+   92,
+   15.3
+  ],
+  [
+   "/explorer-yachts-for-sale",
+   1,
+   65,
+   79.9
+  ],
+  [
+   "/off-market-yachts-usa",
+   1,
+   22,
+   54.8
+  ],
+  [
+   "/superyachts-for-sale",
+   1,
+   353,
+   49.3
+  ],
+  [
+   "/yachts-for-sale-80-100-feet",
+   1,
+   436,
+   52.4
+  ],
+  [
+   "/yachts-for-sale-fort-lauderdale",
+   1,
+   130,
+   58.2
+  ],
+  [
+   "/luxury-yachts-for-sale",
+   0,
+   1057,
+   67.6
+  ],
+  [
+   "/mega-yachts-for-sale",
+   0,
+   442,
+   52.8
+  ],
+  [
+   "/private-market-intelligence/what-is-an-off-market-yacht",
+   0,
+   99,
+   5.9
+  ],
+  [
+   "/feadship-yachts-for-sale",
+   0,
+   78,
+   55.8
+  ],
+  [
+   "/superyachts-for-sale-florida",
+   0,
+   69,
+   61.1
+  ],
+  [
+   "/private-yachts-for-sale",
+   0,
+   59,
+   47.5
+  ],
+  [
+   "/superyachts-for-sale-over-25-million",
+   0,
+   47,
+   10.7
+  ],
+  [
+   "/off-market-yachts-for-sale",
+   0,
+   41,
+   23.3
+  ],
+  [
+   "/yacht-shows",
+   0,
+   37,
+   26.2
+  ],
+  [
+   "/yachts-for-sale",
+   0,
+   37,
+   35.9
+  ],
+  [
+   "/private-market-intelligence/how-long-does-it-take-to-buy-a-yacht",
+   0,
+   29,
+   11.3
+  ],
+  [
+   "/private-market-intelligence",
+   0,
+   26,
+   41.1
+  ],
+  [
+   "/private-market-intelligence/yacht-purchase-process-united-states",
+   0,
+   24,
+   40.2
+  ]
+ ],
+ "gsc_pages_columns": [
+  "path",
+  "clicks",
+  "impressions",
+  "avg_position"
+ ],
+ "gsc_pages_previous_notable": [
+  [
+   "/",
+   11,
+   321,
+   40.5
+  ],
+  [
+   "/private-market-intelligence/how-to-buy-a-10-million-dollar-yacht",
+   0,
+   219,
+   13.5
+  ],
+  [
+   "/private-market-intelligence/how-much-does-a-superyacht-cost",
+   0,
+   161,
+   74.7
+  ],
+  [
+   "/yachts-for-sale-100-130-feet",
+   0,
+   95,
+   42.2
+  ],
+  [
+   "/luxury-yachts-for-sale",
+   0,
+   87,
+   73.0
+  ],
+  [
+   "/yachts-for-sale-san-diego",
+   0,
+   83,
+   45.7
+  ],
+  [
+   "/yachts-for-sale-under-10-million",
+   0,
+   72,
+   24.5
+  ]
+ ],
+ "gsc_countries_current": [
+  [
+   "usa",
+   4,
+   4590,
+   48.4
+  ],
+  [
+   "gbr",
+   1,
+   703,
+   51.3
+  ],
+  [
+   "fra",
+   1,
+   375,
+   61.6
+  ],
+  [
+   "ita",
+   2,
+   60,
+   70.4
+  ],
+  [
+   "can",
+   1,
+   53,
+   25.1
+  ]
+ ],
+ "gsc_countries_previous": [
+  [
+   "usa",
+   3,
+   894,
+   46.9
+  ],
+  [
+   "fra",
+   1,
+   35,
+   53.2
+  ]
+ ],
+ "gsc_top_query_note": "'off market yachts for sale': 1 click / 28 impr / pos 13.9 (prev 2 / 14 / 19.4); '10 million dollar yachts' 43 impr pos 15.6 in previous period",
+ "ga4_channels_28d": {
+  "Organic Search": {
+   "sessions": 45,
+   "engaged": 28,
+   "keyEvents": 0
+  },
+  "Direct": {
+   "sessions": 36,
+   "engaged": 7,
+   "keyEvents": 0
+  },
+  "AI Assistant": {
+   "sessions": 24,
+   "engaged": 9,
+   "keyEvents": 0
+  },
+  "Organic Social": {
+   "sessions": 2,
+   "engaged": 1,
+   "keyEvents": 0
+  }
+ },
+ "ga4_top_landing_28d": [
+  [
+   "/",
+   55
+  ],
+  [
+   "/off-market-yachts",
+   4
+  ],
+  [
+   "/explorer-yachts-for-sale",
+   3
+  ],
+  [
+   "/luxury-yachts-for-sale",
+   3
+  ],
+  [
+   "/off-market-yachts/omy-1164",
+   3
+  ],
+  [
+   "/superyachts-for-sale",
+   3
+  ],
+  [
+   "/yachts-for-sale-under-10-million",
+   3
+  ]
+ ],
+ "flags": [
+  "GA4 keyEvents = 0 on all channels: buyer-request conversions are not tracked as key events — conversion measurement gap (high priority for Growth task)",
+  "Impressions grew strongly (USA 894 -> 4590) while clicks stay flat: many commercial pages rank at position 40-70",
+  "AI Assistant channel already 24 sessions/28d (~22% of traffic)"
+ ]
+}
