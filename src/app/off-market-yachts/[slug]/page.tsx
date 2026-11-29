@@ -12,7 +12,7 @@ import OpportunityVisual from "@/components/OpportunityVisual";
 import SampleInventoryNotice from "@/components/SampleInventoryNotice";
 import SchemaOrg from "@/components/SchemaOrg";
 import ListingInquiryForm from "@/components/forms/ListingInquiryForm";
-import { relativeDayLabel } from "@/lib/format";
+import { compactUsd, relativeDayLabel } from "@/lib/format";
 import {
   getAllOpportunitySlugs,
   getOpportunityBySlug,
@@ -30,9 +30,53 @@ import type { PublicOpportunity } from "@/lib/types";
  * platform's actual disclosure process; keep them in step with the listing
  * inquiry form and the confidentiality guide.
  */
+/**
+ * Questions answered from this listing's own published fields — length band,
+ * class, capacity, cruising area and price band — so each page carries
+ * answers no other page has. Nothing here reads a withheld value, and none of
+ * it suggests that a potential opportunity is for sale.
+ */
+function listingSpecificFaqs(opportunity: PublicOpportunity): FAQ[] {
+  const kind = opportunity.type.toLowerCase();
+  const faqs: FAQ[] = [];
+
+  // Running cost from the published price band, on the common rule of thumb.
+  if (opportunity.priceMin !== null && opportunity.priceMax !== null) {
+    const low = compactUsd(opportunity.priceMin * 0.1);
+    const high = compactUsd(opportunity.priceMax * 0.1);
+    faqs.push({
+      question: `What does a ${opportunity.lengthDisplay} ${kind} like this cost to run?`,
+      answer: `On the common rule of thumb of about ten percent of value a year, a yacht in the ${opportunity.priceLabel} range costs roughly ${low}–${high} a year to run. ${
+        (opportunity.crew ?? 0) > 2
+          ? "Crew is usually the largest line, ahead of dockage, insurance, maintenance and a refit reserve."
+          : "With little or no permanent crew, dockage, insurance and maintenance are usually the largest lines."
+      } Actual costs move with usage, crew size and flag.`,
+    });
+  }
+
+  if (opportunity.guests !== null && opportunity.cabins !== null && opportunity.crew !== null) {
+    faqs.push({
+      question: `How many guests and crew does this ${kind} take?`,
+      answer: `It accommodates ${opportunity.guests} guests in ${opportunity.cabins} cabins, with a crew of ${opportunity.crew}. ${
+        opportunity.crew <= 2
+          ? "At this size many owners run the yacht themselves, with a freelance captain for longer passages."
+          : "At this size a permanent professional crew is standard, so crew payroll and rotation are part of ownership from day one."
+      }`,
+    });
+  }
+
+  faqs.push({
+    question: `Where is this ${kind} based?`,
+    answer: `Its published cruising area is ${opportunity.locationPublic}. The exact position is withheld and shared only once a request has been qualified.`,
+  });
+
+  return faqs;
+}
+
 function profileFaqs(opportunity: PublicOpportunity): FAQ[] {
   const isPotential = opportunity.availabilityType === "POTENTIAL OPPORTUNITY";
   const faqs: FAQ[] = [
+    ...listingSpecificFaqs(opportunity),
     {
       question: "When can I receive the yacht\u2019s identity and full specifications?",
       answer: isPotential
