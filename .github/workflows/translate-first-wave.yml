@@ -44,6 +44,24 @@ jobs:
             echo "Translation jobs were not started because the repository secret is missing." >> "$GITHUB_STEP_SUMMARY"
           fi
 
+
+  pipeline-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Validate translation scripts
+        run: |
+          node --check scripts/translate-content.mjs
+          node --check scripts/merge-translation-catalog.mjs
+          node --check scripts/translation-qa.mjs
+      - name: Lint application and translation code
+        run: npm run lint
+
   translate:
     needs: preflight
     if: needs.preflight.outputs.ready == 'true'
@@ -73,7 +91,7 @@ jobs:
           retention-days: 2
 
   merge-and-qa:
-    needs: [preflight, translate]
+    needs: [preflight, translate, pipeline-check]
     if: needs.preflight.outputs.ready == 'true'
     runs-on: ubuntu-latest
     steps:
