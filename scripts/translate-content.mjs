@@ -116,6 +116,35 @@ function restoreGlossaryTerms(translated, replacements) {
   return decodeEntities(result);
 }
 
+function isInsideOptionsArray(node, source, fileName) {
+  const isPublicFormFile = fileName.includes(path.sep + "components" + path.sep + "forms" + path.sep);
+  if (!isPublicFormFile) return false;
+  let current = node.parent;
+  while (current && current !== source) {
+    if (
+      ts.isVariableDeclaration(current) &&
+      ts.isIdentifier(current.name) &&
+      /^[A-Z][A-Z0-9_]*$/.test(current.name.text)
+    ) return true;
+    current = current.parent;
+  }
+  return false;
+}
+
+function isLeadValidationMessage(node, source) {
+  let current = node.parent;
+  while (current && current !== source) {
+    if (
+      ts.isNewExpression(current) &&
+      ts.isIdentifier(current.expression) &&
+      current.expression.text === "LeadValidationError" &&
+      current.arguments?.[0] === node
+    ) return true;
+    current = current.parent;
+  }
+  return false;
+}
+
 function collectStrings(fileName, sourceText, output) {
   const source = ts.createSourceFile(fileName, sourceText, ts.ScriptTarget.Latest, true);
   function visit(node, activeKey = "") {
@@ -131,7 +160,8 @@ function collectStrings(fileName, sourceText, output) {
       if (text.length > 1) output.add(text);
     } else if (ts.isStringLiteral(node) || ts.isNoSubstitutionTemplateLiteral(node)) {
       const text = node.text.replace(/\s+/g, " ").trim();
-      const translatable = TRANSLATABLE_KEYS.has(key) || isInsideTranslateCall(node, source);
+      const inFormOptions = isInsideOptionsArray(node, source, fileName) && !/^[a-z0-9]+(?:-[a-z0-9]+)+$/.test(text);
+      const translatable = TRANSLATABLE_KEYS.has(key) || isInsideTranslateCall(node, source) || inFormOptions || isLeadValidationMessage(node, source);
       if (
         translatable &&
         text.length > 1 &&

@@ -21,7 +21,7 @@ German and French regional variants share one language edition initially. Create
 - The root layout sets the correct document language for each active locale.
 - The server translation tree translates page copy and display props without changing identifiers, query values, confidential inventory records or external URLs.
 - localizedPageMetadata emits localized canonical URLs, Open Graph metadata and reciprocal hreflang alternates.
-- Sitemap entries and hreflang alternates are emitted only for locales with a generated translation catalog.
+- Sitemap entries and hreflang alternates are emitted only for locales with a complete catalog and approved native-language review.
 - Organization structured data lists the first-wave service markets and available languages.
 
 ## Generate the complete translation catalog

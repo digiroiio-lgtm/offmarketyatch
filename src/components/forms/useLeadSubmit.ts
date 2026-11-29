@@ -3,6 +3,8 @@
 import { useState } from "react";
 
 import { getAttribution } from "@/lib/analytics";
+import { useLocale } from "@/components/LocaleProvider";
+import { t } from "@/lib/i18n";
 
 export interface LeadSubmission {
   kind: "private-access" | "listing-inquiry" | "private-search" | "sell-side" | "broker-submission";
@@ -25,6 +27,7 @@ export interface LeadSubmission {
  * timestamp attached automatically, so no funnel has to remember to do it.
  */
 export function useLeadSubmit() {
+  const locale = useLocale();
   const [status, setStatus] = useState<"idle" | "sending" | "done" | "error">("idle");
   const [error, setError] = useState<string | null>(null);
 
@@ -45,7 +48,7 @@ export function useLeadSubmit() {
       const result = (await response.json()) as { ok: boolean; error?: string };
 
       if (!response.ok || !result.ok) {
-        setError(result.error ?? "Something went wrong. Please try again.");
+        setError(t(locale, result.error ?? "Something went wrong. Please try again."));
         setStatus("error");
         return false;
       }
@@ -53,7 +56,7 @@ export function useLeadSubmit() {
       return true;
     } catch {
       setError(
-        "We could not reach the server. Please check your connection and try again."
+        t(locale, "We could not reach the server. Please check your connection and try again.")
       );
       setStatus("error");
       return false;
