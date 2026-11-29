@@ -33,6 +33,11 @@ function unauthorized(message: string): NextResponse {
 
 export function proxy(request: NextRequest) {
   const segments = request.nextUrl.pathname.split("/").filter(Boolean);
+  if (segments[0] === "ar") {
+    const redirectUrl = request.nextUrl.clone();
+    redirectUrl.pathname = "/" + segments.slice(1).join("/");
+    return NextResponse.redirect(redirectUrl, 307);
+  }
   const localePrefix = segments[0] && isLocale(segments[0]) ? segments.shift() : null;
   const normalizedPath = "/" + segments.join("/");
 

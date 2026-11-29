@@ -9,7 +9,6 @@ const OPTIONS: { value: Locale; label: string }[] = [
   { value: "it", label: "Italiano" },
   { value: "de", label: "Deutsch" },
   { value: "fr", label: "Français" },
-  { value: "ar", label: "العربية" },
 ];
 
 export default function LanguageSwitcher() {

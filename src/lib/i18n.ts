@@ -1,5 +1,6 @@
 import { canonical } from "@/lib/site";
 import { GENERATED_TRANSLATIONS } from "@/i18n/catalog.generated";
+import { TRANSLATION_REVIEW_STATUS } from "@/i18n/review-status";
 
 export const SUPPORTED_LOCALES = ["it", "de", "fr", "ar"] as const;
 export type SupportedLocale = (typeof SUPPORTED_LOCALES)[number];
@@ -487,7 +488,7 @@ export function localizedPath(locale: Locale, path: string): string {
 }
 
 export function isLocaleReady(locale: Locale): boolean {
-  return locale === "en" || Object.keys(GENERATED_TRANSLATIONS[locale] ?? {}).length > 0;
+  return locale === "en" || (TRANSLATION_REVIEW_STATUS[locale] === "approved" && Object.keys(GENERATED_TRANSLATIONS[locale] ?? {}).length > 0);
 }
 
 export function languageAlternates(path: string): Record<string, string> {
