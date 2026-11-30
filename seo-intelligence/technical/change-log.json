@@ -1,0 +1,15 @@
+{
+  "changes": [
+    {
+      "date": "2026-11-30",
+      "pr": 26,
+      "title": "AOGE auto-fix: add og:image to /partners/mox-yacht",
+      "merge_sha": "c00542a4bb701797abe59fa3e671ddbe4bad3a2a",
+      "files": 1,
+      "lines": 1,
+      "deploy": "success",
+      "smoke": "/, /partners/mox-yacht (og:image present), /sitemap.xml, /robots.txt all 200",
+      "revert": null
+    }
+  ]
+}

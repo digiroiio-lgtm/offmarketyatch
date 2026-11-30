@@ -1,0 +1,14 @@
+{
+  "runs": [
+    {
+      "date": "2026-11-30",
+      "score": 94,
+      "previous": null,
+      "scope": "first run: full local crawl of 122 sitemap URLs + lint/tsc/build/confidentiality",
+      "deductions": {
+        "metadata": -6
+      },
+      "notes": "performance/CWV not measured (no field data connector); GSC sitemap status/URL Inspection not available via current gsc tools"
+    }
+  ]
+}

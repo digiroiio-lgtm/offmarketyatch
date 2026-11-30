@@ -1,0 +1,19 @@
+{
+  "audited_commit": "8d97a85 (+ c00542a merge of PR #26)",
+  "audited_at": "2026-11-30",
+  "urls_in_sitemap": 122,
+  "sitemaps": [
+    "pages",
+    "listings",
+    "intelligence"
+  ],
+  "active_languages": [
+    "en"
+  ],
+  "locales_noindex_pending": [
+    "it",
+    "de",
+    "fr"
+  ],
+  "method": "local next start crawl of all sitemap URLs (status, title, meta, canonical, h1, og, JSON-LD parse, img alt, internal links)"
+}

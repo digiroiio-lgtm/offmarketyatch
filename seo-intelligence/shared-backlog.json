@@ -1,1 +1,16 @@
-{"items":[],"updated_at":null}
+{
+  "items": [
+    {
+      "id": "tech-001",
+      "source_task": "technical",
+      "title": "Shorten ~70 over-length page titles (refresh stale PR #16)",
+      "evidence": "local crawl 2026-11-30: titles 66-96 chars",
+      "impact": "medium",
+      "confidence": "high",
+      "effort": "medium",
+      "risk": "low",
+      "status": "open"
+    }
+  ],
+  "updated_at": null
+}

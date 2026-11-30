@@ -1,1 +1,20 @@
-{"runs":[]}
+{
+  "runs": [
+    {
+      "date": "2026-11-30",
+      "task": "technical",
+      "model": "sonnet",
+      "subagents": [],
+      "data_sources": [
+        "local build+crawl",
+        "GitHub",
+        "Vercel status",
+        "GSC list_sites"
+      ],
+      "outcome": "score 94; 1 auto-merged fix",
+      "prs": [
+        "https://github.com/digiroiio-lgtm/offmarketyatch/pull/26"
+      ]
+    }
+  ]
+}
