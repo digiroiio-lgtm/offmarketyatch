@@ -14,6 +14,7 @@ import {
   mergeSources,
   type SourceNotes,
 } from "@/data/sources";
+import type { OpportunityQuery } from "@/lib/opportunities";
 import type { ContentTable } from "@/lib/types";
 
 export interface ArticleSection {
@@ -50,6 +51,19 @@ export interface Article {
   inventoryLinks: { href: string; label: string }[];
   /** References and caveats for tax, duty or contract claims in this article. */
   sources?: SourceNotes;
+  /**
+   * Live profiles in the budget the article is about, shown under the short
+   * answers with their current count — gives a searcher a reason to click on.
+   */
+  inventoryPreview?: {
+    heading: string;
+    query: OpportunityQuery;
+    /** Order the cards by how close their published price range is to this. */
+    nearPrice?: number;
+    limit: number;
+    href: string;
+    label: string;
+  };
 }
 
 export const ARTICLES: Article[] = [
@@ -479,6 +493,8 @@ export const ARTICLES: Article[] = [
     readingMinutes: 8,
     published: "2026-06-30",
     updated: "2026-09-03",
+    keyTakeaway:
+      "Buying a yacht privately means defining specific acquisition criteria, engaging a representative with genuine owner relationships, reviewing masked opportunities, making an offer subject to survey and sea trial, completing diligence, and closing through an escrow agent with maritime counsel on both sides. Confidentiality affects the search, not the contract.",
     intro: [
       "A private purchase differs from a public one in how the yacht is found, not in how it is bought. The contractual machinery is identical. What changes is everything that happens before the offer.",
     ],
@@ -594,6 +610,8 @@ export const ARTICLES: Article[] = [
     readingMinutes: 7,
     published: "2026-07-07",
     updated: "2026-09-04",
+    keyTakeaway:
+      "To buy a yacht in Florida, survey it in Fort Lauderdale, Miami or Palm Beach, and close in Florida, where total sales tax on a vessel is capped at $18,000 according to the Florida Department of Revenue. Listed inventory peaks around the Fort Lauderdale show in late October and in spring; off-market opportunity is less seasonal.",
     intro: [
       "More large yachts change hands in Florida than anywhere else in the United States, and the reasons are structural rather than accidental. Understanding them makes the process substantially easier.",
     ],
@@ -791,6 +809,8 @@ export const ARTICLES: Article[] = [
     readingMinutes: 6,
     published: "2026-07-21",
     updated: "2026-08-31",
+    keyTakeaway:
+      "Fort Lauderdale's reputation rests on infrastructure density: more than three hundred miles of navigable inland waterways, the largest concentration of yacht refit and repair capacity in the Western Hemisphere, and the Fort Lauderdale International Boat Show, the largest in-water show anywhere. Buyers can survey, haul and get a second engineering opinion in a single day.",
     intro: [
       "Fort Lauderdale earns its reputation on infrastructure. For a buyer, that infrastructure translates into practical advantages that are worth planning around.",
     ],
@@ -884,6 +904,8 @@ export const ARTICLES: Article[] = [
     readingMinutes: 5,
     published: "2026-07-28",
     updated: "2026-08-27",
+    keyTakeaway:
+      "Miami's inventory is weighted toward sport yachts, express cruisers and performance flybridge vessels, between roughly 60–120 ft. That reflects an owner base that runs boats often for day use and Bahamas trips, so buyers should expect more hours than a seasonal market produces. Check hours against the service schedule.",
     intro: [
       "Miami is not a smaller Fort Lauderdale. It is a different market with a different vessel profile, and the diligence emphasis shifts accordingly.",
     ],
@@ -1306,6 +1328,14 @@ export const ARTICLES: Article[] = [
       { href: "/yachts-for-sale-100-130-feet", label: "100–130 ft opportunities" },
       { href: "/request-private-access", label: "Register your criteria" },
     ],
+    inventoryPreview: {
+      heading: "Current profiles around $10 million",
+      query: { priceBands: ["5m-10m", "10m-25m"] },
+      nearPrice: 10_000_000,
+      limit: 6,
+      href: "/yachts-for-sale-under-10-million",
+      label: "All yachts under $10M",
+    },
   },
 
   {
@@ -1543,6 +1573,8 @@ export const ARTICLES: Article[] = [
     readingMinutes: 6,
     published: "2026-09-02",
     updated: "2026-09-06",
+    keyTakeaway:
+      "A condition and valuation survey covers hull structure, deck and superstructure, systems including electrical, plumbing and safety equipment, machinery condition and market value. It is carried out with the vessel hauled out, so the underwater sections can be examined. A sea trial then tests the full operating range.",
     intro: [
       "The survey and sea trial are the buyer's protection, and they are the part of the process where the biggest sums are saved or lost. They deserve more attention than they usually get.",
     ],
@@ -1744,6 +1776,8 @@ export const ARTICLES: Article[] = [
     readingMinutes: 9,
     published: "2026-09-04",
     updated: "2026-09-06",
+    keyTakeaway:
+      "Private yacht acquisition is a buyer-led process in which a representative identifies vessels matching defined criteria, including yachts not offered for sale, and approaches their owners on the buyer's behalf. It creates opportunities rather than selecting among advertised ones, and it works more like a corporate acquisition than a retail purchase.",
     intro: [
       "Private acquisition is a different discipline from buying a listed yacht. It is closer to a corporate acquisition than a retail purchase: you define a target profile, identify the universe of matching assets, approach the owners, and negotiate without the anchor of a published price.",
     ],
@@ -1854,6 +1888,8 @@ export const ARTICLES: Article[] = [
     readingMinutes: 7,
     published: "2026-11-24",
     updated: "2026-11-24",
+    keyTakeaway:
+      "A broker sources an off-market yacht by registering the client's requirement with people who hold or can reach unadvertised vessels, rather than waiting for a listing. A useful requirement states a firm yard if there is one, the length range, the real budget ceiling and the timeline. The search then runs against privately held mandates.",
     intro: [
       "When a client's requirement is specific — a particular yard, a length band, a ceiling that rules out most of what is listed — the public market often has nothing to show. The yacht that fits may exist, but its owner has not advertised it, or it is held by another broker under a private mandate.",
       "This guide covers how to brief that search so it gets taken seriously, what we do with a requirement once it is submitted, and how the introduction and cooperation terms work when a match is found.",
@@ -1957,6 +1993,8 @@ export const ARTICLES: Article[] = [
     readingMinutes: 7,
     published: "2026-11-24",
     updated: "2026-11-24",
+    keyTakeaway:
+      "A refitted older superyacht can be a good buy if the refit was substantial and documented. A well-maintained yacht that has had a major machinery and systems refit often offers more volume and range per dollar than a newer, smaller one. Without records, a refit claim is just a claim.",
     intro: [
       "On the secondhand superyacht market, two yachts built in the same year can be very different propositions. One has had its machinery overhauled, its systems replaced and its paint renewed; the other has had a new interior and little else. The build year tells you where the yacht started. The refit history tells you where it is now.",
       "This guide covers how to read a refit claim, which records to ask for, and how the refit history should shape your view of value.",
@@ -2058,6 +2096,8 @@ export const ARTICLES: Article[] = [
     readingMinutes: 6,
     published: "2026-11-24",
     updated: "2026-11-24",
+    keyTakeaway:
+      "Off-market yacht profiles are masked because publishing the yacht's identity would defeat the reason the owner chose not to advertise it. At larger sizes the fleet is small enough that a name, an exact length or a precise location can identify the vessel, so profiles publish only what the owner has authorized.",
     intro: [
       "An off-market profile tells you less than a public listing. There is no yacht name, often no exact price, and sometimes only a length range and a cruising region. That is deliberate, and it is what makes the profile possible at all: the owner has agreed to signal availability on the condition that the yacht is not identified to the market at large.",
       "This guide explains what is withheld, why, and how the information is released to a buyer who is ready to transact.",
@@ -2151,6 +2191,8 @@ export const ARTICLES: Article[] = [
     readingMinutes: 7,
     published: "2026-11-24",
     updated: "2026-11-24",
+    keyTakeaway:
+      "A 60 m yacht typically needs fifteen to twenty-five crew, depending on use, guest numbers and whether the yacht charters. Crew covers a bridge team, an engineering department, an interior team and a galley. Crew is also the largest single line in its running budget. Confirm the complement for each yacht you consider.",
     intro: [
       "Sixty metres — roughly 200 feet — sits comfortably inside the large-yacht fleet. It is big enough for a full professional crew, a beach club and serious range, and small enough to keep a choice of marinas and yards that the very largest yachts lose.",
       "It is also a size at which almost nothing is advertised. The fleet is small, each yacht is known by name, and most transactions start between representatives. A search at this size is won or lost on how precisely the buyer can say what they want.",
@@ -2254,6 +2296,8 @@ export const ARTICLES: Article[] = [
     readingMinutes: 6,
     published: "2026-11-24",
     updated: "2026-11-24",
+    keyTakeaway:
+      "Buy the right yacht wherever it is. Large yachts move between the Mediterranean and the Caribbean as a matter of course, so location affects the timing, cost and logistics of a purchase rather than which yachts are worth considering. Tax status and where survey and closing take place are the exceptions.",
     intro: [
       "Many large yachts spend the summer in the Mediterranean and the winter in the Caribbean, so a yacht for sale may be in either region depending on the month. Buyers often start by searching only where they intend to cruise, and narrow their choice more than they need to.",
       "This guide covers how the two markets differ, what it means to buy a yacht that is in the other region, and the questions to settle before an offer.",
@@ -2351,6 +2395,8 @@ export const ARTICLES: Article[] = [
     readingMinutes: 6,
     published: "2026-11-24",
     updated: "2026-11-24",
+    keyTakeaway:
+      "The Monaco Yacht Show is held each September at Port Hercule. Buyers rarely buy on the spot: they view yachts and meet brokers there, then follow the usual process of offer, survey, sea trial and closing, which commonly takes several weeks to a few months. Many yachts available privately are never exhibited.",
     intro: [
       "The Monaco Yacht Show takes place each September in Port Hercule and is the best-known superyacht show in the world. Large yachts are displayed in the water, and builders, brokers, designers and service companies gather in one harbour for four days.",
       "For a buyer, the show is useful less as a shop window than as a meeting point. Many of the conversations that lead to a purchase start there; a good share of them are about yachts that are not on display at all.",
