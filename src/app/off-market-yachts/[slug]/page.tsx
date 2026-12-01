@@ -73,30 +73,14 @@ function listingSpecificFaqs(opportunity: PublicOpportunity): FAQ[] {
   return faqs;
 }
 
+/**
+ * Only questions answered from this listing's own fields. The general
+ * disclosure, availability and price-on-request answers are identical on every
+ * listing; repeating them made listings near-duplicates of each other, so they
+ * live once in the confidentiality guide linked under this section.
+ */
 function profileFaqs(opportunity: PublicOpportunity): FAQ[] {
-  const isPotential = opportunity.availabilityType === "POTENTIAL OPPORTUNITY";
-  const faqs: FAQ[] = [
-    ...listingSpecificFaqs(opportunity),
-    {
-      question: "When can I receive the yacht\u2019s identity and full specifications?",
-      answer: isPotential
-        ? "This is a potential opportunity: no seller mandate is held, so there is nothing to disclose yet. Our team can investigate privately on behalf of a qualified buyer and will report back, including when the answer is that the yacht is not available."
-        : "After your request has been reviewed by a person and you are qualified as a buyer, and only where the owner has authorised disclosure. The identity, full specification and price detail are then shared under the owner\u2019s terms. Nothing is released automatically when the form is submitted.",
-    },
-    {
-      question: "How is availability confirmed?",
-      answer:
-        "Every profile shows its opportunity type. \u2018Seller position confirmed\u2019 appears only where the owner or their representative has confirmed the position and it has been recorded. A potential opportunity is labelled as such: nobody has stated that it is for sale.",
-    },
-  ];
-  if (opportunity.priceLabel === "Price on request") {
-    faqs.push({
-      question: "How do I discuss budget when the price is on request?",
-      answer:
-        "Tell us your budget range or real ceiling in the request form. We use it to qualify the enquiry and to judge whether the yacht is realistically in range before any detail is exchanged. Price detail is shared with qualified buyers under the owner\u2019s terms.",
-    });
-  }
-  return faqs;
+  return listingSpecificFaqs(opportunity);
 }
 
 /*
@@ -309,10 +293,7 @@ export default async function OpportunityDetailPage(
           <div className="container-site py-6">
             <p className="border-l-2 border-lock py-1 pl-4 text-[14.5px] leading-relaxed text-ink-muted">
               <span className="label-mono mr-2 text-lock">Availability not confirmed</span>
-              We hold no seller mandate on this vessel and nobody has stated that it is for sale.
-              This entry is market research. Our acquisition team can investigate privately on
-              behalf of qualified buyers and will report back honestly, including when the answer
-              is no.
+              No seller mandate is held on {opportunity.reference}; this entry is market research.
             </p>
           </div>
         </section>
@@ -390,7 +371,7 @@ export default async function OpportunityDetailPage(
             href="/private-market-intelligence/off-market-yacht-confidentiality"
             className="text-[14.5px] text-ink-muted underline decoration-accent underline-offset-4 hover:text-accent"
           >
-            How confidentiality and disclosure work →
+            Disclosure, availability and pricing questions: how confidentiality works →
           </Link>
         </div>
       </div>
