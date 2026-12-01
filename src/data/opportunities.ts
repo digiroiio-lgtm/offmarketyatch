@@ -151,7 +151,7 @@ export const OPPORTUNITY_RECORDS: OpportunityRecord[] = [
     descriptionPublic:
       "A full-displacement tri-deck from a long-established Northern European yard, extensively refitted in 2024 and maintained under full-time professional crew. The vessel has been privately used rather than chartered, and the owner has authorised a controlled, non-public approach to qualified buyers only.",
     opportunityNotes:
-      "A 2024 refit of this scope on a hull of this generation normally resets a buyer's first three years of capital expenditure. Because the yacht has never been publicly advertised, pricing has not been anchored by a long listing history.",
+      "A 2024 refit of this scope on a hull of this generation normally resets a buyer's first three years of capital expenditure. Because the yacht has never been publicly advertised, pricing has not been anchored by a long listing history. With six cabins for twelve guests and a crew of eleven, this yacht suits family cruising and formal entertaining alike. On a steel and aluminum hull, a buyer should ask for the corrosion history, electrolysis and isolation test results, and the refit scope with supporting invoices. Florida and Bahamas survey capacity tightens in peak season, so allow time for a thorough haul-out inspection.",
     usageProfile: "Private use, no charter history",
     condition: "Refit completed 2024",
     featured: true,
@@ -206,7 +206,7 @@ export const OPPORTUNITY_RECORDS: OpportunityRecord[] = [
     descriptionPublic:
       "A low-hour Italian-built flybridge delivered in 2022 and kept in South Florida since commissioning. Single owner, private use only, and under 400 engine hours. The owner has commissioned a larger vessel and is prepared to discuss a sale without a public listing.",
     opportunityNotes:
-      "Near-new condition without the wait associated with a new-build slot. The remaining balance of the yard warranty is a material part of the value here and is confirmed in the private specification.",
+      "Near-new condition without the wait associated with a new-build slot. The remaining balance of the yard warranty is a material part of the value here and is confirmed in the private specification. Ten guests across five cabins, with a crew of five, suits owners who entertain regularly but want a contained payroll. For a GRP hull, a buyer should commission core moisture readings and an osmosis assessment below the waterline, and confirm the remaining yard warranty terms in writing. Florida's peak season can stretch survey availability, so reserve an inspection window early.",
     usageProfile: "Low-hour, private use",
     condition: "As delivered, single owner",
     featured: true,
@@ -260,7 +260,7 @@ export const OPPORTUNITY_RECORDS: OpportunityRecord[] = [
     descriptionPublic:
       "A long-range explorer with transatlantic capability, commercial-grade tankage and a certified helipad. Currently positioned in the Eastern Caribbean following a full winter season. Presented to us by the retained broker on a limited-disclosure basis.",
     opportunityNotes:
-      "Explorer tonnage at this length rarely trades openly, and the certified helipad narrows the comparable set considerably. Suited to a buyer planning high-latitude or long-range itineraries rather than Mediterranean marina use.",
+      "Explorer tonnage at this length rarely trades openly, and the certified helipad narrows the comparable set considerably. Suited to a buyer planning high-latitude or long-range itineraries rather than Mediterranean marina use. Twelve guests, six cabins and a crew of nine suit an owner planning long-range passages and extended time away. A buyer should review class records, flag registry status and the helipad certification file alongside a full survey of the tankage and steel and aluminum structure. Caribbean winter programmes mean sustained running hours, so the seasonal service log deserves close reading.",
     usageProfile: "Owner use with limited charter",
     condition: "Class and flag current",
     featured: false,
@@ -314,7 +314,7 @@ export const OPPORTUNITY_RECORDS: OpportunityRecord[] = [
     descriptionPublic:
       "A German-built displacement superyacht in the 200 ft-plus class, refitted in 2023 and operated to commercial standards under a long-serving crew. There is no sale mandate: availability is unconfirmed, and any approach to the ownership would be made discreetly on behalf of a qualified buyer.",
     opportunityNotes:
-      "Vessels of this size and pedigree almost never appear on public marketplaces, because a visible listing affects charter positioning and crew retention. Expect a structured, documented process rather than an open negotiation.",
+      "Vessels of this size and pedigree almost never appear on public marketplaces, because a visible listing affects charter positioning and crew retention. Expect a structured, documented process rather than an open negotiation. Eight cabins for fourteen guests and a crew of eighteen point to a fully staffed yacht suited to large-scale entertaining. If a vessel of this type ever came to market, a buyer would examine class records, the documentation behind the major refit, and crew continuity. In the Mediterranean, the summer season and the VAT status of a yacht this size shape the cost and timing of any transaction.",
     usageProfile: "Private use with select charter",
     condition: "Major refit 2023",
     featured: true,
@@ -368,7 +368,7 @@ export const OPPORTUNITY_RECORDS: OpportunityRecord[] = [
     descriptionPublic:
       "A 92 ft Italian flybridge based in Fort Lauderdale, freshly out of a 2025 cosmetic and systems refit including paint, tenders and full electronics. Two-owner history, consistently maintained at a South Florida yard with documented records.",
     opportunityNotes:
-      "The refit spend materially exceeds what a buyer would recover in a public sale, which is the practical reason this is being handled privately rather than listed at a number the market would anchor on.",
+      "The refit spend materially exceeds what a buyer would recover in a public sale, which is the practical reason this is being handled privately rather than listed at a number the market would anchor on. Eight guests across four cabins, with a four-person crew, suits a family that cruises Florida waters and entertains on board. Because the refit is recent, a buyer should still request the detailed scope, the invoices for paint and systems, and the electronics commissioning records. A GRP hull also merits a moisture and osmosis check, since documented maintenance does not replace a fresh survey.",
     usageProfile: "Private use",
     condition: "Refit completed 2025",
     featured: false,
@@ -422,7 +422,7 @@ export const OPPORTUNITY_RECORDS: OpportunityRecord[] = [
     descriptionPublic:
       "A Dutch-built semi-displacement yacht delivered in 2021, currently cruising the US East Coast on a seasonal Northeast-to-Florida pattern. Owner-operated with a permanent crew of seven and a comprehensive maintenance history from delivery.",
     opportunityNotes:
-      "A 2021 Dutch hull with an unbroken maintenance record and a US cruising history is unusually straightforward to survey and import-clear for an American buyer. Semi-displacement hulls of this size cruise efficiently on long coastal passages, which suits the seasonal pattern most East Coast owners follow.",
+      "A 2021 Dutch hull with an unbroken maintenance record and a US cruising history is unusually straightforward to survey and import-clear for an American buyer. Semi-displacement hulls of this size cruise efficiently on long coastal passages, which suits the seasonal pattern most East Coast owners follow. Ten guests, five cabins and a crew of seven suit an owner who wants a well-staffed yacht for regular seasonal cruising. Steel and aluminum hulls of this build call for a close look at corrosion control and galvanic isolation, so request the test records behind the closed warranty items. For East Coast operation, review the haul-out and storage history alongside the survey.",
     usageProfile: "Private use, no charter history",
     condition: "In service, warranty items closed",
     featured: false,
@@ -476,7 +476,7 @@ export const OPPORTUNITY_RECORDS: OpportunityRecord[] = [
     descriptionPublic:
       "A performance-cruising sloop in carbon composite with a lifting keel, rigged for short-handed operation and refitted in 2024 including standing rigging and sails. Positioned in the Western Mediterranean for the current season.",
     opportunityNotes:
-      "The lifting keel opens up cruising grounds that are closed to comparable deep-draft yachts, notably the Bahamas and the US Intracoastal — relevant if the buyer intends to bring the boat stateside.",
+      "The lifting keel opens up cruising grounds that are closed to comparable deep-draft yachts, notably the Bahamas and the US Intracoastal — relevant if the buyer intends to bring the boat stateside. This composite sloop suits an owner who values performance under sail, with four cabins for eight guests and room for a small professional crew. For a composite hull, a buyer should examine laminate condition, core integrity and the bulkhead and keel bonding, and review the rig's documentation and sail inventory. In the Mediterranean, the VAT status and summer season shape how and when a transaction can proceed.",
     usageProfile: "Owner use, occasional regatta",
     condition: "Rig and sails renewed 2024",
     featured: false,
@@ -530,7 +530,7 @@ export const OPPORTUNITY_RECORDS: OpportunityRecord[] = [
     descriptionPublic:
       "A 2023 Italian sport-flybridge with under 200 hours, used almost exclusively for South Florida and Bahamas weekends. Delivered with the extended electronics and stabiliser package, and kept under cover between uses.",
     opportunityNotes:
-      "Effectively a current-model yacht without the delivery wait. At this size the owner runs without permanent crew, which is often the deciding factor for a first-time buyer stepping up from a 60 ft boat.",
+      "Effectively a current-model yacht without the delivery wait. At this size the owner runs without permanent crew, which is often the deciding factor for a first-time buyer stepping up from a 60 ft boat. With two crew, four cabins and room for eight guests, this motor yacht suits an owner-operator running short Florida and Bahamas passages. Under 200 hours is a useful starting point, but a GRP buyer should still verify service intervals against the logbook and check the hull for osmosis. Peak months are busy for surveyors across Florida and the Bahamas, so book the pre-purchase inspection early.",
     usageProfile: "Low-hour, private use",
     condition: "Under 200 engine hours",
     featured: false,
@@ -584,7 +584,7 @@ export const OPPORTUNITY_RECORDS: OpportunityRecord[] = [
     descriptionPublic:
       "An Italian-built tri-deck operating a Florida-to-Caribbean winter programme, refitted in 2022 with new interiors across the guest accommodation and a full paint. Currently in a US cruising permit cycle with class and flag in good standing.",
     opportunityNotes:
-      "A 2022 interior refit on a 2014 platform puts this yacht's presentation closer to boats a decade newer, without the pricing that a recent delivery carries.",
+      "A 2022 interior refit on a 2014 platform puts this yacht's presentation closer to boats a decade newer, without the pricing that a recent delivery carries. Seven cabins for twelve guests, supported by fifteen crew, suit a superyacht run on a professional footing with select charter use. A buyer should verify steel and aluminum corrosion control, the electrical isolation of the systems, and the paperwork for the interior works. Any US cruising permit should be checked for its remaining term and transfer conditions, since these shape timing.",
     usageProfile: "Private use with select charter",
     condition: "Refit completed 2022",
     featured: true,
@@ -638,7 +638,7 @@ export const OPPORTUNITY_RECORDS: OpportunityRecord[] = [
     descriptionPublic:
       "A steel-hulled expedition yacht configured for Pacific Northwest and Baja cruising, with extended fuel and water capacity, a certified crane and a well-specified tender garage. Based on the US West Coast since delivery.",
     opportunityNotes:
-      "Genuine explorer capability under 110 ft is a narrow segment on the West Coast, and this hull has already completed the Alaska run twice — the systems have been proven in the conditions a buyer would use them in.",
+      "Genuine explorer capability under 110 ft is a narrow segment on the West Coast, and this hull has already completed the Alaska run twice — the systems have been proven in the conditions a buyer would use them in. A steel expedition yacht with five cabins for ten guests and a five-person crew suits owners planning extended itineraries. Check the steel and aluminum structure for corrosion and isolation, and obtain the current certification file for the crane. On the West Coast, a buyer should ask for a maintenance record that covers the full range of conditions the vessel has operated in.",
     usageProfile: "Owner use, expedition itineraries",
     condition: "In service",
     featured: false,
@@ -692,7 +692,7 @@ export const OPPORTUNITY_RECORDS: OpportunityRecord[] = [
     descriptionPublic:
       "A Dutch-built displacement yacht approaching 200 ft, comprehensively refitted in 2021 including machinery survey items, new tenders and updated bridge electronics. Operated commercially with an established charter record in the Western Mediterranean.",
     opportunityNotes:
-      "The 2021 refit closed the major five-year survey items, which is where most of the unbudgeted cost sits when buying a hull of this vintage. Any buyer interest would start with class status, the charter history and crew continuity; nothing here indicates that the yacht is for sale.",
+      "The 2021 refit closed the major five-year survey items, which is where most of the unbudgeted cost sits when buying a hull of this vintage. Any buyer interest would start with class status, the charter history and crew continuity; nothing here indicates that the yacht is for sale. A commercially run yacht with seven cabins, twelve guests and sixteen crew would be assessed mainly through its operating records. For a hull of this age, thickness surveys of the plating are essential, and any charter agreements should be reviewed in full. In the Mediterranean, confirm the VAT position early, as summer charter schedules limit when a full inspection can take place.",
     usageProfile: "Charter and owner use",
     condition: "Refit completed 2021",
     featured: false,
@@ -746,7 +746,7 @@ export const OPPORTUNITY_RECORDS: OpportunityRecord[] = [
     descriptionPublic:
       "An Italian-built raised-pilothouse yacht refitted in 2023, currently based in the Bahamas on a year-round programme. Shallow enough for Exumas cruising while retaining full-beam owner accommodation on the main deck.",
     opportunityNotes:
-      "The draft is the point here: this is one of the few yachts over 120 ft that can work the Bahamian banks without constant tide planning. A raised pilothouse also gives the helm protection and visibility on longer open-water passages, which suits a year-round programme rather than seasonal use.",
+      "The draft is the point here: this is one of the few yachts over 120 ft that can work the Bahamian banks without constant tide planning. A raised pilothouse also gives the helm protection and visibility on longer open-water passages, which suits a year-round programme rather than seasonal use. With five cabins, ten guests and six crew, this yacht suits an owner who keeps it in service year-round with professional support. Given its shoal-water use, a buyer should inspect the running gear, shafts and lower hull for abrasion or grounding damage. For GRP, add a moisture and osmosis assessment, and allow time to schedule a Bahamas survey.",
     usageProfile: "Private use",
     condition: "Refit completed 2023",
     featured: false,
@@ -800,7 +800,7 @@ export const OPPORTUNITY_RECORDS: OpportunityRecord[] = [
     descriptionPublic:
       "An American-built sportfish-influenced motor yacht refitted in 2024, running a Newport-to-Palm Beach seasonal pattern. Repowered during the refit with full documentation and a transferable service agreement.",
     opportunityNotes:
-      "A repower this recent removes the single largest deferred-maintenance risk on a boat of this age, and it is documented rather than claimed. For a buyer the diligence focus shifts from machinery to hull, systems and the transferable service agreement, which should be read in full before an offer.",
+      "A repower this recent removes the single largest deferred-maintenance risk on a boat of this age, and it is documented rather than claimed. For a buyer the diligence focus shifts from machinery to hull, systems and the transferable service agreement, which should be read in full before an offer. A three-person crew, four cabins and eight guests suit a coastal owner who wants a manageable boat. Because the repower is recent, a buyer should check the installation records and commissioning reports for the engines. A repower does not remove the need for a hull survey covering the stringers and bulkheads.",
     usageProfile: "Private use",
     condition: "Repowered 2024",
     featured: false,
@@ -854,7 +854,7 @@ export const OPPORTUNITY_RECORDS: OpportunityRecord[] = [
     descriptionPublic:
       "A 2019 German-built superyacht in the 240 ft class. We hold no seller mandate on this vessel. It is published as a research entry because the ownership profile and usage pattern suggest an approach could be worthwhile for a buyer at this level.",
     opportunityNotes:
-      "This is a target, not a listing. If a qualified buyer instructs us, our acquisition team will make a discreet, named approach on their behalf and report back — including if the answer is no.",
+      "This is a target, not a listing. If a qualified buyer instructs us, our acquisition team will make a discreet, named approach on their behalf and report back — including if the answer is no. Sixteen guests across nine cabins, with a crew of twenty-two, describe a large private superyacht built for fully staffed operation. Because it has not been inspected, any future review would need a full survey of the steel and aluminum structure and machinery. For a yacht of this scale, the crew structure and documented operating record would carry much of the weight in any assessment.",
     usageProfile: "Private use",
     condition: "Not inspected",
     featured: false,
@@ -908,7 +908,7 @@ export const OPPORTUNITY_RECORDS: OpportunityRecord[] = [
     descriptionPublic:
       "A 2022 luxury sailing catamaran with a hybrid-electric drivetrain and a substantial solar array, based in the British Virgin Islands. Configured for owner use with a dedicated crew cabin forward.",
     opportunityNotes:
-      "Hybrid catamarans of this size have a thin second-hand market, so comparables are scarce in both directions — worth understanding the specification in detail before forming a view on value.",
+      "Hybrid catamarans of this size have a thin second-hand market, so comparables are scarce in both directions — worth understanding the specification in detail before forming a view on value. Five cabins for ten guests and a three-person crew make this catamaran suitable for owner use with a small professional crew. Composite construction calls for checks on the hull-to-deck join and bulkhead bonding, plus the service history of the battery and drivetrain. Ask how the solar and hybrid systems have performed through a Caribbean winter, and request the logged performance data.",
     usageProfile: "Owner use",
     condition: "In service",
     featured: false,
@@ -962,7 +962,7 @@ export const OPPORTUNITY_RECORDS: OpportunityRecord[] = [
     descriptionPublic:
       "An Italian tri-deck currently completing a 2025 refit in South Florida covering paint, guest interiors and stabilisers. The owner has authorised private discussions while the yacht is still in the yard, ahead of any decision to list.",
     opportunityNotes:
-      "Buying during a refit lets a buyer influence the remaining specification and inspect systems while they are open — access a survey after delivery will not give you.",
+      "Buying during a refit lets a buyer influence the remaining specification and inspect systems while they are open — access a survey after delivery will not give you. This yacht suits a buyer who wants to entertain at scale, with six cabins for twelve guests and a ten-person crew handling service. For steel and aluminium construction, the survey should focus on galvanic isolation, underwater corrosion protection and the condition of the sea chests. Florida survey capacity can tighten in peak months, so booking hull and machinery inspections early keeps the timeline realistic.",
     usageProfile: "Private use with select charter",
     condition: "Refit in progress, 2025",
     featured: true,
@@ -1016,7 +1016,7 @@ export const OPPORTUNITY_RECORDS: OpportunityRecord[] = [
     descriptionPublic:
       "A 2021 Italian sport yacht on surface drives, kept in Miami and used for day running and short Bahamas trips. Single owner, low hours, and specified with the extended beach-club and audio package.",
     opportunityNotes:
-      "The entry point to the private market. Buyers at this level are usually stepping up from an outboard centre console and want a boat they can run themselves — this one is set up for exactly that.",
+      "The entry point to the private market. Buyers at this level are usually stepping up from an outboard centre console and want a boat they can run themselves — this one is set up for exactly that. A two-person crew and three cabins suit a buyer who plans to run the yacht with a small group. For a GRP hull, the survey should cover osmosis checks, core moisture readings and the surface-drive gear, where wear tends to concentrate. Florida and Bahamas survey slots are busiest in winter, so arrange the sea trial and survey window well ahead.",
     usageProfile: "Low-hour, private day use",
     condition: "In service",
     featured: false,
@@ -1070,7 +1070,7 @@ export const OPPORTUNITY_RECORDS: OpportunityRecord[] = [
     descriptionPublic:
       "An ice-classed explorer built to go where most yachts cannot, refitted in 2024 and currently operating a high-latitude programme out of Northern Europe. Full expedition inventory including a certified dive setup and shore-support vehicles.",
     opportunityNotes:
-      "Ice class is either essential to a buyer or irrelevant, which makes the demand pool small but highly motivated. If it matters to your plans, there are very few alternatives at this length.",
+      "Ice class is either essential to a buyer or irrelevant, which makes the demand pool small but highly motivated. If it matters to your plans, there are very few alternatives at this length. Seven cabins and a thirteen-person crew suit long, self-sufficient expedition programmes. Because ice work loads the bow and hull plating unevenly, a buyer should review the ice belt, frame condition and class records covering that work. Northern European operating windows are seasonal, so planning an in-water survey around them early helps avoid delay.",
     usageProfile: "Expedition, owner use",
     condition: "Refit completed 2024",
     featured: false,
@@ -1124,7 +1124,7 @@ export const OPPORTUNITY_RECORDS: OpportunityRecord[] = [
     descriptionPublic:
       "A 2023 Dutch-built yacht delivered new to its current owner and based in the Gulf since handover. Under 900 hours, still inside the yard warranty period, and maintained by the builder's regional service arm.",
     opportunityNotes:
-      "A build slot for an equivalent yacht is currently several years out. Buying a delivered 2023 hull with warranty intact is a genuinely different proposition from a new-build order.",
+      "A build slot for an equivalent yacht is currently several years out. Buying a delivered 2023 hull with warranty intact is a genuinely different proposition from a new-build order. A yacht of this type suits a private owner who entertains and needs a full-time crew of eight. If a Dutch-built steel and aluminium hull of this kind ever came to market, a buyer would check warranty transfer paperwork, commissioning records and cooling capacity for Gulf summers. Heat-stressed machinery and sea-water intakes are the first places to look.",
     usageProfile: "Private use, no charter history",
     condition: "Within yard warranty",
     featured: false,
@@ -1178,7 +1178,7 @@ export const OPPORTUNITY_RECORDS: OpportunityRecord[] = [
     descriptionPublic:
       "An Italian flybridge refitted in 2023 and based in San Diego, running a Southern California and Baja programme. Zero-speed stabilisers fitted during the refit alongside new generators and shore power.",
     opportunityNotes:
-      "West Coast yachts in this bracket see far less humidity and salt loading than their Florida equivalents, and it shows in the survey. The stabiliser and generator work also makes the yacht better suited to longer coastal passages, which is where most West Coast owners want to take a yacht of this size.",
+      "West Coast yachts in this bracket see far less humidity and salt loading than their Florida equivalents, and it shows in the survey. The stabiliser and generator work also makes the yacht better suited to longer coastal passages, which is where most West Coast owners want to take a yacht of this size. Four crew and four cabins for nine guests suit a professionally supported family yacht. A GRP hull still needs osmosis and core moisture checks even where humidity is lower, so the survey should cover the hull as thoroughly as the machinery. Refit invoices should be read line by line to confirm exactly which systems were replaced and which were only serviced.",
     usageProfile: "Private use",
     condition: "Refit completed 2023",
     featured: false,
@@ -1232,7 +1232,7 @@ export const OPPORTUNITY_RECORDS: OpportunityRecord[] = [
     descriptionPublic:
       "A Northern European displacement superyacht that came out of a substantial 2024 refit covering interiors, machinery survey items and a full repaint. Now positioned in Florida ahead of the Caribbean season.",
     opportunityNotes:
-      "The refit brought the yacht through its major survey cycle. For a buyer, that converts a large, uncertain near-term cost into a known and documented one. The remaining questions are crew continuity and how the yacht has been positioned for charter, both of which affect running costs in the first seasons of ownership.",
+      "The refit brought the yacht through its major survey cycle. For a buyer, that converts a large, uncertain near-term cost into a known and documented one. The remaining questions are crew continuity and how the yacht has been positioned for charter, both of which affect running costs in the first seasons of ownership. With nineteen crew and eight cabins, this is a yacht for an owner who runs a full programme of guests and staff. For steel and aluminium construction, the first-season checks should confirm that cathodic protection and bonding are working as designed, since a Caribbean winter programme exposes the hull to warmer water and heavy use. Hour-meter logs for each major system should be requested too.",
     usageProfile: "Private use with select charter",
     condition: "Major refit 2024",
     featured: false,
@@ -1286,7 +1286,7 @@ export const OPPORTUNITY_RECORDS: OpportunityRecord[] = [
     descriptionPublic:
       "A Turkish-built steel and aluminium yacht operating an Eastern Mediterranean charter programme, with strong seasonal occupancy and a full commercial certification package in place.",
     opportunityNotes:
-      "The existing charter book can transfer with the yacht where the buyer wants it to. That is unusual and worth quantifying early, because it changes the effective cost of ownership. Buyers who do not want charter should still review the commercial certification, because keeping it can support resale to the large charter-focused buyer pool in this region.",
+      "The existing charter book can transfer with the yacht where the buyer wants it to. That is unusual and worth quantifying early, because it changes the effective cost of ownership. Buyers who do not want charter should still review the commercial certification, because keeping it can support resale to the large charter-focused buyer pool in this region. Six crew and five cabins for ten guests suit a buyer planning to operate the yacht commercially or to keep charter as an option. Before committing, check that every commercial certificate is current, that crew qualifications are documented and that the hull survey accounts for charter wear. In the Mediterranean, summer-season VAT and flag position can change net running cost, so confirm it with a tax adviser.",
     usageProfile: "Charter operation",
     condition: "Commercially certified",
     featured: false,
@@ -1340,7 +1340,7 @@ export const OPPORTUNITY_RECORDS: OpportunityRecord[] = [
     descriptionPublic:
       "A 2024 American-built express cruiser with under 120 hours, kept in South Florida and used for Bahamas crossings. Owner-operable with a single crew cabin, joystick docking and the full electronics package.",
     opportunityNotes:
-      "Current-year condition without the current-year delivery queue. At this size the buyer is usually the operator, and the joystick and stabiliser specification is what makes that realistic. For a first yacht of this size, the joystick docking and owner-operable layout matter more than outright speed, and service history should still be checked line by line.",
+      "Current-year condition without the current-year delivery queue. At this size the buyer is usually the operator, and the joystick and stabiliser specification is what makes that realistic. For a first yacht of this size, the joystick docking and owner-operable layout matter more than outright speed, and service history should still be checked line by line. Six guests, three cabins and a single crew member make this a manageable configuration for one operator. For a GRP hull, the survey should check for osmosis, through-hull fittings and transom condition, and should include a sea trial in the open-water conditions the boat will face on crossings. Florida and Bahamas survey capacity varies by season, so book the inspection window early.",
     usageProfile: "Low-hour, owner-operated",
     condition: "Under 120 engine hours",
     featured: false,
@@ -1394,7 +1394,7 @@ export const OPPORTUNITY_RECORDS: OpportunityRecord[] = [
     descriptionPublic:
       "An Italian tri-deck refitted in 2022, based in South Florida and run privately with a full-time crew. Documented maintenance from new and a single ownership since delivery.",
     opportunityNotes:
-      "Single ownership from new with continuous records is the cleanest history a buyer can get at this size, and it shortens the diligence process considerably. At this size, the questions that remain are class status, the date of the next major survey and whether the full-time crew would stay on with a new owner.",
+      "Single ownership from new with continuous records is the cleanest history a buyer can get at this size, and it shortens the diligence process considerably. At this size, the questions that remain are class status, the date of the next major survey and whether the full-time crew would stay on with a new owner. Eleven crew and six cabins suit a private owner, so the running budget should be built around a full crew payroll. For steel and aluminium hulls, check the isolation of dissimilar metals and the condition of sacrificial anodes at the next lift. Dry-dock time in Florida is limited in the busy months, so schedule the haul-out early.",
     usageProfile: "Private use, no charter history",
     condition: "Refit completed 2022",
     featured: false,
@@ -1448,7 +1448,7 @@ export const OPPORTUNITY_RECORDS: OpportunityRecord[] = [
     descriptionPublic:
       "A 2016 Italian custom tri-deck berthed on the Riviera and used privately by one owner since delivery. Full-beam owner's deck, a beach club at the waterline and a crew of thirteen on rotation.",
     opportunityNotes:
-      "Riviera-based yachts of this size rarely reach a listing: the owner's representative is testing interest among a short list of qualified buyers before deciding whether to go wider.",
+      "Riviera-based yachts of this size rarely reach a listing: the owner's representative is testing interest among a short list of qualified buyers before deciding whether to go wider. Thirteen crew and six cabins make this a yacht suited to a principal who expects a fully staffed private programme. With no refit recorded, a buyer should request the planned maintenance history and the scope of the last major survey, and check steel and aluminium isolation at the waterline. In the Mediterranean, VAT and flag status shape both acquisition and running costs, so confirm them early.",
     usageProfile: "Private use, no charter history",
     condition: "In service, class current",
     featured: false,
@@ -1502,7 +1502,7 @@ export const OPPORTUNITY_RECORDS: OpportunityRecord[] = [
     descriptionPublic:
       "A 2012 Italian displacement motor yacht refitted in 2021, based in the South of France and run with a permanent crew of nine. Five guest cabins, a full-beam master and a documented maintenance history.",
     opportunityNotes:
-      "A completed refit and continuous crew make this a yacht a buyer can use in its first season, which matters in a market where most comparable vessels are booked well ahead.",
+      "A completed refit and continuous crew make this a yacht a buyer can use in its first season, which matters in a market where most comparable vessels are booked well ahead. Ten guests in five cabins with a nine-person crew suit an owner who wants occasional charter without running a full commercial operation. Limited charter adds wear beyond private use, so ask for the charter log and running hours for each major system. Charter income depends on the summer calendar, so a buyer should check how owner use is scheduled around it.",
     usageProfile: "Owner use with limited charter",
     condition: "Refit completed 2021",
     featured: false,
@@ -1556,7 +1556,7 @@ export const OPPORTUNITY_RECORDS: OpportunityRecord[] = [
     descriptionPublic:
       "A 2019 British-built flybridge motor yacht kept in the United Kingdom and used on the south coast and in northern France. Four guest cabins, low engine hours and dealer servicing since new.",
     opportunityNotes:
-      "A cooperating broker holds the mandate privately. Recent British flybridge models at this size trade quickly, and a buyer who acts before the summer season has the widest choice.",
+      "A cooperating broker holds the mandate privately. Recent British flybridge models at this size trade quickly, and a buyer who acts before the summer season has the widest choice. Eight guests in four cabins with a four-person crew suit a family owner who prefers a professionally crewed yacht. For a composite hull, the survey should check laminate and bonding quality, core moisture and any deck-fitting areas where water can enter. Survey and sea-trial access in Northern Europe is best planned for spring or early summer.",
     usageProfile: "Owner use, no charter",
     condition: "In service, dealer maintained",
     featured: false,
@@ -1610,7 +1610,7 @@ export const OPPORTUNITY_RECORDS: OpportunityRecord[] = [
     descriptionPublic:
       "A Northern European performance cruising sloop built in 2008 and refitted in 2020, currently cruising the Eastern Mediterranean. Aluminum hull, a new rig in the refit and accommodation for eight guests.",
     opportunityNotes:
-      "Large aluminum sloops from Northern European yards hold value well, and a recent rig replacement removes the largest single cost a new owner would otherwise face. A buyer should still commission a full rig and sail inspection, an aluminium hull survey and a sea trial in a breeze, because performance yachts reveal most under load.",
+      "Large aluminum sloops from Northern European yards hold value well, and a recent rig replacement removes the largest single cost a new owner would otherwise face. A buyer should still commission a full rig and sail inspection, an aluminium hull survey and a sea trial in a breeze, because performance yachts reveal most under load. Accommodation for eight with five crew points to a performance sailing yacht run by a professional team. Aluminium construction makes galvanic isolation at keel attachment, through-hulls and rigging fittings a priority, since dissimilar metals are the usual source of trouble. With occasional charter in the history, check whether any commercial certification is current and what it requires.",
     usageProfile: "Private use, occasional charter",
     condition: "Refit completed 2020",
     featured: false,
@@ -1664,7 +1664,7 @@ export const OPPORTUNITY_RECORDS: OpportunityRecord[] = [
     descriptionPublic:
       "A 2017 British-built tri-deck motor yacht based in the Balearics and used privately each summer. Five guest cabins, a skylounge and a full-beam master, with dealer servicing and low hours for its age.",
     opportunityNotes:
-      "The largest British production yachts change hands less often than the smaller models, so a well-kept example with a single owner is a relatively rare opportunity in this size range.",
+      "The largest British production yachts change hands less often than the smaller models, so a well-kept example with a single owner is a relatively rare opportunity in this size range. Ten guests and six crew suit a family or entertaining programme with a full-time team handling the daily work. A composite hull still needs a check of laminate, core and bonding areas, especially around the skylounge structure and deck penetrations. Because cruising is concentrated in summer, compare winter lay-up and storage costs before fixing the budget.",
     usageProfile: "Private use, no charter",
     condition: "In service, dealer maintained",
     featured: false,
@@ -1718,7 +1718,7 @@ export const OPPORTUNITY_RECORDS: OpportunityRecord[] = [
     descriptionPublic:
       "A Dutch custom displacement motor yacht built in 2010 and refitted in 2022, cruising the Aegean each season. Steel hull, aluminium superstructure and a documented maintenance history under one management company.",
     opportunityNotes:
-      "Dutch custom yachts of this size rarely come to market without a listing, and a major refit two seasons ago means the next owner inherits the work rather than the bill.",
+      "Dutch custom yachts of this size rarely come to market without a listing, and a major refit two seasons ago means the next owner inherits the work rather than the bill. Six cabins for twelve guests and a crew of eleven suit a private owner who entertains or cruises with family and expects full professional service. Where two metals are joined, check the isolation between them and the corrosion protection around the waterline and deck fittings. The Mediterranean season is concentrated in summer, so confirm the VAT position and survey timing before committing.",
     usageProfile: "Private use, no charter history",
     condition: "Refit completed 2022",
     featured: false,
@@ -1772,7 +1772,7 @@ export const OPPORTUNITY_RECORDS: OpportunityRecord[] = [
     descriptionPublic:
       "A 2020 Turkish-built displacement motor yacht based on the Turquoise Coast and run privately with a crew of seven. Five guest cabins, long range for its size and a warranty history with the building yard.",
     opportunityNotes:
-      "A cooperating broker holds the mandate privately. Recent Turkish builds offer a lot of volume per dollar, and buying in Turkey gives easy access to the yard that built the yacht.",
+      "A cooperating broker holds the mandate privately. Recent Turkish builds offer a lot of volume per dollar, and buying in Turkey gives easy access to the yard that built the yacht. Operated for owner use with no charter, this motor yacht suits a buyer wanting ten guests and five cabins served by a full professional crew of seven. Steel and aluminium hulls call for close checks of corrosion and of electrical isolation at fittings and bonding points, so request thickness readings and haul-out reports. Confirm the VAT position early, as Mediterranean summer is a busy period for surveyors.",
     usageProfile: "Owner use, no charter",
     condition: "In service",
     featured: false,
@@ -1826,7 +1826,7 @@ export const OPPORTUNITY_RECORDS: OpportunityRecord[] = [
     descriptionPublic:
       "A Dutch custom motor yacht built in 2008 and refitted in 2019, currently based in the Adriatic. Nobody has stated that it is for sale; it is listed here because its ownership pattern suggests it could be on the right terms.",
     opportunityNotes:
-      "This is market research, not availability. Our acquisition team can investigate privately on behalf of a qualified buyer and will report back honestly, including when the answer is no.",
+      "This is market research, not availability. Our acquisition team can investigate privately on behalf of a qualified buyer and will report back honestly, including when the answer is no. Suited to owners who entertain at scale, this yacht carries twelve guests in six cabins with a crew of thirteen. Should one like this come to market, a buyer would check the corrosion and isolation record of the steel and aluminium hull, plus the scope, invoices and sign-offs of the refit. Check VAT status before any offer.",
     usageProfile: "Private use",
     condition: "In service",
     featured: false,
@@ -1881,7 +1881,7 @@ export const OPPORTUNITY_RECORDS: OpportunityRecord[] = [
     descriptionPublic:
       "A steel and aluminium full-displacement superyacht of around 60 metres from a Mediterranean yard, built in the mid-2010s for twelve guests in six cabins with a professional crew of fourteen. A representative profile of the largest yachts that change hands in South Florida.",
     opportunityNotes:
-      "Yachts of this size and generation are few, so each is effectively its own comparable. Class status, the most recent periodic survey and the refit plan matter more to value than the build year itself.",
+      "Yachts of this size and generation are few, so each is effectively its own comparable. Class status, the most recent periodic survey and the refit plan matter more to value than the build year itself. Twelve guests, six cabins and a crew of fourteen point to an owner who wants professional service and the ability to make long passages. A buyer should confirm that corrosion is controlled across the steel and aluminium structure, including isolation at the joins between the two metals, and review hull maintenance records. In South Florida, survey capacity thins out in the busy winter months, so book inspection slots early.",
     usageProfile: null,
     condition: null,
     featured: false,
@@ -1934,7 +1934,7 @@ export const OPPORTUNITY_RECORDS: OpportunityRecord[] = [
     descriptionPublic:
       "A composite tri-deck motor yacht from an American yard, built in the early 2000s for twelve guests in six cabins with a crew of nine. A representative profile of the older, larger yacht that a budget under $10 million can buy in South Florida.",
     opportunityNotes:
-      "At this age the refit and maintenance record is the asset. Machinery hours, the date of the last major refit and the survey history decide whether the price represents value or deferred cost.",
+      "At this age the refit and maintenance record is the asset. Machinery hours, the date of the last major refit and the survey history decide whether the price represents value or deferred cost. Room for twelve guests in six cabins, with nine crew aboard, suits an owner who wants professional help. For a composite hull of this age, a buyer should ask for moisture readings, laminate and core surveys, and invoices for all major work. Ask the surveyor to compare readings with any previous survey.",
     usageProfile: null,
     condition: null,
     featured: false,
@@ -1987,7 +1987,7 @@ export const OPPORTUNITY_RECORDS: OpportunityRecord[] = [
     descriptionPublic:
       "A recent Italian-built GRP motor yacht with an asymmetric deck layout that opens one side of the main deck to the water, accommodating ten guests in five cabins with a crew of five. A representative profile of the newer, smaller choice at this budget.",
     opportunityNotes:
-      "Near-new yachts of this type trade on specification and remaining warranty rather than refit history. The comparison that matters is against an older, larger yacht at the same price.",
+      "Near-new yachts of this type trade on specification and remaining warranty rather than refit history. The comparison that matters is against an older, larger yacht at the same price. Ten guests, five cabins and a crew of five suit owners who want permanent professional staff on a manageable scale. Even on a GRP hull, a buyer should check the laminate, bonding and core around deck and through-hull fittings, and review the maintenance log. Ask for the delivery and commissioning paperwork too.",
     usageProfile: null,
     condition: null,
     featured: false,
@@ -2039,7 +2039,7 @@ export const OPPORTUNITY_RECORDS: OpportunityRecord[] = [
     descriptionPublic:
       "A recent composite flybridge motor yacht from an Asian yard, with four cabins for eight guests and quarters for two crew. A representative profile of the owner-operated end of the South Florida market, where most yachts of this size run with little or no permanent crew.",
     opportunityNotes:
-      "Production yachts of this size have real comparables, so condition and service history set the price. Below 80 feet a permanent crew is a choice, which keeps running costs close to how the yacht is actually used.",
+      "Production yachts of this size have real comparables, so condition and service history set the price. Below 80 feet a permanent crew is a choice, which keeps running costs close to how the yacht is actually used. Four cabins for eight guests and quarters for two crew suit a buyer who wants a compact yacht for coastal cruising without a full team aboard. On a composite hull check the laminate, the bulkhead bonding and the condition of the engine mounts and running gear. Survey demand in Florida and the Bahamas peaks in winter, so book an inspection well ahead of the season.",
     usageProfile: null,
     condition: null,
     featured: false,
@@ -2092,7 +2092,7 @@ export const OPPORTUNITY_RECORDS: OpportunityRecord[] = [
     descriptionPublic:
       "An all-aluminium custom superyacht of over 60 metres from an Italian yard, built in the late 2010s for twelve guests in six cabins with a crew of thirteen. A representative profile of the lighter, faster end of the large-yacht market, based in South Florida.",
     opportunityNotes:
-      "An aluminium hull of this size is a deliberate choice for speed and range, and it brings its own survey priorities: structural inspection, fairing and paint condition, and the history of the machinery that delivers that performance.",
+      "An aluminium hull of this size is a deliberate choice for speed and range, and it brings its own survey priorities: structural inspection, fairing and paint condition, and the history of the machinery that delivers that performance. A crew of thirteen serving twelve guests in six cabins makes this a fully serviced yacht for owners who want performance with professional support. An aluminium hull puts the priority on weld and joint integrity, on galvanic isolation at any fittings of different metals, and on the coating history. Ask for dry-dock reports and weld inspection records before comparing figures.",
     usageProfile: null,
     condition: null,
     featured: false,
@@ -2145,7 +2145,7 @@ export const OPPORTUNITY_RECORDS: OpportunityRecord[] = [
     descriptionPublic:
       "A recent Italian-built long-range motor yacht with a displacement hull designed for economical passages and extended cruising, with five cabins for ten guests and a crew of six. A representative profile of the newer range-focused yacht based in South Florida.",
     opportunityNotes:
-      "Long-range yachts trade top speed for fuel economy, volume and comfort at sea. For a US buyer, whether import duty has already been paid is a material part of the price and should be confirmed early.",
+      "Long-range yachts trade top speed for fuel economy, volume and comfort at sea. For a US buyer, whether import duty has already been paid is a material part of the price and should be confirmed early. Six crew for ten guests across five cabins gives this yacht the staffing for extended trips. A buyer of a yacht this recent should confirm early whether warranties transfer and which service agreements remain in force. Ask for the commissioning records of the engines and generators, as they show how the systems were set up when the yacht was delivered.",
     usageProfile: null,
     condition: null,
     featured: false,
@@ -2198,7 +2198,7 @@ export const OPPORTUNITY_RECORDS: OpportunityRecord[] = [
     descriptionPublic:
       "A recent Italian-built composite motor yacht with five cabins for ten guests and a crew of five, from a semi-custom planing range. A representative profile of the entry point to permanently crewed yachting in South Florida.",
     opportunityNotes:
-      "Recent semi-custom yachts at this size hold value well when they come with full service records and transferable warranties. Specification differences between sister ships can move the price more than age does.",
+      "Recent semi-custom yachts at this size hold value well when they come with full service records and transferable warranties. Specification differences between sister ships can move the price more than age does. Five cabins for ten guests and a crew of five suit a family who want professional help and a yacht that is still easy to handle. A buyer should test noise and vibration in the guest cabins at cruising speed, not only at the dock. Ask for the builder's options list to see what was fitted as standard and what was added later.",
     usageProfile: null,
     condition: null,
     featured: false,
@@ -2250,7 +2250,7 @@ export const OPPORTUNITY_RECORDS: OpportunityRecord[] = [
     descriptionPublic:
       "A European-built GRP flybridge motor yacht with four cabins for eight guests and quarters for two crew, built in the mid-2010s. A representative profile of the most accessible yachts in South Florida, typically run by the owner with a part-time captain.",
     opportunityNotes:
-      "At around ten years old, engine hours, generator condition and the state of the running gear matter more than cosmetics. A recent survey and service records are the quickest way to judge value at this price.",
+      "At around ten years old, engine hours, generator condition and the state of the running gear matter more than cosmetics. A recent survey and service records are the quickest way to judge value at this price. Eight guests and quarters for two crew point to a manageable yacht for day trips and short cruises. At around this age, a GRP hull should be checked for osmosis below the waterline and for soft or wet core in the deck and superstructure. Check the flybridge and its fittings closely, since upper-deck wear often shows there first.",
     usageProfile: null,
     condition: null,
     featured: false,
@@ -2303,7 +2303,7 @@ export const OPPORTUNITY_RECORDS: OpportunityRecord[] = [
     descriptionPublic:
       "A late-2010s Italian-built superyacht combining a steel hull with an aluminium superstructure, built for twelve guests in five cabins with a crew of seven and refitted recently. A representative profile of the performance-oriented superyacht tier in South Florida.",
     opportunityNotes:
-      "A recent refit changes the buyer's first few years of capital expenditure, so the yard scope of work and invoices deserve as much attention as the asking range. Where several brokers quote different figures, establish which is current before forming a view.",
+      "A recent refit changes the buyer's first few years of capital expenditure, so the yard scope of work and invoices deserve as much attention as the asking range. Where several brokers quote different figures, establish which is current before forming a view. Five cabins for twelve guests and a crew of seven suit an owner who entertains regularly. If a yacht of this type ever came to the market, a buyer would check the isolation between steel and aluminium and the corrosion protection at each junction. South Florida survey capacity can tighten in peak winter season, so inspection dates are worth planning well in advance.",
     usageProfile: null,
     condition: null,
     featured: false,
@@ -2356,7 +2356,7 @@ export const OPPORTUNITY_RECORDS: OpportunityRecord[] = [
     descriptionPublic:
       "A European-built GRP motor yacht from the turn of the last decade, with six cabins for twelve guests and a crew of eight. A representative profile of the larger production-built yacht that comes within reach of a budget around $10 million in South Florida.",
     opportunityNotes:
-      "Large GRP yachts of this generation are valued on maintenance rather than age: hull and deck condition, machinery hours and whether systems have been upgraded since build decide where a yacht sits within the range.",
+      "Large GRP yachts of this generation are valued on maintenance rather than age: hull and deck condition, machinery hours and whether systems have been upgraded since build decide where a yacht sits within the range. A six-cabin layout for twelve guests with eight crew suits an owner who wants full-service support for family or friends on longer trips. On a GRP hull, a buyer would check for osmosis below the waterline and for moisture in the deck core where fittings penetrate. Florida's survey availability and boating season vary, so a buyer should allow time to book a haul-out and survey.",
     usageProfile: null,
     condition: null,
     featured: false,
@@ -2409,7 +2409,7 @@ export const OPPORTUNITY_RECORDS: OpportunityRecord[] = [
     descriptionPublic:
       "A composite custom motor yacht from an American design house, built in the late 2000s with four cabins for eight guests and a crew of four. A representative profile of the custom-built yacht available for under $5 million in South Florida.",
     opportunityNotes:
-      "Custom yachts at this price can offer more volume and finish than production equivalents, but resale depends heavily on documentation. Ask for build specifications, refit records and survey history before comparing price.",
+      "Custom yachts at this price can offer more volume and finish than production equivalents, but resale depends heavily on documentation. Ask for build specifications, refit records and survey history before comparing price. A compact layout of four cabins for eight guests, with four crew, suits an owner who cruises with a small professional team. For a composite hull of this age, a buyer would look at laminate condition around through-hull fittings and the bonding of major structures. Florida's boating season shapes when surveyors and haul-out yards are busiest, so plan inspections around it.",
     usageProfile: null,
     condition: null,
     featured: false,
@@ -2462,7 +2462,7 @@ export const OPPORTUNITY_RECORDS: OpportunityRecord[] = [
     descriptionPublic:
       "An American-built GRP pilothouse motor yacht from the early 2010s, with four cabins for eight guests and a crew of three. A representative profile of the raised-pilothouse yacht favoured for coastal cruising from South Florida to the Bahamas.",
     opportunityNotes:
-      "A raised pilothouse gives a protected helm and better visibility on longer passages. At this age the value sits in engine hours, electronics upgrades and the condition of exterior teak and glazing.",
+      "A raised pilothouse gives a protected helm and better visibility on longer passages. At this age the value sits in engine hours, electronics upgrades and the condition of exterior teak and glazing. Eight guests in four cabins with a crew of three suit a family or small group that wants a manageable yacht. For GRP of this age, a buyer should ask for the osmosis history and check deck cores around hardware. Crossings between South Florida and the Bahamas depend on season and weather, so schedule the sea trial with that in mind.",
     usageProfile: null,
     condition: null,
     featured: false,
