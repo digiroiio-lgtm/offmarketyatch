@@ -13,6 +13,7 @@ import SampleInventoryNotice from "@/components/SampleInventoryNotice";
 import SchemaOrg from "@/components/SchemaOrg";
 import ListingInquiryForm from "@/components/forms/ListingInquiryForm";
 import { compactUsd, relativeDayLabel } from "@/lib/format";
+import { tpl } from "@/lib/i18n";
 import {
   getAllOpportunitySlugs,
   getOpportunityBySlug,
@@ -45,29 +46,37 @@ function listingSpecificFaqs(opportunity: PublicOpportunity): FAQ[] {
     const low = compactUsd(opportunity.priceMin * 0.1);
     const high = compactUsd(opportunity.priceMax * 0.1);
     faqs.push({
-      question: `What does a ${opportunity.lengthDisplay} ${kind} like this cost to run?`,
-      answer: `On the common rule of thumb of about ten percent of value a year, a yacht in the ${opportunity.priceLabel} range costs roughly ${low}–${high} a year to run. ${
+      question: tpl("What does a {size} {kind} like this cost to run?", {
+        size: opportunity.lengthDisplay,
+        kind,
+      }),
+      answer: tpl(
         (opportunity.crew ?? 0) > 2
-          ? "Crew is usually the largest line, ahead of dockage, insurance, maintenance and a refit reserve."
-          : "With little or no permanent crew, dockage, insurance and maintenance are usually the largest lines."
-      } Actual costs move with usage, crew size and flag.`,
+          ? "On the common rule of thumb of about ten percent of value a year, a yacht in the {price} range costs roughly {low}–{high} a year to run. Crew is usually the largest line, ahead of dockage, insurance, maintenance and a refit reserve. Actual costs move with usage, crew size and flag."
+          : "On the common rule of thumb of about ten percent of value a year, a yacht in the {price} range costs roughly {low}–{high} a year to run. With little or no permanent crew, dockage, insurance and maintenance are usually the largest lines. Actual costs move with usage, crew size and flag.",
+        { price: opportunity.priceLabel, low, high }
+      ),
     });
   }
 
   if (opportunity.guests !== null && opportunity.cabins !== null && opportunity.crew !== null) {
     faqs.push({
-      question: `How many guests and crew does this ${kind} take?`,
-      answer: `It accommodates ${opportunity.guests} guests in ${opportunity.cabins} cabins, with a crew of ${opportunity.crew}. ${
+      question: tpl("How many guests and crew does this {kind} take?", { kind }),
+      answer: tpl(
         opportunity.crew <= 2
-          ? "At this size many owners run the yacht themselves, with a freelance captain for longer passages."
-          : "At this size a permanent professional crew is standard, so crew payroll and rotation are part of ownership from day one."
-      }`,
+          ? "It accommodates {guests} guests in {cabins} cabins, with a crew of {crew}. At this size many owners run the yacht themselves, with a freelance captain for longer passages."
+          : "It accommodates {guests} guests in {cabins} cabins, with a crew of {crew}. At this size a permanent professional crew is standard, so crew payroll and rotation are part of ownership from day one.",
+        { guests: opportunity.guests, cabins: opportunity.cabins, crew: opportunity.crew }
+      ),
     });
   }
 
   faqs.push({
-    question: `Where is this ${kind} based?`,
-    answer: `Its published cruising area is ${opportunity.locationPublic}. The exact position is withheld and shared only once a request has been qualified.`,
+    question: tpl("Where is this {kind} based?", { kind }),
+    answer: tpl(
+      "Its published cruising area is {area}. The exact position is withheld and shared only once a request has been qualified.",
+      { area: opportunity.locationPublic }
+    ),
   });
 
   return faqs;
@@ -198,7 +207,6 @@ export default async function OpportunityDetailPage(
   // Section headings name this yacht rather than repeating the same words on
   // every listing page.
   const yachtLabel = `${headingLength} ${opportunity.type.toLowerCase()}`;
-  const builtLabel = `${opportunity.buildRegion.replace(/ Build$/, "")}-built ${opportunity.type.toLowerCase()}`;
 
   const specs = [
     { term: "Length", value: opportunity.lengthDisplay },
@@ -324,14 +332,14 @@ export default async function OpportunityDetailPage(
           <div className="grid gap-14 lg:grid-cols-[1.15fr_0.85fr]">
             <div>
               <h2 className="display text-[28px] text-ink sm:text-[34px]">
-                Why this {yachtLabel} matters
+                {tpl("Why this {yacht} matters", { yacht: yachtLabel })}
               </h2>
               <p className="mt-5 text-[17px] leading-[1.75] text-ink-muted">
                 {opportunity.opportunityNotes}
               </p>
 
               <h3 className="mt-11 text-[19px] font-semibold text-ink">
-                About this {builtLabel}
+                {tpl("About this {kind} ({region})", { kind: opportunity.type.toLowerCase(), region: opportunity.buildRegion })}
               </h3>
               <p className="mt-4 text-[16.5px] leading-[1.75] text-ink-muted">
                 {opportunity.descriptionPublic}
@@ -343,7 +351,7 @@ export default async function OpportunityDetailPage(
             </div>
 
             <div>
-              <h2 className="label-mono mb-5 text-accent">{yachtLabel} specification</h2>
+              <h2 className="label-mono mb-5 text-accent">{tpl("{yacht} specification", { yacht: yachtLabel })}</h2>
               <dl className="border-t border-line">
                 {specs.map((row) => (
                   <div
@@ -370,7 +378,7 @@ export default async function OpportunityDetailPage(
           <LockedDetails
             fields={opportunity.lockedFields}
             reference={opportunity.reference}
-            heading={`What is withheld on ${opportunity.reference}`}
+            heading={tpl("What is withheld on {reference}", { reference: opportunity.reference })}
             href="#request-details"
           />
         </div>
@@ -384,7 +392,7 @@ export default async function OpportunityDetailPage(
       </section>
 
       <div className="defer-render">
-        <FAQSection faqs={profileFaqs(opportunity)} heading={`Questions about this ${yachtLabel}`} />
+        <FAQSection faqs={profileFaqs(opportunity)} heading={tpl("Questions about this {yacht}", { yacht: yachtLabel })} />
         <div className="container-site -mt-6 pb-10">
           <Link
             href="/private-market-intelligence/off-market-yacht-confidentiality"
@@ -403,7 +411,7 @@ export default async function OpportunityDetailPage(
               id="related-heading"
               className="display mb-8 text-[28px] text-ink sm:text-[32px]"
             >
-              Opportunities comparable to {opportunity.reference}
+              {tpl("Opportunities comparable to {reference}", { reference: opportunity.reference })}
             </h2>
             <OpportunityGrid opportunities={related} columns={3} compact />
           </div>
