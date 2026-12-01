@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "gsc": {
+      "type": "http",
+      "url": "${GSC_MCP_URL}"
+    },
+    "ga4": {
+      "type": "http",
+      "url": "${GA4_MCP_URL}"
+    }
+  }
+}

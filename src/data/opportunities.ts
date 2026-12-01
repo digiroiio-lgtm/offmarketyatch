@@ -422,7 +422,7 @@ export const OPPORTUNITY_RECORDS: OpportunityRecord[] = [
     descriptionPublic:
       "A Dutch-built semi-displacement yacht delivered in 2021, currently cruising the US East Coast on a seasonal Northeast-to-Florida pattern. Owner-operated with a permanent crew of seven and a comprehensive maintenance history from delivery.",
     opportunityNotes:
-      "A 2021 Dutch hull with an unbroken maintenance record and a US cruising history is unusually straightforward to survey and import-clear for an American buyer.",
+      "A 2021 Dutch hull with an unbroken maintenance record and a US cruising history is unusually straightforward to survey and import-clear for an American buyer. Semi-displacement hulls of this size cruise efficiently on long coastal passages, which suits the seasonal pattern most East Coast owners follow.",
     usageProfile: "Private use, no charter history",
     condition: "In service, warranty items closed",
     featured: false,
@@ -692,7 +692,7 @@ export const OPPORTUNITY_RECORDS: OpportunityRecord[] = [
     descriptionPublic:
       "A Dutch-built displacement yacht approaching 200 ft, comprehensively refitted in 2021 including machinery survey items, new tenders and updated bridge electronics. Operated commercially with an established charter record in the Western Mediterranean.",
     opportunityNotes:
-      "The 2021 refit closed the major five-year survey items, which is where most of the unbudgeted cost sits when buying a hull of this vintage.",
+      "The 2021 refit closed the major five-year survey items, which is where most of the unbudgeted cost sits when buying a hull of this vintage. Any buyer interest would start with class status, the charter history and crew continuity; nothing here indicates that the yacht is for sale.",
     usageProfile: "Charter and owner use",
     condition: "Refit completed 2021",
     featured: false,
@@ -746,7 +746,7 @@ export const OPPORTUNITY_RECORDS: OpportunityRecord[] = [
     descriptionPublic:
       "An Italian-built raised-pilothouse yacht refitted in 2023, currently based in the Bahamas on a year-round programme. Shallow enough for Exumas cruising while retaining full-beam owner accommodation on the main deck.",
     opportunityNotes:
-      "The draft is the point here: this is one of the few yachts over 120 ft that can work the Bahamian banks without constant tide planning.",
+      "The draft is the point here: this is one of the few yachts over 120 ft that can work the Bahamian banks without constant tide planning. A raised pilothouse also gives the helm protection and visibility on longer open-water passages, which suits a year-round programme rather than seasonal use.",
     usageProfile: "Private use",
     condition: "Refit completed 2023",
     featured: false,
@@ -800,7 +800,7 @@ export const OPPORTUNITY_RECORDS: OpportunityRecord[] = [
     descriptionPublic:
       "An American-built sportfish-influenced motor yacht refitted in 2024, running a Newport-to-Palm Beach seasonal pattern. Repowered during the refit with full documentation and a transferable service agreement.",
     opportunityNotes:
-      "A repower this recent removes the single largest deferred-maintenance risk on a boat of this age, and it is documented rather than claimed.",
+      "A repower this recent removes the single largest deferred-maintenance risk on a boat of this age, and it is documented rather than claimed. For a buyer the diligence focus shifts from machinery to hull, systems and the transferable service agreement, which should be read in full before an offer.",
     usageProfile: "Private use",
     condition: "Repowered 2024",
     featured: false,
@@ -1178,7 +1178,7 @@ export const OPPORTUNITY_RECORDS: OpportunityRecord[] = [
     descriptionPublic:
       "An Italian flybridge refitted in 2023 and based in San Diego, running a Southern California and Baja programme. Zero-speed stabilisers fitted during the refit alongside new generators and shore power.",
     opportunityNotes:
-      "West Coast yachts in this bracket see far less humidity and salt loading than their Florida equivalents, and it shows in the survey.",
+      "West Coast yachts in this bracket see far less humidity and salt loading than their Florida equivalents, and it shows in the survey. The stabiliser and generator work also makes the yacht better suited to longer coastal passages, which is where most West Coast owners want to take a yacht of this size.",
     usageProfile: "Private use",
     condition: "Refit completed 2023",
     featured: false,
@@ -1232,7 +1232,7 @@ export const OPPORTUNITY_RECORDS: OpportunityRecord[] = [
     descriptionPublic:
       "A Northern European displacement superyacht that came out of a substantial 2024 refit covering interiors, machinery survey items and a full repaint. Now positioned in Florida ahead of the Caribbean season.",
     opportunityNotes:
-      "The refit brought the yacht through its major survey cycle. For a buyer, that converts a large, uncertain near-term cost into a known and documented one.",
+      "The refit brought the yacht through its major survey cycle. For a buyer, that converts a large, uncertain near-term cost into a known and documented one. The remaining questions are crew continuity and how the yacht has been positioned for charter, both of which affect running costs in the first seasons of ownership.",
     usageProfile: "Private use with select charter",
     condition: "Major refit 2024",
     featured: false,
@@ -1286,7 +1286,7 @@ export const OPPORTUNITY_RECORDS: OpportunityRecord[] = [
     descriptionPublic:
       "A Turkish-built steel and aluminium yacht operating an Eastern Mediterranean charter programme, with strong seasonal occupancy and a full commercial certification package in place.",
     opportunityNotes:
-      "The existing charter book can transfer with the yacht where the buyer wants it to. That is unusual and worth quantifying early, because it changes the effective cost of ownership.",
+      "The existing charter book can transfer with the yacht where the buyer wants it to. That is unusual and worth quantifying early, because it changes the effective cost of ownership. Buyers who do not want charter should still review the commercial certification, because keeping it can support resale to the large charter-focused buyer pool in this region.",
     usageProfile: "Charter operation",
     condition: "Commercially certified",
     featured: false,
@@ -1340,7 +1340,7 @@ export const OPPORTUNITY_RECORDS: OpportunityRecord[] = [
     descriptionPublic:
       "A 2024 American-built express cruiser with under 120 hours, kept in South Florida and used for Bahamas crossings. Owner-operable with a single crew cabin, joystick docking and the full electronics package.",
     opportunityNotes:
-      "Current-year condition without the current-year delivery queue. At this size the buyer is usually the operator, and the joystick and stabiliser specification is what makes that realistic.",
+      "Current-year condition without the current-year delivery queue. At this size the buyer is usually the operator, and the joystick and stabiliser specification is what makes that realistic. For a first yacht of this size, the joystick docking and owner-operable layout matter more than outright speed, and service history should still be checked line by line.",
     usageProfile: "Low-hour, owner-operated",
     condition: "Under 120 engine hours",
     featured: false,
@@ -1394,7 +1394,7 @@ export const OPPORTUNITY_RECORDS: OpportunityRecord[] = [
     descriptionPublic:
       "An Italian tri-deck refitted in 2022, based in South Florida and run privately with a full-time crew. Documented maintenance from new and a single ownership since delivery.",
     opportunityNotes:
-      "Single ownership from new with continuous records is the cleanest history a buyer can get at this size, and it shortens the diligence process considerably.",
+      "Single ownership from new with continuous records is the cleanest history a buyer can get at this size, and it shortens the diligence process considerably. At this size, the questions that remain are class status, the date of the next major survey and whether the full-time crew would stay on with a new owner.",
     usageProfile: "Private use, no charter history",
     condition: "Refit completed 2022",
     featured: false,
@@ -1610,7 +1610,7 @@ export const OPPORTUNITY_RECORDS: OpportunityRecord[] = [
     descriptionPublic:
       "A Northern European performance cruising sloop built in 2008 and refitted in 2020, currently cruising the Eastern Mediterranean. Aluminum hull, a new rig in the refit and accommodation for eight guests.",
     opportunityNotes:
-      "Large aluminum sloops from Northern European yards hold value well, and a recent rig replacement removes the largest single cost a new owner would otherwise face.",
+      "Large aluminum sloops from Northern European yards hold value well, and a recent rig replacement removes the largest single cost a new owner would otherwise face. A buyer should still commission a full rig and sail inspection, an aluminium hull survey and a sea trial in a breeze, because performance yachts reveal most under load.",
     usageProfile: "Private use, occasional charter",
     condition: "Refit completed 2020",
     featured: false,

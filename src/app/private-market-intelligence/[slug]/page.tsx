@@ -3,6 +3,7 @@ import LocaleLink from "@/components/LocaleLink";
 import { notFound } from "next/navigation";
 
 import AnswerBlock from "@/components/AnswerBlock";
+import ArticleCTA from "@/components/ArticleCTA";
 import Breadcrumb from "@/components/Breadcrumb";
 import FAQSection from "@/components/FAQSection";
 import DataTable from "@/components/DataTable";
@@ -105,6 +106,12 @@ export default async function ArticlePage(
           {article.keyTakeaway && (
             <div className="container-prose mb-10">
               <KeyTakeaway text={article.keyTakeaway} />
+              <ArticleCTA
+                slug={article.slug}
+                secondary={article.inventoryLinks.find(
+                  (link) => link.href !== "/request-private-access"
+                )}
+              />
             </div>
           )}
           <div className="container-prose prose-editorial">

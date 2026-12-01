@@ -77,7 +77,7 @@ export default function HomePage() {
               </div>
 
               <h1 className="display mt-6 max-w-3xl text-[38px] text-ink-inverse sm:text-[52px] lg:text-[60px]">
-                Discover yachts
+                Off-market yachts for sale,
                 <br />
                 before they reach the market.
               </h1>
@@ -162,6 +162,22 @@ export default function HomePage() {
           <div id="search-heading" className="sr-only">
             Private market search
           </div>
+          <nav aria-label="Browse by budget" className="mb-8 flex flex-wrap gap-2">
+            {[
+              { label: "Under $5M", href: "/yachts-for-sale-under-5-million" },
+              { label: "Under $10M", href: "/yachts-for-sale-under-10-million" },
+              { label: "$10M – $25M", href: "/yachts-for-sale-10-million-25-million" },
+              { label: "Over $25M", href: "/superyachts-for-sale-over-25-million" },
+            ].map((band) => (
+              <LocaleLink
+                key={band.href}
+                href={band.href}
+                className="label-mono border border-line-strong px-3 py-2 text-ink-muted transition-colors hover:border-ink hover:text-ink"
+              >
+                {band.label}
+              </LocaleLink>
+            ))}
+          </nav>
           <MarketExplorer opportunities={all} />
         </div>
       </section>
@@ -413,9 +429,9 @@ export default function HomePage() {
                 body: "What a pocket listing is, who holds them, and what it means for price discovery.",
               },
               {
-                href: "/private-market-intelligence/off-market-vs-public-yacht-listings",
-                title: "Off-Market vs Public Yacht Listings",
-                body: "A direct comparison across price, choice, speed, diligence and negotiating position.",
+                href: "/private-market-intelligence/how-to-buy-a-10-million-dollar-yacht",
+                title: "10 Million Dollar Yachts",
+                body: "What $10M buys in length, age and crew, what it costs to run, and how to buy one.",
               },
               {
                 href: "/private-market-intelligence/how-to-buy-a-yacht-in-florida",

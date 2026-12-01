@@ -15,6 +15,7 @@ export const metadata: Metadata = {
     description:
       "Yacht refit, production management, and owner representation. Mediterranean reach from Antalya Freezone.",
     url: canonical("/partners/mox-yacht"),
+    images: [{ url: "/og-default.jpg", width: 1200, height: 630, alt: "MOX YACHT — Marine Infrastructure Partner" }],
   },
 };
 
