@@ -49,7 +49,7 @@ function isInsideTranslateCall(node, source) {
     if (
       ts.isCallExpression(current) &&
       ts.isIdentifier(current.expression) &&
-      current.expression.text === "t"
+      (current.expression.text === "t" || current.expression.text === "tpl")
     ) return true;
     current = current.parent;
   }
@@ -96,6 +96,15 @@ function isInsideOptionsArray(node, source, fileName) {
   return false;
 }
 
+/** True when the literal is itself the first argument of t(locale, …) or tpl(…). */
+function isDirectTranslateArgument(node) {
+  const call = node.parent;
+  if (!call || !ts.isCallExpression(call) || !ts.isIdentifier(call.expression)) return false;
+  if (call.expression.text === "t") return call.arguments?.[1] === node;
+  if (call.expression.text === "tpl") return call.arguments?.[0] === node;
+  return false;
+}
+
 function isLeadValidationMessage(node, source) {
   let current = node.parent;
   while (current && current !== source) {
@@ -103,7 +112,8 @@ function isLeadValidationMessage(node, source) {
       ts.isNewExpression(current) &&
       ts.isIdentifier(current.expression) &&
       current.expression.text === "LeadValidationError" &&
-      current.arguments?.[0] === node
+      // (field, message): the field name is an identifier, only the message is copy.
+      current.arguments?.[1] === node
     ) return true;
     current = current.parent;
   }
@@ -132,7 +142,10 @@ function collectStrings(fileName, sourceText, output) {
         text.length > 1 &&
         !text.startsWith("/") &&
         !/^https?:\/\//i.test(text) &&
-        !/^[A-Z0-9_:-]{3,}$/.test(text)
+        !/^[A-Z0-9_:-]{3,}$/.test(text) &&
+        // A lone lowercase token in code ("yes", "unknown", "silhouette") is a
+        // value or identifier, not copy — unless it is passed straight to t().
+        !(/^[a-z][a-z0-9_-]*$/.test(text) && !isDirectTranslateArgument(node))
       ) add(output, text, fileName);
     }
     ts.forEachChild(node, (child) => visit(child, key));

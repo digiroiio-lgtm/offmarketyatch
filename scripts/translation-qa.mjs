@@ -25,6 +25,26 @@ const PROTECTED = /\b(OffMarketYacht|OMY-\d{4}|MOX YACHT|Lürssen|Feadship|Benet
 function escapeRegExp(value) {
   return value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 }
+/**
+ * Whether a translation uses a glossary term, allowing for inflection: every
+ * word of the term must start a word in the translation once its last two
+ * letters are dropped and umlauts/accents are folded ("qualifizierte Käufer"
+ * matches "qualifizierten Käufern", "Privatverkauf" matches "Privatverkäufe").
+ */
+const fold = (text) => text.toLowerCase().normalize("NFD").replace(/\p{M}/gu, "");
+function usesTerm(target, term) {
+  const text = fold(target);
+  if (text.includes(fold(term))) return true;
+  const words = text.split(/[^\p{L}\p{N}]+/u).filter(Boolean);
+  return fold(term)
+    .split(/[^\p{L}\p{N}]+/u)
+    .filter(Boolean)
+    .every((word) => {
+      const stem = word.length > 5 ? word.slice(0, -2) : word;
+      return words.some((candidate) => candidate.startsWith(stem));
+    });
+}
+
 const numbersIn = (text) => (text.match(/\d+(?:[.,]\d+)*/g) ?? []).map((n) => n.replace(/[.,]/g, ""));
 
 let failed = false;
@@ -42,6 +62,8 @@ for (const locale of LOCALES) {
     for (const name of source.match(PROTECTED) ?? []) {
       if (!target.includes(name)) errors.push(`protected name "${name}" lost: "${source}"`);
     }
+    const placeholders = (text) => (text.match(/\{\w+\}/g) ?? []).sort().join(" ");
+    if (placeholders(source) !== placeholders(target)) errors.push(`placeholders changed: "${source}"`);
     const sourceNumbers = numbersIn(source);
     const targetNumbers = new Set(numbersIn(target));
     for (const n of sourceNumbers) {
@@ -49,7 +71,7 @@ for (const locale of LOCALES) {
     }
     for (const term of glossary[locale] ?? []) {
       if (new RegExp("\\b" + escapeRegExp(term.source) + "\\b", "i").test(source) &&
-          !target.toLowerCase().includes(term.target.toLowerCase())) {
+          !usesTerm(target, term.target)) {
         errors.push(`glossary "${term.source}" -> "${term.target}" not used: "${source}"`);
       }
     }

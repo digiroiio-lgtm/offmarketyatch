@@ -520,10 +520,92 @@ export function displayYachtText(locale: Locale, source: string): string {
 }
 
 
+/**
+ * Fill a `{name}` template with values. Use it for any user-facing sentence
+ * that contains dynamic data, so the whole sentence is one catalog entry
+ * ("Why this {yacht} matters") instead of fragments that cannot be
+ * translated with the right word order.
+ */
+export function tpl(source: string, values: Record<string, string | number>): string {
+  return source.replace(/\{(\w+)\}/g, (match, name: string) =>
+    name in values ? String(values[name]) : match
+  );
+}
+
+interface Template {
+  source: string;
+  names: string[];
+  pattern: RegExp;
+}
+
+let templates: Template[] | null = null;
+
+/** Every catalog key with `{name}` placeholders, compiled to a matcher. */
+function catalogTemplates(): Template[] {
+  if (templates) return templates;
+  const keys = new Set<string>([
+    ...Object.keys(MESSAGES),
+    ...Object.values(GENERATED_TRANSLATIONS).flatMap((catalog) => Object.keys(catalog ?? {})),
+  ]);
+  templates = [...keys]
+    // A template needs literal words around its placeholders; a bare "{reference}"
+    // would match every string.
+    .filter((key) => /\{\w+\}/.test(key) && /\p{L}{3,}/u.test(key.replace(/\{\w+\}/g, "")))
+    .map((source) => {
+      const names: string[] = [];
+      const body = source
+        .split(/(\{\w+\})/)
+        .map((part) => {
+          const placeholder = part.match(/^\{(\w+)\}$/);
+          if (placeholder) {
+            names.push(placeholder[1]);
+            return "(.+?)";
+          }
+          return part.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+        })
+        .join("");
+      return { source, names, pattern: new RegExp("^" + body + "$") };
+    });
+  return templates;
+}
+
+/** Translate the yacht vocabulary inside a template value, in any letter case. */
+function translateTemplateValue(locale: Locale, value: string): string {
+  const terms = [
+    "North American Build", "Northern European Build", "Mediterranean Build", "European Build",
+    "Italian Build", "British Build", "Dutch Build", "German Build", "Turkish Build", "Asian Build",
+    "Explorer Yacht", "Motor Yacht", "Sailing Yacht", "Sport Yacht", "Superyacht", "Catamaran", "Trimaran",
+  ];
+  if (locale === "en") return value;
+  return terms.reduce((result, term) => {
+    // Exact lookup only: going through t() could match templates again.
+    const translated = lookup(locale, term);
+    if (!translated) return result;
+    return result.replace(new RegExp(term.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "gi"), translated);
+  }, value);
+}
+
+function lookup(locale: SupportedLocale, key: string): string | undefined {
+  return MESSAGES[key]?.[locale] ?? GENERATED_TRANSLATIONS[locale]?.[key];
+}
+
 export function t(locale: Locale, source: string): string {
   if (locale === "en" || !source) return source;
   const normalized = source.replace(/\s+/g, " ").trim();
-  const message = MESSAGES[normalized]?.[locale] ?? GENERATED_TRANSLATIONS[locale]?.[normalized];
+  let message = lookup(locale, normalized);
+  if (!message) {
+    // A sentence rendered from a template: match it back to its catalog key.
+    for (const template of catalogTemplates()) {
+      const match = normalized.match(template.pattern);
+      const target = match && lookup(locale, template.source);
+      if (!match || !target) continue;
+      const values = Object.fromEntries(
+        template.names.map((name, index) => [name, translateTemplateValue(locale, match[index + 1])])
+      );
+      message = tpl(target, values);
+      break;
+    }
+  }
   if (!message) return source;
   const leading = source.match(/^\s*/)?.[0] ?? "";
   const trailing = source.match(/\s*$/)?.[0] ?? "";

@@ -51,11 +51,16 @@ export async function generateMetadata(
 ): Promise<Metadata> {
   const { landing } = await props.params;
   if (isLocale(landing)) {
-    const title = "Off-Market Yachts for Sale | Private Yacht Opportunities — OffMarketYacht";
+    // Inline literals so the extractor picks them up; the root layout's title
+    // template adds the brand, so it is not repeated here.
     return localizedPageMetadata(landing, "/", {
-      title,
+      title: "Off-Market Yachts for Sale | Private Yacht Opportunities",
       description: SITE.description,
-      openGraph: { type: "website", title, description: SITE.description },
+      openGraph: {
+        type: "website",
+        title: "Off-Market Yachts for Sale | Private Yacht Opportunities",
+        description: SITE.description,
+      },
     });
   }
   const page = getLandingPage(landing);
