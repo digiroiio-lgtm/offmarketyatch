@@ -8,8 +8,6 @@ export const SITE = {
   description:
     "Confidential, off-market yacht opportunities from a private international network: motor yachts, explorer yachts and superyachts in Florida and the USA.",
   email: "private@offmarketyacht.com",
-  phoneDisplay: "+1 (954) 388-0129",
-  phoneHref: "+19543880129",
 } as const;
 
 export interface NavItem {
