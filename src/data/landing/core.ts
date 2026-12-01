@@ -171,6 +171,20 @@ export const CORE_PAGES: LandingPage[] = [
     inventoryHeading: "Luxury opportunities by value",
     emptyMessage:
       "No opportunities in this bracket are currently published. Tell us what you are looking for and we will search the private market.",
+    keyTakeaway:
+      "A luxury yacht has no formal threshold. In practice the term covers yachts with permanent professional crew, custom or semi-custom construction and an owner-driven specification, generally above roughly 80 feet and $5 million. Buyers should check maintenance records, the last major survey, class or flag conditions, engine hours and charter history before assuming anything about condition.",
+    table: {
+      caption: "Checks before buying a luxury yacht",
+      columns: ["Check", "What it reveals", "Why it matters"],
+      rows: [
+        ["Maintenance records", "Upkeep since delivery", "Shows schedule-led or budget-led maintenance"],
+        ["Last major survey", "Date and scope of inspection", "Shows how recently condition was assessed"],
+        ["Class or flag conditions", "Outstanding certification items", "Verifies open certification items"],
+        ["Engine and generator hours", "Usage against service intervals", "Shows whether service is on schedule"],
+        ["Charter history", "Whether the yacht was chartered", "A chartered yacht has worked harder"],
+      ],
+      note: "Assume nothing is included until it appears on the inventory schedule.",
+    },
     answers: [
       {
         question: "What counts as a luxury yacht?",
@@ -239,6 +253,18 @@ export const CORE_PAGES: LandingPage[] = [
     inventoryHeading: "Superyacht opportunities by length",
     emptyMessage:
       "No superyacht opportunities are currently published. Submit your criteria — builder, length, budget ceiling, timeline — and we will approach the private market on your behalf.",
+    keyTakeaway:
+      "A superyacht is generally a professionally crewed yacht above roughly 100 feet, or about 30 metres. Well-maintained vessels in the 100–120 foot range currently start in the region of $5 million to $10 million. Crew needs scale with length and use, and the sale typically takes two to four months from agreed terms to closing.",
+    table: {
+      caption: "Crew guide by yacht length",
+      columns: ["Length", "Typical crew", "Context"],
+      rows: [
+        ["100–120 feet", "Rule of thumb: one per ten feet", "Well-maintained used entry point"],
+        ["130 feet", "Six to eight", "Privately used"],
+        ["200 feet", "Twenty or more", "Charter use, rotational engineering and interior team"],
+      ],
+      note: "Annual running costs are conventionally estimated at around ten percent of value.",
+    },
     answers: [
       {
         question: "What is a superyacht?",
@@ -315,6 +341,18 @@ export const CORE_PAGES: LandingPage[] = [
     inventoryHeading: "Opportunities over 165 ft",
     emptyMessage:
       "No opportunities over 165 ft are currently published. At this level most inventory is never published at all — tell us your requirement and we will approach the market directly.",
+    keyTakeaway:
+      "Mega yacht is generally applied above roughly 165 feet, where a vessel is commercial-scale with a crew in the teens or twenties. Price is usually on request rather than a published range, and disclosure follows a structured process. Realistic timing from first contact to closing is three to six months.",
+    table: {
+      caption: "Size terms in the yacht market",
+      columns: ["Term", "Typical length", "Notes"],
+      rows: [
+        ["Superyacht", "Above roughly 100 feet", "Terms overlap with mega yacht"],
+        ["Mega yacht", "Above roughly 165 feet", "Largest tier, commercial-scale vessels"],
+        ["Gigayacht", "Above 300 feet", "Used by some in the market"],
+      ],
+      note: "Neither superyacht nor mega yacht is formally defined.",
+    },
     answers: [
       {
         question: "What is the difference between a superyacht and a mega yacht?",

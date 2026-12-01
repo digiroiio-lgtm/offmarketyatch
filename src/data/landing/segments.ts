@@ -568,6 +568,18 @@ export const SEGMENT_PAGES: LandingPage[] = [
     inventoryHeading: "Opportunities from 80 to 100 ft",
     emptyMessage:
       "Nothing is currently published in this size band. It is the fastest-moving segment we track — submit your criteria and we will search directly.",
+    keyTakeaway:
+      "Yachts of 80–100 feet form the broadest and most active part of the large-yacht market. Most owners at 80 feet run with a captain, while by 100 feet a crew of three or four is normal. Running costs are broadly $300,000–$900,000 per year, depending on usage and crew size.",
+    table: {
+      caption: "Crew and dockage by yacht length",
+      columns: ["Length", "Typical crew", "Buyer note"],
+      rows: [
+        ["80 feet", "Captain, perhaps a mate", "Most owners still run this way"],
+        ["100 feet", "Three or four crew", "Typical for extended cruising"],
+        ["Above 100 feet", "—", "Berth availability tightens noticeably"],
+      ],
+      note: "Resale is stronger here than anywhere else in the large-yacht market.",
+    },
     answers: [
       {
         question: "Do you need crew for an 80 to 100 foot yacht?",
