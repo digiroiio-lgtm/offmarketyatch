@@ -77,13 +77,11 @@ export function organizationSchema() {
     image: `${SITE.url}/og-default.jpg`,
     description: SITE.description,
     email: SITE.email,
-    telephone: SITE.phoneDisplay,
     contactPoint: [
       {
         "@type": "ContactPoint",
         contactType: "sales",
         email: SITE.email,
-        telephone: SITE.phoneDisplay,
         areaServed: ["US", "Worldwide"],
         availableLanguage: ["English"],
       },

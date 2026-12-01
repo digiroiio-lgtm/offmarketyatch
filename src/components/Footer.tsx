@@ -26,12 +26,6 @@ export default function Footer() {
               >
                 {SITE.email}
               </a>
-              <a
-                href={`tel:${SITE.phoneHref}`}
-                className="block transition-colors hover:text-white"
-              >
-                {SITE.phoneDisplay}
-              </a>
             </div>
           </div>
 
