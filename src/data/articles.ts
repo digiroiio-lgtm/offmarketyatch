@@ -14,6 +14,7 @@ import {
   mergeSources,
   type SourceNotes,
 } from "@/data/sources";
+import type { OpportunityQuery } from "@/lib/opportunities";
 import type { ContentTable } from "@/lib/types";
 
 export interface ArticleSection {
@@ -50,6 +51,19 @@ export interface Article {
   inventoryLinks: { href: string; label: string }[];
   /** References and caveats for tax, duty or contract claims in this article. */
   sources?: SourceNotes;
+  /**
+   * Live profiles in the budget the article is about, shown under the short
+   * answers with their current count — gives a searcher a reason to click on.
+   */
+  inventoryPreview?: {
+    heading: string;
+    query: OpportunityQuery;
+    /** Order the cards by how close their published price range is to this. */
+    nearPrice?: number;
+    limit: number;
+    href: string;
+    label: string;
+  };
 }
 
 export const ARTICLES: Article[] = [
@@ -479,6 +493,8 @@ export const ARTICLES: Article[] = [
     readingMinutes: 8,
     published: "2026-06-30",
     updated: "2026-09-03",
+    keyTakeaway:
+      "Buying a yacht privately means defining specific acquisition criteria, engaging a representative with genuine owner relationships, reviewing masked opportunities, making an offer subject to survey and sea trial, completing diligence, and closing through an escrow agent with maritime counsel on both sides. Confidentiality affects the search, not the contract.",
     intro: [
       "A private purchase differs from a public one in how the yacht is found, not in how it is bought. The contractual machinery is identical. What changes is everything that happens before the offer.",
     ],
@@ -594,6 +610,8 @@ export const ARTICLES: Article[] = [
     readingMinutes: 7,
     published: "2026-07-07",
     updated: "2026-09-04",
+    keyTakeaway:
+      "To buy a yacht in Florida, survey it in Fort Lauderdale, Miami or Palm Beach, and close in Florida, where total sales tax on a vessel is capped at $18,000 according to the Florida Department of Revenue. Listed inventory peaks around the Fort Lauderdale show in late October and in spring; off-market opportunity is less seasonal.",
     intro: [
       "More large yachts change hands in Florida than anywhere else in the United States, and the reasons are structural rather than accidental. Understanding them makes the process substantially easier.",
     ],
@@ -791,6 +809,8 @@ export const ARTICLES: Article[] = [
     readingMinutes: 6,
     published: "2026-07-21",
     updated: "2026-08-31",
+    keyTakeaway:
+      "Fort Lauderdale's reputation rests on infrastructure density: more than three hundred miles of navigable inland waterways, the largest concentration of yacht refit and repair capacity in the Western Hemisphere, and the Fort Lauderdale International Boat Show, the largest in-water show anywhere. Buyers can survey, haul and get a second engineering opinion in a single day.",
     intro: [
       "Fort Lauderdale earns its reputation on infrastructure. For a buyer, that infrastructure translates into practical advantages that are worth planning around.",
     ],
@@ -884,6 +904,8 @@ export const ARTICLES: Article[] = [
     readingMinutes: 5,
     published: "2026-07-28",
     updated: "2026-08-27",
+    keyTakeaway:
+      "Miami's inventory is weighted toward sport yachts, express cruisers and performance flybridge vessels, between roughly 60–120 ft. That reflects an owner base that runs boats often for day use and Bahamas trips, so buyers should expect more hours than a seasonal market produces. Check hours against the service schedule.",
     intro: [
       "Miami is not a smaller Fort Lauderdale. It is a different market with a different vessel profile, and the diligence emphasis shifts accordingly.",
     ],
@@ -1296,9 +1318,9 @@ export const ARTICLES: Article[] = [
       },
     ],
     related: [
+      "how-to-buy-a-5-million-dollar-yacht",
+      "how-to-buy-a-25-million-dollar-yacht",
       "how-much-does-a-superyacht-cost",
-      "buying-a-refitted-superyacht",
-      "yacht-survey-and-sea-trial-explained",
     ],
     inventoryLinks: [
       { href: "/yachts-for-sale-under-10-million", label: "Yachts for sale under $10M" },
@@ -1306,6 +1328,332 @@ export const ARTICLES: Article[] = [
       { href: "/yachts-for-sale-100-130-feet", label: "100–130 ft opportunities" },
       { href: "/request-private-access", label: "Register your criteria" },
     ],
+    inventoryPreview: {
+      heading: "Current profiles around $10 million",
+      query: { priceBands: ["5m-10m", "10m-25m"] },
+      nearPrice: 10_000_000,
+      limit: 6,
+      href: "/yachts-for-sale-under-10-million",
+      label: "All yachts under $10M",
+    },
+  },
+
+  {
+    slug: "how-to-buy-a-5-million-dollar-yacht",
+    title: "5 Million Dollar Yachts: What $5M Buys and How to Buy One",
+    metaTitle: "$5 Million Yacht: Size, Crew, Running Costs & How to Buy",
+    metaDescription: "A $5 million yacht is typically 60–100 ft, with 0–2 permanent crew and $200k–$500k a year to run. What the budget buys, and how to buy one.",
+    standfirst: "Length, crew and running costs at the entry point of the private yacht market.",
+    cluster: "Buying",
+    readingMinutes: 6,
+    published: "2026-12-01",
+    updated: "2026-12-01",
+    keyTakeaway: "A $5 million yacht is typically 60–100 ft: a recent production flybridge or sport yacht, or an older semi-custom vessel. Below about 80 ft many owners run the boat themselves, while longer yachts normally carry one or two permanent crew. Plan for $200k–$500k a year in running costs, and weight service history above age.",
+    intro: [
+      "At a budget of five million dollars you are generally looking at yachts of roughly 60–100 ft: production and semi-custom vessels, many of them owner-operable or run with one or two crew rather than a full complement.",
+      "This guide sets out what a $5M yacht typically is, what it costs to run, how it compares with the $10M bracket, and which checks matter most at this size.",
+    ],
+    answers: [
+      {
+        question: "What can you buy for $5M?",
+        answer: "Usually a 60–100 ft yacht: most often a recent production flybridge or sport yacht, or an older semi-custom vessel of greater length. Below about 80 ft many owners run the boat themselves; above that, one or two permanent crew is normal.",
+      },
+      {
+        question: "What does a $5M yacht cost to run?",
+        answer: "Using the common rule of thumb of about ten percent of value a year, budget roughly $200k–$500k annually. That covers dockage, insurance, crew where applicable, fuel, maintenance and a refit reserve, and actual costs move substantially with how much the yacht is used.",
+      },
+      {
+        question: "Is a survey necessary at this price?",
+        answer: "Yes, without exception. A full condition and valuation survey, an engine survey and a sea trial together typically cost a small fraction of one percent of the purchase price, and they routinely identify issues worth many times that.",
+      },
+    ],
+    sections: [
+      {
+        heading: "What $5M buys, compared with other budgets",
+        paragraphs: [
+          "The table places a $5M budget alongside the brackets either side of it, so the step-ups in length, crew and running costs are visible at a glance.",
+          "Between $5M and $10M the market changes character: vessels are typically 90–130 ft, and permanent crew is standard rather than optional.",
+        ],
+        table: {
+          caption: "What different yacht budgets typically buy (used yachts, 2026)",
+          columns: [
+            "Budget",
+            "Typical length",
+            "Typical vessel",
+            "Permanent crew",
+            "Annual running cost (approx.)",
+          ],
+          rows: [
+            [
+              "Under $5M",
+              "60–100 ft",
+              "Production flybridge or sport yacht",
+              "0–2",
+              "$200k–$500k",
+            ],
+            [
+              "$5M–$10M",
+              "90–130 ft",
+              "Recent flybridge or older semi-custom",
+              "4–7",
+              "$500k–$1M",
+            ],
+            [
+              "Around $10M",
+              "110–140 ft",
+              "Semi-custom flybridge or refitted custom displacement yacht",
+              "5–8",
+              "About $1M",
+            ],
+            [
+              "$10M–$25M",
+              "120–165 ft",
+              "Semi-custom or custom superyacht",
+              "8–12",
+              "$1M–$2.5M",
+            ],
+            [
+              "Over $25M",
+              "160 ft and above",
+              "Custom superyacht, usually price on request",
+              "12+",
+              "$2.5M and up",
+            ],
+          ],
+          note: "Broad ranges for used yachts in reasonable condition. Running costs use the common rule of thumb of about ten percent of value per year; actual costs vary with usage, crew size and flag.",
+        },
+      },
+      {
+        heading: "Condition and service history over age",
+        paragraphs: [
+          "At this budget the practical priority is condition and service history rather than age. A well-kept eight-year-old yacht with documented maintenance is a better proposition than a neglected four-year-old, and the price difference will not reflect that.",
+          "Ask for service records and any refit invoices before forming a view on price. Documented maintenance is what separates a sound yacht from one that only looks good at the dock.",
+        ],
+      },
+      {
+        heading: "Crew and running costs at this size",
+        paragraphs: [
+          "Below roughly 80 ft many owners operate without permanent crew, using a captain for longer passages. Above that, a permanent captain and often a mate or stewardess becomes the norm.",
+          "The ten percent rule is a planning figure, not a budget. Dockage, insurance, fuel, maintenance and the refit reserve all move with how the yacht is used, so build the budget from the actual cruising pattern.",
+        ],
+      },
+      {
+        heading: "Survey, sea trial and financing",
+        paragraphs: [
+          "Below $10M, a condition survey, an engine survey and a sea trial are broadly sufficient. Those three steps form the core of diligence at this budget.",
+          "Marine financing is well established at this level, typically requiring a substantial deposit and a satisfactory survey. Terms vary considerably with the vessel's age and flag.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Can I finance a yacht at $5M?",
+        answer: "Marine financing is well established at this level, typically requiring a substantial deposit and a satisfactory survey. Terms vary considerably with the vessel's age and flag.",
+      },
+      {
+        question: "Are there private opportunities at this price?",
+        answer: "Yes, though proportionally fewer than higher up the market. Owners in this bracket are more likely to list, so private opportunities here often come from a captain or manager who knows a boat is about to change hands.",
+      },
+      {
+        question: "How does $5M compare with $10M?",
+        answer: "Below $5M most yachts are 60–100 ft, and many are run without permanent crew. Between $5M and $10M the typical yacht is 90–130 ft, with permanent crew standard. The $10M bracket is covered in our guide to 10 million dollar yachts.",
+      },
+      {
+        question: "Does refit history matter at this price?",
+        answer: "Yes. A cosmetic refresh is a different proposition from a full paint, interior and machinery refit, and documented refit history is a major component of value.",
+      },
+      {
+        question: "Is an older yacht at this price a risk?",
+        answer: "Only if the maintenance history is thin. A well-documented vessel with a sound service record is frequently better value than a newer boat with no records behind it.",
+      },
+    ],
+    related: [
+      "how-to-buy-a-10-million-dollar-yacht",
+      "yacht-survey-and-sea-trial-explained",
+      "buying-a-refitted-superyacht",
+    ],
+    inventoryLinks: [
+      {
+        href: "/yachts-for-sale-under-5-million",
+        label: "Yachts for sale under $5M",
+      },
+      {
+        href: "/yachts-for-sale-under-10-million",
+        label: "Yachts for sale under $10M",
+      },
+      {
+        href: "/request-private-access",
+        label: "Register your criteria",
+      },
+    ],
+    inventoryPreview: {
+      heading: "Current profiles around $5 million",
+      query: { priceBands: ["under-5m", "5m-10m"] },
+      nearPrice: 5_000_000,
+      limit: 6,
+      href: "/yachts-for-sale-under-5-million",
+      label: "All yachts under $5M",
+    },
+  },
+
+  {
+    slug: "how-to-buy-a-25-million-dollar-yacht",
+    sources: DEPOSIT_NOTES,
+    title: "25 Million Dollar Yachts: What $25M Buys and How to Buy One",
+    metaTitle: "$25 Million Yacht: Size, Crew, Running Costs & How to Buy",
+    metaDescription: "A $10M–$25M yacht is typically 120–165 ft with 8–12 crew and $1M–$2.5M a year to run. What changes above $25M and how these deals close.",
+    standfirst: "Crew, management and diligence at superyacht scale, and what changes above $25M.",
+    cluster: "Buying",
+    readingMinutes: 7,
+    published: "2026-12-01",
+    updated: "2026-12-01",
+    keyTakeaway: "A yacht priced between $10M and $25M is typically 120–165 ft: a semi-custom or custom superyacht run by 8–12 crew. Running costs are conventionally around ten percent of value, or $1M–$2.5M a year. Above $25M, vessels are typically 160 ft and above, and price is usually on request.",
+    intro: [
+      "Between ten and twenty-five million dollars you are in superyacht territory: vessels of roughly 120–165 ft, with eight to twelve crew, class and flag oversight, and a need for real management rather than an attentive owner.",
+      "This guide covers what the bracket typically contains, what it costs to run, how these deals are structured and disclosed, and what changes once the price passes $25M.",
+    ],
+    answers: [
+      {
+        question: "What do you get for $10M to $25M?",
+        answer: "Typically a 120–165 ft superyacht. The lower end is most often a recent semi-custom vessel; the upper end is more often a custom yacht of ten to fifteen years old. Both come with permanent crew, class certification and a formal management structure.",
+      },
+      {
+        question: "What are the annual running costs in this bracket?",
+        answer: "Conventionally around ten percent of value, so roughly $1M–$2.5M per year. Crew payroll typically accounts for the largest share, followed by dockage, insurance, maintenance and the refit reserve.",
+      },
+      {
+        question: "Why are so many yachts at this level sold without being advertised?",
+        answer: "The buyer pool is small and largely reachable through a handful of intermediaries. A listing signals to the crew, the charter market and every counterparty that the owner is exiting, without meaningfully widening the pool of real buyers.",
+      },
+    ],
+    sections: [
+      {
+        heading: "What $10M–$25M buys, compared with other budgets",
+        paragraphs: [
+          "The table places the $10M–$25M bracket alongside the budgets either side of it. Crew rises to eight to twelve in this bracket, and running costs rise to $1M–$2.5M a year.",
+          "The step above the $5M–$10M band is the point where a yacht becomes a full superyacht operation rather than a large private vessel with a crew.",
+        ],
+        table: {
+          caption: "What different yacht budgets typically buy (used yachts, 2026)",
+          columns: [
+            "Budget",
+            "Typical length",
+            "Typical vessel",
+            "Permanent crew",
+            "Annual running cost (approx.)",
+          ],
+          rows: [
+            [
+              "Under $5M",
+              "60–100 ft",
+              "Production flybridge or sport yacht",
+              "0–2",
+              "$200k–$500k",
+            ],
+            [
+              "$5M–$10M",
+              "90–130 ft",
+              "Recent flybridge or older semi-custom",
+              "4–7",
+              "$500k–$1M",
+            ],
+            [
+              "Around $10M",
+              "110–140 ft",
+              "Semi-custom flybridge or refitted custom displacement yacht",
+              "5–8",
+              "About $1M",
+            ],
+            [
+              "$10M–$25M",
+              "120–165 ft",
+              "Semi-custom or custom superyacht",
+              "8–12",
+              "$1M–$2.5M",
+            ],
+            [
+              "Over $25M",
+              "160 ft and above",
+              "Custom superyacht, usually price on request",
+              "12+",
+              "$2.5M and up",
+            ],
+          ],
+          note: "Broad ranges for used yachts in reasonable condition. Running costs use the common rule of thumb of about ten percent of value per year; actual costs vary with usage, crew size and flag.",
+        },
+      },
+      {
+        heading: "Lower end or upper end: how to choose",
+        paragraphs: [
+          "At the lower end of the bracket you are most often looking at a recent semi-custom vessel. At the upper end, a larger custom yacht of ten to fifteen years old is more typical, and at that age the refit history matters as much as the build.",
+          "Diligence becomes more serious here. Class standing, flag compliance, crew contracts and the refit history are all material, and the survey process itself typically takes several weeks rather than several days. Ask for the yard scope of work, invoices and class reports before forming a view on price.",
+        ],
+      },
+      {
+        heading: "Ownership structure, deposit and crew",
+        paragraphs: [
+          "Ownership through a special purpose vehicle is standard at this level. The transaction may be structured as a share sale, which changes the diligence required substantially.",
+          "A deposit of around ten percent is commonly held by an escrow agent on signing. It is a market convention rather than a legal requirement: the amount, the escrow agent and the refund terms are set in the purchase agreement.",
+          "Crew contracts do not transfer automatically, so retaining the existing crew is a point to raise early in negotiation. It is frequently possible, and often desirable.",
+        ],
+      },
+      {
+        heading: "What changes above $25M",
+        paragraphs: [
+          "Above $25M the assumptions that govern the rest of the yacht market stop applying. Vessels are typically 160 ft and above, price is usually on request, and disclosure follows a structured process that usually involves representatives on both sides.",
+          "The number of people who can transact at this level worldwide runs to the hundreds rather than the thousands. Three to six months is typical from first substantive contact to closing, and maritime counsel is essential from the outset rather than at signing.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "How long does diligence take at this level?",
+        answer: "Typically four to eight weeks from accepted offer to closing, dominated by survey scheduling, haul-out availability and review of class and flag documentation.",
+      },
+      {
+        question: "Are these yachts held in companies?",
+        answer: "Usually. Ownership through a special purpose vehicle is standard, and the transaction may be structured as a share sale, which changes the diligence required substantially.",
+      },
+      {
+        question: "Can I keep the existing crew?",
+        answer: "Frequently, and it is often desirable. Crew contracts do not transfer automatically, so it is a point to raise early in negotiation.",
+      },
+      {
+        question: "What is a typical deposit?",
+        answer: "A deposit of around ten percent held in escrow on signing the memorandum of agreement is common, released or returned according to the survey outcome and the agreed acceptance terms. The amount and refund terms are set in the contract.",
+      },
+      {
+        question: "What changes above $25M?",
+        answer: "Price is usually on request, vessels are typically 160 ft and above, and first contact to closing usually takes three to six months. Viewings are by arrangement after qualification, and transactions are often structured as share sales.",
+      },
+    ],
+    related: [
+      "how-to-buy-a-10-million-dollar-yacht",
+      "buying-a-refitted-superyacht",
+      "how-to-buy-a-superyacht",
+    ],
+    inventoryLinks: [
+      {
+        href: "/yachts-for-sale-10-million-25-million",
+        label: "$10M – $25M opportunities",
+      },
+      {
+        href: "/superyachts-for-sale",
+        label: "Superyachts for sale",
+      },
+      {
+        href: "/request-private-access",
+        label: "Register your criteria",
+      },
+    ],
+    inventoryPreview: {
+      heading: "Current profiles around $25 million",
+      query: { priceBands: ["10m-25m", "25m-50m"] },
+      nearPrice: 25_000_000,
+      limit: 6,
+      href: "/yachts-for-sale-10-million-25-million",
+      label: "All $10M \u2013 $25M opportunities",
+    },
   },
 
   {
@@ -1543,6 +1891,8 @@ export const ARTICLES: Article[] = [
     readingMinutes: 6,
     published: "2026-09-02",
     updated: "2026-09-06",
+    keyTakeaway:
+      "A condition and valuation survey covers hull structure, deck and superstructure, systems including electrical, plumbing and safety equipment, machinery condition and market value. It is carried out with the vessel hauled out, so the underwater sections can be examined. A sea trial then tests the full operating range.",
     intro: [
       "The survey and sea trial are the buyer's protection, and they are the part of the process where the biggest sums are saved or lost. They deserve more attention than they usually get.",
     ],
@@ -1744,6 +2094,8 @@ export const ARTICLES: Article[] = [
     readingMinutes: 9,
     published: "2026-09-04",
     updated: "2026-09-06",
+    keyTakeaway:
+      "Private yacht acquisition is a buyer-led process in which a representative identifies vessels matching defined criteria, including yachts not offered for sale, and approaches their owners on the buyer's behalf. It creates opportunities rather than selecting among advertised ones, and it works more like a corporate acquisition than a retail purchase.",
     intro: [
       "Private acquisition is a different discipline from buying a listed yacht. It is closer to a corporate acquisition than a retail purchase: you define a target profile, identify the universe of matching assets, approach the owners, and negotiate without the anchor of a published price.",
     ],
@@ -1854,6 +2206,8 @@ export const ARTICLES: Article[] = [
     readingMinutes: 7,
     published: "2026-11-24",
     updated: "2026-11-24",
+    keyTakeaway:
+      "A broker sources an off-market yacht by registering the client's requirement with people who hold or can reach unadvertised vessels, rather than waiting for a listing. A useful requirement states a firm yard if there is one, the length range, the real budget ceiling and the timeline. The search then runs against privately held mandates.",
     intro: [
       "When a client's requirement is specific — a particular yard, a length band, a ceiling that rules out most of what is listed — the public market often has nothing to show. The yacht that fits may exist, but its owner has not advertised it, or it is held by another broker under a private mandate.",
       "This guide covers how to brief that search so it gets taken seriously, what we do with a requirement once it is submitted, and how the introduction and cooperation terms work when a match is found.",
@@ -1957,6 +2311,8 @@ export const ARTICLES: Article[] = [
     readingMinutes: 7,
     published: "2026-11-24",
     updated: "2026-11-24",
+    keyTakeaway:
+      "A refitted older superyacht can be a good buy if the refit was substantial and documented. A well-maintained yacht that has had a major machinery and systems refit often offers more volume and range per dollar than a newer, smaller one. Without records, a refit claim is just a claim.",
     intro: [
       "On the secondhand superyacht market, two yachts built in the same year can be very different propositions. One has had its machinery overhauled, its systems replaced and its paint renewed; the other has had a new interior and little else. The build year tells you where the yacht started. The refit history tells you where it is now.",
       "This guide covers how to read a refit claim, which records to ask for, and how the refit history should shape your view of value.",
@@ -2058,6 +2414,8 @@ export const ARTICLES: Article[] = [
     readingMinutes: 6,
     published: "2026-11-24",
     updated: "2026-11-24",
+    keyTakeaway:
+      "Off-market yacht profiles are masked because publishing the yacht's identity would defeat the reason the owner chose not to advertise it. At larger sizes the fleet is small enough that a name, an exact length or a precise location can identify the vessel, so profiles publish only what the owner has authorized.",
     intro: [
       "An off-market profile tells you less than a public listing. There is no yacht name, often no exact price, and sometimes only a length range and a cruising region. That is deliberate, and it is what makes the profile possible at all: the owner has agreed to signal availability on the condition that the yacht is not identified to the market at large.",
       "This guide explains what is withheld, why, and how the information is released to a buyer who is ready to transact.",
@@ -2151,6 +2509,8 @@ export const ARTICLES: Article[] = [
     readingMinutes: 7,
     published: "2026-11-24",
     updated: "2026-11-24",
+    keyTakeaway:
+      "A 60 m yacht typically needs fifteen to twenty-five crew, depending on use, guest numbers and whether the yacht charters. Crew covers a bridge team, an engineering department, an interior team and a galley. Crew is also the largest single line in its running budget. Confirm the complement for each yacht you consider.",
     intro: [
       "Sixty metres — roughly 200 feet — sits comfortably inside the large-yacht fleet. It is big enough for a full professional crew, a beach club and serious range, and small enough to keep a choice of marinas and yards that the very largest yachts lose.",
       "It is also a size at which almost nothing is advertised. The fleet is small, each yacht is known by name, and most transactions start between representatives. A search at this size is won or lost on how precisely the buyer can say what they want.",
@@ -2254,6 +2614,8 @@ export const ARTICLES: Article[] = [
     readingMinutes: 6,
     published: "2026-11-24",
     updated: "2026-11-24",
+    keyTakeaway:
+      "Buy the right yacht wherever it is. Large yachts move between the Mediterranean and the Caribbean as a matter of course, so location affects the timing, cost and logistics of a purchase rather than which yachts are worth considering. Tax status and where survey and closing take place are the exceptions.",
     intro: [
       "Many large yachts spend the summer in the Mediterranean and the winter in the Caribbean, so a yacht for sale may be in either region depending on the month. Buyers often start by searching only where they intend to cruise, and narrow their choice more than they need to.",
       "This guide covers how the two markets differ, what it means to buy a yacht that is in the other region, and the questions to settle before an offer.",
@@ -2351,6 +2713,8 @@ export const ARTICLES: Article[] = [
     readingMinutes: 6,
     published: "2026-11-24",
     updated: "2026-11-24",
+    keyTakeaway:
+      "The Monaco Yacht Show is held each September at Port Hercule. Buyers rarely buy on the spot: they view yachts and meet brokers there, then follow the usual process of offer, survey, sea trial and closing, which commonly takes several weeks to a few months. Many yachts available privately are never exhibited.",
     intro: [
       "The Monaco Yacht Show takes place each September in Port Hercule and is the best-known superyacht show in the world. Large yachts are displayed in the water, and builders, brokers, designers and service companies gather in one harbour for four days.",
       "For a buyer, the show is useful less as a shop window than as a meeting point. Many of the conversations that lead to a purchase start there; a good share of them are about yachts that are not on display at all.",
