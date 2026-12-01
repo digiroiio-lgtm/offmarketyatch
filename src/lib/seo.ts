@@ -111,13 +111,11 @@ export function organizationSchema(locale: Locale = "en") {
     image: `${SITE.url}/og-default.jpg`,
     description: t(locale, SITE.description),
     email: SITE.email,
-    telephone: SITE.phoneDisplay,
     contactPoint: [
       {
         "@type": "ContactPoint",
         contactType: "sales",
         email: SITE.email,
-        telephone: SITE.phoneDisplay,
         areaServed: ["US", "IT", "DE", "AT", "CH", "FR", "BE", "LU", "AE", "SA", "QA", "Worldwide"],
         availableLanguage: ["English", "Italian", "German", "French"],
       },

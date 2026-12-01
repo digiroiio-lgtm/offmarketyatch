@@ -56,17 +56,6 @@ export default function ContactClient() {
                   </a>
                 </dd>
               </div>
-              <div className="border-b border-line py-4">
-                <dt className="text-[13px] text-ink-faint">{t(locale, "Telephone")}</dt>
-                <dd className="mt-1">
-                  <a
-                    href={`tel:${SITE.phoneHref}`}
-                    className="text-[16px] text-ink underline decoration-accent underline-offset-4 hover:text-accent"
-                  >
-                    {SITE.phoneDisplay}
-                  </a>
-                </dd>
-              </div>
             </dl>
 
             <p className="mt-8 text-[14px] leading-relaxed text-ink-muted">

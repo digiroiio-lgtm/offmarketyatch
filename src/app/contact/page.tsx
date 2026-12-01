@@ -30,7 +30,6 @@ export default function ContactPage() {
               "@type": "Organization",
               "@id": `${SITE.url}/#organization`,
               email: SITE.email,
-              telephone: SITE.phoneDisplay,
             },
           },
         ]}
