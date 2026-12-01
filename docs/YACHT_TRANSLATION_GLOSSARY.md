@@ -78,3 +78,46 @@ Native reviewers must give specific attention to:
 7. Search titles, meta descriptions, H1s, internal anchor text and localized slugs.
 
 Machine translation is a first pass only. A locale must remain noindex until a native-language reviewer has approved the complete public experience and the release status is explicitly changed.
+
+
+## Transaction and technical terms
+
+Added for the agent-translation pipeline. Targets are the stems the QA script looks for, so inflected forms pass (for example German "Gutachter" also matches "Gutachtern"; French "coûts d" stands for "coûts d’exploitation"). `src/i18n/glossary.json` is the machine-readable source.
+
+| English source | Italian | German | French |
+|---|---|---|---|
+| condition survey | perizia | Zustandsgutachten | expertise |
+| surveyor | perito | Gutachter | expert |
+| survey | perizia | Gutachten | expertise |
+| haul-out | alaggio | Auswasser | mise au sec |
+| deposit | deposito | Anzahlung | acompte |
+| purchase agreement | contratto di compravendita | Kaufvertrag | contrat |
+| acceptance period | periodo di accettazione | Abnahmefrist | acceptation |
+| bill of sale | atto di vendita | Kaufurkunde | acte de vente |
+| liens | privilegi | Pfandrecht | privilège |
+| charter | charter | Charter | charter |
+| crew | equipaggio | Crew | équipage |
+| captain | comandante | Kapitän | capitaine |
+| superyachts | superyacht | Superyachten | superyachts |
+| superyacht | superyacht | Superyacht | superyacht |
+| explorer | explorer | Explorer | explorer |
+| sailing yacht | yacht a vela | Segelyacht | voilier |
+| catamaran | catamarano | Katamaran | catamaran |
+| flybridge | flybridge | Flybridge | flybridge |
+| displacement | dislocamento | Verdränger | déplacement |
+| import duty | dazi | Einfuhrzoll | importation |
+| cruising permit | permesso di navigazione | Cruising Permit | permis de croisière |
+| price on request | prezzo su richiesta | Preis auf Anfrage | prix sur demande |
+| price band | fascia di prezzo | Preisspanne | fourchette de prix |
+| new build | nuova costruzione | Neubau | construction neuve |
+| running costs | costi di gestione | Betriebskosten | coûts d |
+| marina | marina | Marina | marina |
+| confidentiality agreement | accordo di riservatezza | Vertraulichkeitsvereinbarung | accord de confidentialité |
+| proof of funds | prova dei fondi | Finanzierungsnachweis | justificatif de fonds |
+| cabins | cabine | Kabinen | cabines |
+| guests | ospiti | Gäste | invités |
+| hull | scafo | Rumpf | coque |
+| superstructure | sovrastruttura | Aufbau | superstructure |
+| tender | tender | Tender | tender |
+| stabilisers | stabilizzatori | Stabilisatoren | stabilisateurs |
+| management company | società di gestione | Management | société de gestion |

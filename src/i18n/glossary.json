@@ -299,6 +299,146 @@
     {
       "source": "GBP",
       "target": "GBP"
+    },
+    {
+      "source": "condition survey",
+      "target": "perizia"
+    },
+    {
+      "source": "surveyor",
+      "target": "perito"
+    },
+    {
+      "source": "survey",
+      "target": "perizia"
+    },
+    {
+      "source": "haul-out",
+      "target": "alaggio"
+    },
+    {
+      "source": "deposit",
+      "target": "deposito"
+    },
+    {
+      "source": "purchase agreement",
+      "target": "contratto di compravendita"
+    },
+    {
+      "source": "acceptance period",
+      "target": "periodo di accettazione"
+    },
+    {
+      "source": "bill of sale",
+      "target": "atto di vendita"
+    },
+    {
+      "source": "liens",
+      "target": "privilegi"
+    },
+    {
+      "source": "charter",
+      "target": "charter"
+    },
+    {
+      "source": "crew",
+      "target": "equipaggio"
+    },
+    {
+      "source": "captain",
+      "target": "comandante"
+    },
+    {
+      "source": "superyachts",
+      "target": "superyacht"
+    },
+    {
+      "source": "superyacht",
+      "target": "superyacht"
+    },
+    {
+      "source": "explorer",
+      "target": "explorer"
+    },
+    {
+      "source": "sailing yacht",
+      "target": "yacht a vela"
+    },
+    {
+      "source": "catamaran",
+      "target": "catamarano"
+    },
+    {
+      "source": "flybridge",
+      "target": "flybridge"
+    },
+    {
+      "source": "displacement",
+      "target": "dislocamento"
+    },
+    {
+      "source": "import duty",
+      "target": "dazi"
+    },
+    {
+      "source": "cruising permit",
+      "target": "permesso di navigazione"
+    },
+    {
+      "source": "price on request",
+      "target": "prezzo su richiesta"
+    },
+    {
+      "source": "price band",
+      "target": "fascia di prezzo"
+    },
+    {
+      "source": "new build",
+      "target": "nuova costruzione"
+    },
+    {
+      "source": "running costs",
+      "target": "costi di gestione"
+    },
+    {
+      "source": "marina",
+      "target": "marina"
+    },
+    {
+      "source": "confidentiality agreement",
+      "target": "accordo di riservatezza"
+    },
+    {
+      "source": "proof of funds",
+      "target": "prova dei fondi"
+    },
+    {
+      "source": "cabins",
+      "target": "cabine"
+    },
+    {
+      "source": "guests",
+      "target": "ospiti"
+    },
+    {
+      "source": "hull",
+      "target": "scafo"
+    },
+    {
+      "source": "superstructure",
+      "target": "sovrastruttura"
+    },
+    {
+      "source": "tender",
+      "target": "tender"
+    },
+    {
+      "source": "stabilisers",
+      "target": "stabilizzatori"
+    },
+    {
+      "source": "management company",
+      "target": "società di gestione"
     }
   ],
   "de": [
@@ -601,6 +741,146 @@
     {
       "source": "GBP",
       "target": "GBP"
+    },
+    {
+      "source": "condition survey",
+      "target": "Zustandsgutachten"
+    },
+    {
+      "source": "surveyor",
+      "target": "Gutachter"
+    },
+    {
+      "source": "survey",
+      "target": "Gutachten"
+    },
+    {
+      "source": "haul-out",
+      "target": "Auswasser"
+    },
+    {
+      "source": "deposit",
+      "target": "Anzahlung"
+    },
+    {
+      "source": "purchase agreement",
+      "target": "Kaufvertrag"
+    },
+    {
+      "source": "acceptance period",
+      "target": "Abnahmefrist"
+    },
+    {
+      "source": "bill of sale",
+      "target": "Kaufurkunde"
+    },
+    {
+      "source": "liens",
+      "target": "Pfandrecht"
+    },
+    {
+      "source": "charter",
+      "target": "Charter"
+    },
+    {
+      "source": "crew",
+      "target": "Crew"
+    },
+    {
+      "source": "captain",
+      "target": "Kapitän"
+    },
+    {
+      "source": "superyachts",
+      "target": "Superyachten"
+    },
+    {
+      "source": "superyacht",
+      "target": "Superyacht"
+    },
+    {
+      "source": "explorer",
+      "target": "Explorer"
+    },
+    {
+      "source": "sailing yacht",
+      "target": "Segelyacht"
+    },
+    {
+      "source": "catamaran",
+      "target": "Katamaran"
+    },
+    {
+      "source": "flybridge",
+      "target": "Flybridge"
+    },
+    {
+      "source": "displacement",
+      "target": "Verdränger"
+    },
+    {
+      "source": "import duty",
+      "target": "Einfuhrzoll"
+    },
+    {
+      "source": "cruising permit",
+      "target": "Cruising Permit"
+    },
+    {
+      "source": "price on request",
+      "target": "Preis auf Anfrage"
+    },
+    {
+      "source": "price band",
+      "target": "Preisspanne"
+    },
+    {
+      "source": "new build",
+      "target": "Neubau"
+    },
+    {
+      "source": "running costs",
+      "target": "Betriebskosten"
+    },
+    {
+      "source": "marina",
+      "target": "Marina"
+    },
+    {
+      "source": "confidentiality agreement",
+      "target": "Vertraulichkeitsvereinbarung"
+    },
+    {
+      "source": "proof of funds",
+      "target": "Finanzierungsnachweis"
+    },
+    {
+      "source": "cabins",
+      "target": "Kabinen"
+    },
+    {
+      "source": "guests",
+      "target": "Gäste"
+    },
+    {
+      "source": "hull",
+      "target": "Rumpf"
+    },
+    {
+      "source": "superstructure",
+      "target": "Aufbau"
+    },
+    {
+      "source": "tender",
+      "target": "Tender"
+    },
+    {
+      "source": "stabilisers",
+      "target": "Stabilisatoren"
+    },
+    {
+      "source": "management company",
+      "target": "Management"
     }
   ],
   "fr": [
@@ -903,6 +1183,146 @@
     {
       "source": "GBP",
       "target": "GBP"
+    },
+    {
+      "source": "condition survey",
+      "target": "expertise"
+    },
+    {
+      "source": "surveyor",
+      "target": "expert"
+    },
+    {
+      "source": "survey",
+      "target": "expertise"
+    },
+    {
+      "source": "haul-out",
+      "target": "mise au sec"
+    },
+    {
+      "source": "deposit",
+      "target": "acompte"
+    },
+    {
+      "source": "purchase agreement",
+      "target": "contrat"
+    },
+    {
+      "source": "acceptance period",
+      "target": "acceptation"
+    },
+    {
+      "source": "bill of sale",
+      "target": "acte de vente"
+    },
+    {
+      "source": "liens",
+      "target": "privilège"
+    },
+    {
+      "source": "charter",
+      "target": "charter"
+    },
+    {
+      "source": "crew",
+      "target": "équipage"
+    },
+    {
+      "source": "captain",
+      "target": "capitaine"
+    },
+    {
+      "source": "superyachts",
+      "target": "superyachts"
+    },
+    {
+      "source": "superyacht",
+      "target": "superyacht"
+    },
+    {
+      "source": "explorer",
+      "target": "explorer"
+    },
+    {
+      "source": "sailing yacht",
+      "target": "voilier"
+    },
+    {
+      "source": "catamaran",
+      "target": "catamaran"
+    },
+    {
+      "source": "flybridge",
+      "target": "flybridge"
+    },
+    {
+      "source": "displacement",
+      "target": "déplacement"
+    },
+    {
+      "source": "import duty",
+      "target": "importation"
+    },
+    {
+      "source": "cruising permit",
+      "target": "permis de croisière"
+    },
+    {
+      "source": "price on request",
+      "target": "prix sur demande"
+    },
+    {
+      "source": "price band",
+      "target": "fourchette de prix"
+    },
+    {
+      "source": "new build",
+      "target": "construction neuve"
+    },
+    {
+      "source": "running costs",
+      "target": "coûts d"
+    },
+    {
+      "source": "marina",
+      "target": "marina"
+    },
+    {
+      "source": "confidentiality agreement",
+      "target": "accord de confidentialité"
+    },
+    {
+      "source": "proof of funds",
+      "target": "justificatif de fonds"
+    },
+    {
+      "source": "cabins",
+      "target": "cabines"
+    },
+    {
+      "source": "guests",
+      "target": "invités"
+    },
+    {
+      "source": "hull",
+      "target": "coque"
+    },
+    {
+      "source": "superstructure",
+      "target": "superstructure"
+    },
+    {
+      "source": "tender",
+      "target": "tender"
+    },
+    {
+      "source": "stabilisers",
+      "target": "stabilisateurs"
+    },
+    {
+      "source": "management company",
+      "target": "société de gestion"
     }
   ]
 }
