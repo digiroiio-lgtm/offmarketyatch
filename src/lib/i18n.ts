@@ -23,7 +23,8 @@ type Message = Partial<Record<SupportedLocale, string>>;
 
 /**
  * Hand-reviewed core UI translations. The full editorial and landing-page
- * catalog is generated from source content by scripts/translate-content.mjs.
+ * catalog is produced by the translator agents via scripts/i18n-extract.mjs and
+ * scripts/i18n-apply.mjs (see .claude/i18n/RUNBOOK.md).
  * English remains the source of truth for form values and internal identifiers.
  */
 const MESSAGES: Record<string, Message> = {

@@ -24,18 +24,21 @@ German and French regional variants share one language edition initially. Create
 - Sitemap entries and hreflang alternates are emitted only for locales with a complete catalog and approved native-language review.
 - Organization structured data lists the first-wave service markets and available languages.
 
-## Generate the complete translation catalog
+## Generate the translation catalog
 
-The repository contains hand-reviewed translations for core commercial UI. The full source-copy catalog is generated from public JSX text, editorial data, form options, table content and explicit t() calls. Private inventory records, admin screens and internal research candidates are excluded.
+The repository contains hand-reviewed translations for core commercial UI (`src/lib/i18n.ts`). The rest of the source copy is translated by Claude translator agents — one Haiku agent per language, orchestrated by an Opus session — and committed to `src/i18n/catalog.generated.ts`. No translation API key or third-party translation service is involved. The full procedure is in `.claude/i18n/RUNBOOK.md`.
 
-1. Enable Google Cloud Translation API v2 and create a restricted key limited to that API.
-2. Add the key to GitHub repository Actions secrets as `GOOGLE_TRANSLATE_API_KEY`. Never paste it into chat or commit it.
-3. Push the translation pipeline to the feature branch. Three independent GitHub Actions matrix jobs translate Italian, German and French in parallel.
-4. The merge job combines the three catalog artifacts, runs the terminology/coverage QA and the full project verification suite.
-5. Read `docs/YACHT_TRANSLATION_GLOSSARY.md` and review legal, finance, privacy, brokerage and yacht-technical terminology with native reviewers.
-6. Do not change a locale to approved in `src/i18n/review-status.ts` until its complete native-language review is signed off.
+1. `npm run i18n:extract -- --locale de --scope pilot|all` writes the phrases that still need translating into batches under `translation-work/de/` (not committed). Private inventory records, research candidates, source references and admin screens are never extracted.
+2. The orchestrator runs the `translator-de` agent (or `translator-it`, `translator-fr`) on each batch; it writes `out-NNN.json` next to the batch.
+3. `npm run i18n:apply -- --locale de` merges the batches into the catalog. A batch with a missing, unknown or empty id is rejected whole.
+4. `npm run i18n:qa` checks every translation: protected names and OMY codes, numbers, glossary terms, HTML entities and untranslated long phrases. `--complete` also requires full coverage and is the gate before release.
+5. The orchestrator reviews legal, tax/VAT, contract, title and CTA copy plus a sample of the rest, then commits.
+6. Read `docs/YACHT_TRANSLATION_GLOSSARY.md` and review legal, finance, privacy, brokerage and yacht-technical terminology with native reviewers.
+7. Do not change a locale to approved in `src/i18n/review-status.ts` until its complete native-language review is signed off.
 
-The translation API key is used only by the CI script and must never be exposed to the browser or committed to the repository. Localized routes remain noindex and are excluded from hreflang and XML sitemaps until both the complete catalog exists and native-language review is approved. Machine translation and automated terminology checks are not a substitute for native review.
+Localized routes remain noindex and are excluded from hreflang and XML sitemaps until both the complete catalog exists and native-language review is approved. Machine translation and automated terminology checks are not a substitute for native review.
+
+The `Translation QA` GitHub workflow re-runs the checks on every pull request that touches source copy or the pipeline. It needs no secrets and never commits.
 
 ## Release QA by locale
 
