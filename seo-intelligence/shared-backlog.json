@@ -10,6 +10,16 @@
       "effort": "medium",
       "risk": "low",
       "status": "open"
+    },
+    {
+      "id": "growth-001",
+      "source_task": "growth",
+      "title": "Mark GA4 key events for lead forms (keyEvents=0)",
+      "impact": "high",
+      "confidence": "high",
+      "effort": "low",
+      "risk": "low",
+      "status": "open"
     }
   ],
   "updated_at": null
