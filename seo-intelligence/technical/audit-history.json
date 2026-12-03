@@ -9,6 +9,16 @@
         "metadata": -6
       },
       "notes": "performance/CWV not measured (no field data connector); GSC sitemap status/URL Inspection not available via current gsc tools"
+    },
+    {
+      "date": "2026-12-03",
+      "score": 94,
+      "previous": 94,
+      "scope": "incremental: 5 commits since c00542a; lint/tsc/build/confidentiality + local crawl of 124 sitemap URLs + live status check of all 124",
+      "deductions": {
+        "metadata": -6
+      },
+      "notes": "CWV and GSC sitemap status still not measurable"
     }
   ]
 }
