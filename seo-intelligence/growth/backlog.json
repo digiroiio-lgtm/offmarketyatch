@@ -1,1 +1,74 @@
-{"items":[{"id":"growth-001","title":"Mark GA4 conversion/key events for lead form submits (keyEvents=0)","impact":"high","effort":"low","risk":"low","status":"open - owner action in GA4"},{"id":"growth-002","title":"Review CTR snippet of \$10M guide after 2026-12-29","impact":"medium","status":"scheduled"},{"id":"growth-003","title":"Connect lead DB/HubSpot for qualified-lead attribution","impact":"high","status":"open"}]}
+{
+  "items": [
+    {
+      "id": "growth-001",
+      "title": "Mark GA4 conversion/key events for lead form submits (keyEvents=0)",
+      "impact": "high",
+      "effort": "low",
+      "risk": "low",
+      "status": "open - owner action in GA4"
+    },
+    {
+      "id": "growth-002",
+      "title": "Review CTR snippet of $10M guide after 2026-12-29",
+      "impact": "medium",
+      "status": "scheduled"
+    },
+    {
+      "id": "growth-003",
+      "title": "Connect lead DB/HubSpot for qualified-lead attribution",
+      "impact": "high",
+      "status": "open"
+    },
+    {
+      "id": "comp-001",
+      "title": "$5M/$10M/$25M budget-tier content cluster",
+      "score": 72,
+      "effort": "medium",
+      "risk": "low",
+      "status": "open",
+      "source_task": "competitive",
+      "impact": "medium"
+    },
+    {
+      "id": "comp-002",
+      "title": "Length-tier hubs (100/130/150 ft) with cost context",
+      "score": 66,
+      "effort": "medium",
+      "risk": "low",
+      "status": "open",
+      "source_task": "competitive",
+      "impact": "medium"
+    },
+    {
+      "id": "comp-003",
+      "title": "Private/off-market acquisition guide + strengthen head page",
+      "score": 64,
+      "effort": "medium",
+      "risk": "low",
+      "status": "open",
+      "source_task": "competitive",
+      "impact": "medium"
+    },
+    {
+      "id": "comp-004",
+      "title": "Yacht ownership/acquisition cost calculator (interactive)",
+      "score": 60,
+      "effort": "high",
+      "risk": "medium",
+      "status": "open - needs owner approval",
+      "source_task": "competitive",
+      "impact": "medium"
+    },
+    {
+      "id": "comp-005",
+      "title": "EU AML 2027 buyer explainer (legal review first)",
+      "score": 55,
+      "effort": "medium",
+      "risk": "medium",
+      "status": "open",
+      "source_task": "competitive",
+      "impact": "medium"
+    }
+  ]
+}

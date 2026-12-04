@@ -8,7 +8,12 @@
       "score": 35,
       "date": "2026-12-02",
       "note": "baseline; very low volume"
+    },
+    "competitive": {
+      "score": 58,
+      "date": "2026-12-04",
+      "note": "baseline; thin evidence, fetch limits"
     }
   },
-  "updated_at": "2026-12-03"
+  "updated_at": "2026-12-04"
 }

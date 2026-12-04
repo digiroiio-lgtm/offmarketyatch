@@ -40,6 +40,23 @@
       ],
       "outcome": "score 94 (unchanged); no code change",
       "prs": []
+    },
+    {
+      "date": "2026-12-04",
+      "task": "competitive",
+      "model": "sonnet",
+      "subagents": [
+        "competitor-collector",
+        "serp-observer",
+        "market-source-collector"
+      ],
+      "data_sources": [
+        "GSC MCP",
+        "WebSearch",
+        "subagent search snippets"
+      ],
+      "outcome": "baseline score 58; no code change",
+      "prs": []
     }
   ]
 }

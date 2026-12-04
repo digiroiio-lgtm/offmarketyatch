@@ -20,7 +20,62 @@
       "effort": "low",
       "risk": "low",
       "status": "open"
+    },
+    {
+      "id": "comp-001",
+      "title": "$5M/$10M/$25M budget-tier content cluster",
+      "score": 72,
+      "effort": "medium",
+      "risk": "low",
+      "status": "open",
+      "source_task": "competitive",
+      "impact": "medium",
+      "confidence": "medium"
+    },
+    {
+      "id": "comp-002",
+      "title": "Length-tier hubs (100/130/150 ft) with cost context",
+      "score": 66,
+      "effort": "medium",
+      "risk": "low",
+      "status": "open",
+      "source_task": "competitive",
+      "impact": "medium",
+      "confidence": "medium"
+    },
+    {
+      "id": "comp-003",
+      "title": "Private/off-market acquisition guide + strengthen head page",
+      "score": 64,
+      "effort": "medium",
+      "risk": "low",
+      "status": "open",
+      "source_task": "competitive",
+      "impact": "medium",
+      "confidence": "medium"
+    },
+    {
+      "id": "comp-004",
+      "title": "Yacht ownership/acquisition cost calculator (interactive)",
+      "score": 60,
+      "effort": "high",
+      "risk": "medium",
+      "status": "open - needs owner approval",
+      "source_task": "competitive",
+      "impact": "medium",
+      "confidence": "medium"
+    },
+    {
+      "id": "comp-005",
+      "title": "EU AML 2027 buyer explainer (legal review first)",
+      "score": 55,
+      "effort": "medium",
+      "risk": "medium",
+      "status": "open",
+      "source_task": "competitive",
+      "impact": "medium",
+      "confidence": "medium"
     }
   ],
-  "updated_at": null
+  "updated_at": "2026-12-04"
 }
