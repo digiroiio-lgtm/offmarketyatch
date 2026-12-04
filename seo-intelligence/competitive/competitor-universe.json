@@ -1,0 +1,105 @@
+{
+  "updated": "2026-12-04",
+  "note": "First snapshot. Facts from search snippets/URLs; homepage fetches failed (DNS allowlist). Self-reported claims unverified.",
+  "competitors": [
+    {
+      "name": "YachtWorld",
+      "class": "marketplace",
+      "priority": 1,
+      "signals": [
+        "Build Your Brokerage (2026-07-29)",
+        "YachtWorld in ChatGPT (2026-08-05)"
+      ]
+    },
+    {
+      "name": "YATCO",
+      "class": "marketplace",
+      "priority": 2,
+      "signals": [
+        "broker-membership platform (BOSS)"
+      ]
+    },
+    {
+      "name": "Burgess",
+      "class": "broker",
+      "priority": 1,
+      "signals": [
+        "EN/FR/CN paths",
+        "build-or-buy guide",
+        "sales-volume editorial"
+      ]
+    },
+    {
+      "name": "Fraser",
+      "class": "broker",
+      "priority": 2,
+      "signals": [
+        "EN/RU paths"
+      ]
+    },
+    {
+      "name": "Northrop & Johnson",
+      "class": "broker",
+      "priority": 2,
+      "signals": [
+        "landing pages e.g. /lp/ca-sales"
+      ]
+    },
+    {
+      "name": "IYC",
+      "class": "broker",
+      "priority": 2,
+      "signals": [
+        "new-build representation deals 2026"
+      ]
+    },
+    {
+      "name": "Camper & Nicholsons",
+      "class": "broker",
+      "priority": 3,
+      "signals": [
+        "buying-guide page"
+      ]
+    },
+    {
+      "name": "Worth Avenue Yachts",
+      "class": "broker",
+      "priority": 1,
+      "signals": [
+        "off-market messaging (snippet, unverified live)",
+        "ranks #1 in tool results for 'off market yachts for sale' and 'yachts for sale Monaco'"
+      ]
+    },
+    {
+      "name": "SuperYacht Times",
+      "class": "publisher",
+      "priority": 3
+    },
+    {
+      "name": "BOAT International",
+      "class": "publisher",
+      "priority": 3,
+      "signals": [
+        "Global Order Book report"
+      ]
+    },
+    {
+      "name": "Boatsters Black (Yacht Album)",
+      "class": "emerging off-market platform",
+      "priority": 1,
+      "new": true,
+      "signals": [
+        "AI platform mixing public and off-market vessels (company claim, launch date unverified)"
+      ]
+    },
+    {
+      "name": "Shestakov Yacht Sales / yachtbuyer.com / Breeze Yachting (CH) / United Yacht",
+      "class": "broker / buyer-side",
+      "priority": 2,
+      "new": true,
+      "signals": [
+        "appear for 'buy a yacht privately off market'"
+      ]
+    }
+  ]
+}

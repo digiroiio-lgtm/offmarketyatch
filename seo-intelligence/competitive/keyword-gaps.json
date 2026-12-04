@@ -1,0 +1,33 @@
+{
+  "updated": "2026-12-04",
+  "source": "GSC sc-domain 2026-09-05..2026-12-01 (query rows, top 150 by clicks/alpha); SERP via search tool order (not live Google)",
+  "gaps": [
+    {
+      "theme": "10 million dollar yacht(s) variants",
+      "gsc": "~280 impr combined, pos 10-17, 0 clicks",
+      "serp_competition": "generic/finance/editorial pages (pw.org, yachtbuyer, autoevolution, hmy)",
+      "action": "wait measurement window to 2026-12-29, then CTR/snippet; extend to $5M/$25M tiers"
+    },
+    {
+      "theme": "100/130/150 ft yacht for sale/price",
+      "gsc": "~600 impr combined, pos 27-66, 0 clicks",
+      "action": "length-tier hub pages with cost+market context"
+    },
+    {
+      "theme": "off market yachts for sale",
+      "gsc": "44 impr, pos 15.5, 3 clicks",
+      "serp_competition": "Worth Avenue, N&J, Denison, HMY, BOAT in tool results; OMY not observed",
+      "action": "strengthen head page"
+    },
+    {
+      "theme": "yachts for sale Monaco / Bahamas / San Diego",
+      "gsc": "~130 impr, pos 43-65",
+      "action": "regional pages only if inventory-neutral"
+    },
+    {
+      "theme": "yacht kaufen diskret (DE)",
+      "serp": "no confidentiality-specific results",
+      "action": "DE page is first-wave localisation; test"
+    }
+  ]
+}

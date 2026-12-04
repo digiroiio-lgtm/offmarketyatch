@@ -1,0 +1,26 @@
+{
+  "updated": "2026-12-04",
+  "verified_facts": [
+    {
+      "fact": "BOAT Global Order Book 2026: 1,093 projects, ~-4% units; Italy 568 (52%)",
+      "confidence": "secondary"
+    },
+    {
+      "fact": "Denison: 470 superyacht sales 2025 vs 392 in 2024, 93% resales, US 130 sales",
+      "confidence": "secondary (snippet)"
+    },
+    {
+      "fact": "Reg (EU) 2024/1624 reporting for watercraft >=EUR 7.5m, general application 2027-07-10",
+      "confidence": "secondary; verify OJ"
+    }
+  ],
+  "conflicts": [
+    "Italy share 52% (BOAT) vs 62% new orders (Confindustria) - definitions differ",
+    "Fraser USD 6.4bn vs IYC 6.1bn 9-month - not reconciled"
+  ],
+  "unavailable": [
+    "YATCO 2025 figures",
+    "per-country buyer shares",
+    "MCA rules"
+  ]
+}
