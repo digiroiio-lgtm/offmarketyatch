@@ -454,6 +454,10 @@ const LOCALIZED_SLUGS: Record<SupportedLocale, Record<string, string>> = {
     "/sailing-yachts-for-sale": "/segelyacht-kaufen", "/catamarans-for-sale": "/katamaran-kaufen",
     "/superyachts-for-sale": "/superyacht-kaufen", "/mega-yachts-for-sale": "/megayacht-kaufen",
     "/luxury-yachts-for-sale": "/luxusyacht-kaufen",
+    "/lurssen-yachts-for-sale": "/luerssen-yachten", "/feadship-yachts-for-sale": "/feadship-yachten",
+    "/benetti-yachts-for-sale": "/benetti-yachten", "/yachts-for-sale-turkey": "/yacht-kaufen-tuerkei",
+    "/yachts-for-sale-croatia": "/yacht-kaufen-kroatien", "/yachts-for-sale-spain": "/yacht-kaufen-mallorca",
+    "/private-market-intelligence/how-much-does-a-superyacht-cost": "/was-kostet-eine-yacht",
   },
   fr: {
     "/about": "/a-propos", "/contact": "/contact", "/family-offices": "/family-offices",
@@ -487,6 +491,9 @@ export function localizedPath(locale: Locale, path: string): string {
   const clean = path.startsWith("/") ? path : "/" + path;
   const englishPath = internalPath(locale, clean);
   if (locale === "en" || englishPath === "/") return englishPath;
+  // A whole path can carry its own localized URL (an article, for example).
+  const wholePath = LOCALIZED_SLUGS[locale][englishPath];
+  if (wholePath) return "/" + locale + wholePath;
   const segments = englishPath.split("/").filter(Boolean);
   const localizedRoot = LOCALIZED_SLUGS[locale]["/" + (segments[0] ?? "")] ?? "/" + (segments[0] ?? "");
   const rest = segments.slice(1).join("/");
