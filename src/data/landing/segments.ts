@@ -136,7 +136,7 @@ export const SEGMENT_PAGES: LandingPage[] = [
   {
     slug: "yachts-for-sale-mediterranean",
     sources: EU_VAT_SOURCES,
-    title: "Yachts for Sale Mediterranean | Private European Opportunities",
+    title: "Yachts for Sale Mediterranean | Private European Yachts",
     metaDescription:
       "Yachts for sale in the Mediterranean through private channels. Confidential opportunities in Monaco, France, Italy, Spain, Greece and Turkey.",
     h1: "Yachts for Sale in the Mediterranean",
@@ -423,7 +423,7 @@ export const SEGMENT_PAGES: LandingPage[] = [
 
   {
     slug: "superyachts-for-sale-over-25-million",
-    title: "Superyachts for Sale Over $25 Million | 160 ft+ Private Market",
+    title: "Superyachts for Sale Over $25M | 160 ft+ Private Market",
     metaDescription:
       "Superyachts over $25 million are typically 160 ft and above, mostly sold privately with price on request. How this market works and how buyers get access.",
     h1: "Superyachts for Sale Over $25 Million",
@@ -631,7 +631,7 @@ export const SEGMENT_PAGES: LandingPage[] = [
 
   {
     slug: "yachts-for-sale-100-130-feet",
-    title: "Yachts for Sale 100–130 Feet | Private Superyacht Opportunities",
+    title: "Yachts for Sale 100–130 Feet | Private Superyachts",
     metaDescription:
       "Yachts for sale between 100 and 130 feet through private channels. Confidential opportunities at the entry point to the superyacht market.",
     h1: "Yachts for Sale 100–130 Feet",
@@ -695,7 +695,7 @@ export const SEGMENT_PAGES: LandingPage[] = [
 
   {
     slug: "yachts-for-sale-130-165-feet",
-    title: "Yachts for Sale 130–165 Feet | Private Superyacht Opportunities",
+    title: "Yachts for Sale 130–165 Feet | Private Superyachts",
     metaDescription:
       "Yachts for sale between 130 and 165 feet through private channels. Confidential superyacht opportunities with full crew and ocean-crossing capability.",
     h1: "Yachts for Sale 130–165 Feet",
@@ -825,7 +825,7 @@ export const SEGMENT_PAGES: LandingPage[] = [
 
   {
     slug: "explorer-yachts-for-sale",
-    title: "Explorer Yachts for Sale | Private Expedition Yacht Opportunities",
+    title: "Explorer Yachts for Sale | Private Expedition Yachts",
     metaDescription:
       "Explorer yachts for sale through private channels. Confidential expedition yacht opportunities with long range, heavy tankage and high-latitude capability.",
     h1: "Explorer Yachts for Sale",
@@ -889,7 +889,7 @@ export const SEGMENT_PAGES: LandingPage[] = [
 
   {
     slug: "sailing-yachts-for-sale",
-    title: "Sailing Yachts for Sale | Private Sailing & Catamaran Opportunities",
+    title: "Sailing Yachts for Sale | Private Sailing & Catamarans",
     metaDescription:
       "Sailing yachts and luxury catamarans for sale through private channels. Confidential opportunities in the Caribbean, Mediterranean and USA.",
     h1: "Sailing Yachts for Sale",
@@ -954,7 +954,7 @@ export const SEGMENT_PAGES: LandingPage[] = [
 
   {
     slug: "catamarans-for-sale",
-    title: "Catamarans for Sale | Private Sailing & Power Catamaran Opportunities",
+    title: "Catamarans for Sale | Private Sailing & Power Catamarans",
     metaDescription:
       "Large catamarans for sale through private channels. Confidential sailing and power catamaran opportunities, plus a private search by size, propulsion and use.",
     h1: "Catamarans for Sale",
@@ -1020,7 +1020,7 @@ export const SEGMENT_PAGES: LandingPage[] = [
   // ── Builders ──────────────────────────────────────────────────────────────
   {
     slug: "lurssen-yachts-for-sale",
-    title: "Lürssen Yachts for Sale | Private Search for Lürssen Superyachts",
+    title: "Lürssen Yachts for Sale | Private Lürssen Superyachts",
     metaDescription:
       "Looking for a Lürssen yacht for sale? Most change hands privately. Register a confidential, builder-specific search; qualified buyers and their brokers only.",
     h1: "Lürssen Yachts for Sale",

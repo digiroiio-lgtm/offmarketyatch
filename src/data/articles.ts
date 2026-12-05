@@ -485,7 +485,7 @@ export const ARTICLES: Article[] = [
     slug: "how-to-buy-a-yacht-privately",
     sources: DEPOSIT_NOTES,
     title: "How to Buy a Yacht Privately",
-    metaTitle: "How to Buy a Yacht Privately | The Confidential Purchase Process",
+    metaTitle: "How to Buy a Yacht Privately | Confidential Purchase",
     metaDescription:
       "How a private yacht purchase works end to end: defining criteria, accessing unlisted inventory, making an approach, diligence, and closing confidentially.",
     standfirst: "The process end to end, from defining criteria to closing.",
@@ -1071,7 +1071,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "how-much-does-a-superyacht-cost",
     title: "How Much Does a Superyacht Cost?",
-    metaTitle: "How Much Does a Superyacht Cost? Prices by Size & Running Costs",
+    metaTitle: "How Much Does a Superyacht Cost? Prices & Running Costs",
     metaDescription:
       "Used superyachts cost about $5M–$15M at 100–130 ft, $10M–$30M at 130–165 ft and $25M+ above that, plus about 10% a year to run. Breakdown by size.",
     standfirst: "Purchase price is the smaller question. Here is the whole picture.",
@@ -2197,9 +2197,9 @@ export const ARTICLES: Article[] = [
   {
     slug: "how-to-source-a-yacht-for-a-client",
     title: "How to Source a Yacht for a Client Off-Market",
-    metaTitle: "How to Source a Yacht for a Client | A Broker's Guide to Off-Market Search",
+    metaTitle: "How to Source a Yacht for a Client | Broker's Guide",
     metaDescription:
-      "For brokers representing buyers: how to brief an off-market search, what a credible requirement contains, and how introductions and cooperation terms are agreed.",
+      "For brokers representing buyers: how to brief an off-market search, what a credible requirement contains, and how cooperation terms are agreed.",
     standfirst:
       "For brokers representing a buyer: how to turn a client's brief into yachts that are not on the market.",
     cluster: "Process",
@@ -2303,7 +2303,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "buying-a-refitted-superyacht",
     title: "Buying a Refitted Superyacht",
-    metaTitle: "Buying a Refitted Superyacht | Build Year, Refit Scope & Records",
+    metaTitle: "Buying a Refitted Superyacht | Refit Scope & Records",
     metaDescription:
       "How to weigh build year against refit history when buying a superyacht: what counts as a major refit, which records to review, and what to ask the seller.",
     standfirst: "Why the refit history can matter more than the build year, and how to check it.",
@@ -2406,7 +2406,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "off-market-yacht-confidentiality",
     title: "How Off-Market Yacht Confidentiality Works",
-    metaTitle: "Off-Market Yacht Confidentiality | Masked Profiles & Disclosure Stages",
+    metaTitle: "Off-Market Yacht Confidentiality | Masked Profiles",
     metaDescription:
       "Why off-market yacht profiles are masked, what is withheld and why, and the stages at which a yacht's identity, full specification and price are shared.",
     standfirst: "What a masked profile withholds, why, and when the detail is shared.",
@@ -2501,7 +2501,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "60-metre-superyacht-buying-guide",
     title: "Buying a 60 Metre Superyacht",
-    metaTitle: "60 Metre Superyacht Buying Guide | Size, Builder, Age & Budget",
+    metaTitle: "60 Metre Superyacht Buying Guide | Size, Age & Budget",
     metaDescription:
       "What to weigh when buying a 60 m (around 200 ft) superyacht: what the size brings, builder and build region, age against refit history, and a realistic budget.",
     standfirst: "Size, builder, age and budget: the four choices that decide a 60 m search.",
@@ -2606,9 +2606,9 @@ export const ARTICLES: Article[] = [
   {
     slug: "mediterranean-vs-caribbean-yacht-purchase",
     title: "Buying a Yacht in the Mediterranean or the Caribbean",
-    metaTitle: "Mediterranean vs Caribbean Yacht Purchase | Where to Buy and Why",
+    metaTitle: "Mediterranean vs Caribbean Yacht Purchase | Where to Buy",
     metaDescription:
-      "How the Mediterranean and Caribbean yacht markets differ for a buyer: seasons, where the yacht is delivered, repositioning, survey yards, charter history and tax.",
+      "How the Mediterranean and Caribbean yacht markets differ for a buyer: seasons, delivery location, repositioning, survey yards, charter history and tax.",
     standfirst: "Where the yacht is today matters less than buyers expect, but it changes the process.",
     cluster: "Buying",
     readingMinutes: 6,
@@ -2705,7 +2705,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "monaco-yacht-show-buyers-guide",
     title: "The Monaco Yacht Show: A Buyer's Guide",
-    metaTitle: "Monaco Yacht Show Buyer's Guide | How to Use the Show to Buy a Superyacht",
+    metaTitle: "Monaco Yacht Show Buyer's Guide | Buying at the Show",
     metaDescription:
       "How a buyer can use the Monaco Yacht Show: what is on display, how viewings work, why many deals happen away from the pontoons, and how to prepare.",
     standfirst: "What the show is for, and how buyers actually use it.",

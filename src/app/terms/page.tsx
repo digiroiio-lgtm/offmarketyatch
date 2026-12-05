@@ -5,7 +5,7 @@ import SchemaOrg from "@/components/SchemaOrg";
 
 export const metadata: Metadata = {
   title: "Terms of Use",
-  description: "Terms of Use for OffMarketYacht.com — a private lead-generation and advisory platform.",
+  description: "Terms of Use for OffMarketYacht.com, a private yacht acquisition and lead-generation platform, including how representative yacht profiles are presented.",
   alternates: {
     canonical: canonical("/terms"),
   },

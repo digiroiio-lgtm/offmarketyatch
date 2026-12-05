@@ -4,7 +4,7 @@ import type { LandingPage } from "@/data/landing/types";
 export const CORE_PAGES: LandingPage[] = [
   {
     slug: "off-market-yachts-for-sale",
-    title: "Off-Market Yachts for Sale | Confidential Yacht Opportunities",
+    title: "Off-Market Yachts for Sale | Confidential Opportunities",
     metaDescription:
       "Off-market yachts for sale, presented confidentially: motor yachts, explorer yachts and superyachts in the USA, Caribbean and Mediterranean. Private inquiry.",
     h1: "Off-Market Yachts for Sale",
@@ -238,7 +238,7 @@ export const CORE_PAGES: LandingPage[] = [
 
   {
     slug: "superyachts-for-sale",
-    title: "Superyachts for Sale | Off-Market & Private Superyacht Opportunities",
+    title: "Superyachts for Sale | Off-Market & Private Superyachts",
     metaDescription:
       "Superyachts for sale through private channels. Confidential 100 ft+ opportunities in Florida, the Caribbean and the Mediterranean; qualified buyers only.",
     h1: "Superyachts for Sale",

@@ -13,6 +13,9 @@ import type { PublicOpportunity } from "@/lib/types";
  * structured-data abuse.
  */
 
+/** Longest title shown in full on a search results page. */
+export const TITLE_MAX = 60;
+
 interface PageMetaInput {
   title: string;
   /** Use the title as-is, without the "| OffMarketYacht" template suffix. */
@@ -36,8 +39,11 @@ export function pageMetadata({
   modifiedTime,
 }: PageMetaInput): Metadata {
   const url = canonical(path);
+  // Search results cut titles at about 60 characters, so the "| OffMarketYacht"
+  // suffix is only added where the whole title still fits.
+  const fitsWithSuffix = `${title} | ${SITE.name}`.length <= TITLE_MAX;
   return {
-    title: absoluteTitle ? { absolute: title } : title,
+    title: absoluteTitle || !fitsWithSuffix ? { absolute: title } : title,
     description,
     alternates: { canonical: url },
     robots: noindex
