@@ -31,5 +31,12 @@ export const PUBLISHED_PATHS: Partial<Record<SupportedLocale, string[]>> = {
     "/superyachts-for-sale",
     "/mega-yachts-for-sale",
     "/luxury-yachts-for-sale",
+    "/lurssen-yachts-for-sale",
+    "/feadship-yachts-for-sale",
+    "/benetti-yachts-for-sale",
+    "/yachts-for-sale-turkey",
+    "/yachts-for-sale-croatia",
+    "/yachts-for-sale-spain",
+    "/private-market-intelligence/how-much-does-a-superyacht-cost",
   ],
 };
