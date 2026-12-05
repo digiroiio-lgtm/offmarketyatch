@@ -1,0 +1,1328 @@
+{
+  "it": [
+    {
+      "source": "verified off-market",
+      "target": "off-market verificato"
+    },
+    {
+      "source": "potential opportunity",
+      "target": "opportunità potenziale"
+    },
+    {
+      "source": "off-market opportunities",
+      "target": "opportunità off-market"
+    },
+    {
+      "source": "off-market inventory",
+      "target": "inventario off-market"
+    },
+    {
+      "source": "off-market yachts",
+      "target": "yacht off-market"
+    },
+    {
+      "source": "off-market yacht",
+      "target": "yacht off-market"
+    },
+    {
+      "source": "off-market",
+      "target": "off-market"
+    },
+    {
+      "source": "private market intelligence",
+      "target": "analisi del mercato privato"
+    },
+    {
+      "source": "private market",
+      "target": "mercato privato"
+    },
+    {
+      "source": "private sale",
+      "target": "vendita privata"
+    },
+    {
+      "source": "private listing",
+      "target": "annuncio riservato"
+    },
+    {
+      "source": "pocket listing",
+      "target": "incarico non pubblicizzato"
+    },
+    {
+      "source": "private access",
+      "target": "accesso riservato"
+    },
+    {
+      "source": "private search",
+      "target": "ricerca riservata"
+    },
+    {
+      "source": "yacht brokers",
+      "target": "broker nautici"
+    },
+    {
+      "source": "yacht broker",
+      "target": "broker nautico"
+    },
+    {
+      "source": "yacht brokerage",
+      "target": "intermediazione nautica"
+    },
+    {
+      "source": "retained acquisition search",
+      "target": "ricerca di acquisizione su mandato"
+    },
+    {
+      "source": "acquisition brief",
+      "target": "mandato di ricerca"
+    },
+    {
+      "source": "seller mandate",
+      "target": "mandato di vendita"
+    },
+    {
+      "source": "buyer qualification",
+      "target": "qualifica dell'acquirente"
+    },
+    {
+      "source": "sea trial",
+      "target": "prova in mare"
+    },
+    {
+      "source": "shipyards",
+      "target": "cantieri navali"
+    },
+    {
+      "source": "shipyard",
+      "target": "cantiere navale"
+    },
+    {
+      "source": "cruising area",
+      "target": "area di navigazione"
+    },
+    {
+      "source": "build region",
+      "target": "area di costruzione"
+    },
+    {
+      "source": "asking price",
+      "target": "prezzo richiesto"
+    },
+    {
+      "source": "asking range",
+      "target": "fascia di prezzo richiesta"
+    },
+    {
+      "source": "masked opportunity",
+      "target": "opportunità anonimizzata"
+    },
+    {
+      "source": "masked profile",
+      "target": "profilo anonimizzato"
+    },
+    {
+      "source": "broker-sourced",
+      "target": "segnalato da broker"
+    },
+    {
+      "source": "seller position confirmed",
+      "target": "disponibilità del venditore confermata"
+    },
+    {
+      "source": "owner representation",
+      "target": "rappresentanza del proprietario"
+    },
+    {
+      "source": "qualified buyers",
+      "target": "acquirenti qualificati"
+    },
+    {
+      "source": "qualified buyer",
+      "target": "acquirente qualificato"
+    },
+    {
+      "source": "family office",
+      "target": "family office"
+    },
+    {
+      "source": "vessels",
+      "target": "imbarcazioni"
+    },
+    {
+      "source": "vessel",
+      "target": "imbarcazione"
+    },
+    {
+      "source": "refit",
+      "target": "refit"
+    },
+    {
+      "source": "escrow",
+      "target": "conto fiduciario"
+    },
+    {
+      "source": "VAT status",
+      "target": "posizione IVA"
+    },
+    {
+      "source": "flag state",
+      "target": "Stato di bandiera"
+    },
+    {
+      "source": "class society",
+      "target": "società di classificazione"
+    },
+    {
+      "source": "yacht shows",
+      "target": "saloni nautici"
+    },
+    {
+      "source": "yacht show",
+      "target": "salone nautico"
+    },
+    {
+      "source": "closing agent",
+      "target": "agente incaricato del closing"
+    },
+    {
+      "source": "OffMarketYacht.com",
+      "target": "OffMarketYacht.com"
+    },
+    {
+      "source": "OffMarketYacht",
+      "target": "OffMarketYacht"
+    },
+    {
+      "source": "MOX YACHT",
+      "target": "MOX YACHT"
+    },
+    {
+      "source": "Lürssen",
+      "target": "Lürssen"
+    },
+    {
+      "source": "Feadship",
+      "target": "Feadship"
+    },
+    {
+      "source": "Benetti",
+      "target": "Benetti"
+    },
+    {
+      "source": "Heesen",
+      "target": "Heesen"
+    },
+    {
+      "source": "Oceanco",
+      "target": "Oceanco"
+    },
+    {
+      "source": "Abeking & Rasmussen",
+      "target": "Abeking & Rasmussen"
+    },
+    {
+      "source": "Sunseeker",
+      "target": "Sunseeker"
+    },
+    {
+      "source": "Azimut",
+      "target": "Azimut"
+    },
+    {
+      "source": "Ferretti",
+      "target": "Ferretti"
+    },
+    {
+      "source": "Riva",
+      "target": "Riva"
+    },
+    {
+      "source": "Sanlorenzo",
+      "target": "Sanlorenzo"
+    },
+    {
+      "source": "Princess",
+      "target": "Princess"
+    },
+    {
+      "source": "Viking",
+      "target": "Viking"
+    },
+    {
+      "source": "Horizon",
+      "target": "Horizon"
+    },
+    {
+      "source": "Red Ensign Group",
+      "target": "Red Ensign Group"
+    },
+    {
+      "source": "IALA",
+      "target": "IALA"
+    },
+    {
+      "source": "USCG",
+      "target": "USCG"
+    },
+    {
+      "source": "MCA",
+      "target": "MCA"
+    },
+    {
+      "source": "IMO",
+      "target": "IMO"
+    },
+    {
+      "source": "SOLAS",
+      "target": "SOLAS"
+    },
+    {
+      "source": "MARPOL",
+      "target": "MARPOL"
+    },
+    {
+      "source": "MYBA",
+      "target": "MYBA"
+    },
+    {
+      "source": "LYBRA",
+      "target": "LYBRA"
+    },
+    {
+      "source": "USD",
+      "target": "USD"
+    },
+    {
+      "source": "EUR",
+      "target": "EUR"
+    },
+    {
+      "source": "GBP",
+      "target": "GBP"
+    },
+    {
+      "source": "condition survey",
+      "target": "perizia"
+    },
+    {
+      "source": "surveyor",
+      "target": "perito"
+    },
+    {
+      "source": "survey",
+      "target": "perizia"
+    },
+    {
+      "source": "haul-out",
+      "target": "alaggio"
+    },
+    {
+      "source": "deposit",
+      "target": "deposito"
+    },
+    {
+      "source": "purchase agreement",
+      "target": "contratto di compravendita"
+    },
+    {
+      "source": "acceptance period",
+      "target": "periodo di accettazione"
+    },
+    {
+      "source": "bill of sale",
+      "target": "atto di vendita"
+    },
+    {
+      "source": "liens",
+      "target": "privilegi"
+    },
+    {
+      "source": "charter",
+      "target": "charter"
+    },
+    {
+      "source": "crew",
+      "target": "equipaggio"
+    },
+    {
+      "source": "captain",
+      "target": "comandante"
+    },
+    {
+      "source": "superyachts",
+      "target": "superyacht"
+    },
+    {
+      "source": "superyacht",
+      "target": "superyacht"
+    },
+    {
+      "source": "explorer",
+      "target": "explorer"
+    },
+    {
+      "source": "sailing yacht",
+      "target": "yacht a vela"
+    },
+    {
+      "source": "catamaran",
+      "target": "catamarano"
+    },
+    {
+      "source": "flybridge",
+      "target": "flybridge"
+    },
+    {
+      "source": "displacement",
+      "target": "dislocamento"
+    },
+    {
+      "source": "import duty",
+      "target": "dazi"
+    },
+    {
+      "source": "cruising permit",
+      "target": "permesso di navigazione"
+    },
+    {
+      "source": "price on request",
+      "target": "prezzo su richiesta"
+    },
+    {
+      "source": "price band",
+      "target": "fascia di prezzo"
+    },
+    {
+      "source": "new build",
+      "target": "nuova costruzione"
+    },
+    {
+      "source": "running costs",
+      "target": "costi di gestione"
+    },
+    {
+      "source": "marina",
+      "target": "marina"
+    },
+    {
+      "source": "confidentiality agreement",
+      "target": "accordo di riservatezza"
+    },
+    {
+      "source": "proof of funds",
+      "target": "prova dei fondi"
+    },
+    {
+      "source": "cabins",
+      "target": "cabine"
+    },
+    {
+      "source": "guests",
+      "target": "ospiti"
+    },
+    {
+      "source": "hull",
+      "target": "scafo"
+    },
+    {
+      "source": "superstructure",
+      "target": "sovrastruttura"
+    },
+    {
+      "source": "tender",
+      "target": "tender"
+    },
+    {
+      "source": "stabilisers",
+      "target": "stabilizzatori"
+    },
+    {
+      "source": "management company",
+      "target": "società di gestione"
+    }
+  ],
+  "de": [
+    {
+      "source": "verified off-market",
+      "target": "verifiziertes Off-Market-Angebot"
+    },
+    {
+      "source": "potential opportunity",
+      "target": "potenzielle Gelegenheit"
+    },
+    {
+      "source": "off-market opportunities",
+      "target": "Off-Market-Gelegenheiten"
+    },
+    {
+      "source": "off-market inventory",
+      "target": "Off-Market-Angebot"
+    },
+    {
+      "source": "off-market yachts",
+      "target": "Off-Market-Yachten"
+    },
+    {
+      "source": "off-market yacht",
+      "target": "Off-Market-Yacht"
+    },
+    {
+      "source": "off-market",
+      "target": "Off-Market"
+    },
+    {
+      "source": "private market intelligence",
+      "target": "Marktanalysen des Privatmarkts"
+    },
+    {
+      "source": "private market",
+      "target": "Privatmarkt"
+    },
+    {
+      "source": "private sale",
+      "target": "Privatverkauf"
+    },
+    {
+      "source": "private listing",
+      "target": "vertrauliches Angebot"
+    },
+    {
+      "source": "pocket listing",
+      "target": "nicht öffentlich gelistetes Angebot"
+    },
+    {
+      "source": "private access",
+      "target": "vertraulicher Zugang"
+    },
+    {
+      "source": "private search",
+      "target": "vertrauliche Suche"
+    },
+    {
+      "source": "yacht brokers",
+      "target": "Yachtmakler"
+    },
+    {
+      "source": "yacht broker",
+      "target": "Yachtmakler"
+    },
+    {
+      "source": "yacht brokerage",
+      "target": "Yachtmaklergeschäft"
+    },
+    {
+      "source": "retained acquisition search",
+      "target": "mandatierte Yachtakquisition"
+    },
+    {
+      "source": "acquisition brief",
+      "target": "Suchprofil"
+    },
+    {
+      "source": "seller mandate",
+      "target": "Verkaufsmandat"
+    },
+    {
+      "source": "buyer qualification",
+      "target": "Käuferqualifizierung"
+    },
+    {
+      "source": "sea trial",
+      "target": "Probefahrt"
+    },
+    {
+      "source": "shipyards",
+      "target": "Werften"
+    },
+    {
+      "source": "shipyard",
+      "target": "Werft"
+    },
+    {
+      "source": "cruising area",
+      "target": "Fahrtgebiet"
+    },
+    {
+      "source": "build region",
+      "target": "Bauregion"
+    },
+    {
+      "source": "asking price",
+      "target": "Angebotspreis"
+    },
+    {
+      "source": "asking range",
+      "target": "Preisrahmen"
+    },
+    {
+      "source": "masked opportunity",
+      "target": "anonymisiertes Angebot"
+    },
+    {
+      "source": "masked profile",
+      "target": "anonymisiertes Profil"
+    },
+    {
+      "source": "broker-sourced",
+      "target": "vom Makler eingebracht"
+    },
+    {
+      "source": "seller position confirmed",
+      "target": "Verkaufsbereitschaft bestätigt"
+    },
+    {
+      "source": "owner representation",
+      "target": "Eigentümervertretung"
+    },
+    {
+      "source": "qualified buyers",
+      "target": "qualifizierte Käufer"
+    },
+    {
+      "source": "qualified buyer",
+      "target": "qualifizierter Käufer"
+    },
+    {
+      "source": "family office",
+      "target": "Family Office"
+    },
+    {
+      "source": "vessels",
+      "target": "Schiffe"
+    },
+    {
+      "source": "vessel",
+      "target": "Schiff"
+    },
+    {
+      "source": "refit",
+      "target": "Refit"
+    },
+    {
+      "source": "escrow",
+      "target": "Treuhandkonto"
+    },
+    {
+      "source": "VAT status",
+      "target": "Mehrwertsteuerstatus"
+    },
+    {
+      "source": "flag state",
+      "target": "Flaggenstaat"
+    },
+    {
+      "source": "class society",
+      "target": "Klassifikationsgesellschaft"
+    },
+    {
+      "source": "yacht shows",
+      "target": "Yachtmessen"
+    },
+    {
+      "source": "yacht show",
+      "target": "Yachtmesse"
+    },
+    {
+      "source": "closing agent",
+      "target": "Abwicklungsstelle"
+    },
+    {
+      "source": "OffMarketYacht.com",
+      "target": "OffMarketYacht.com"
+    },
+    {
+      "source": "OffMarketYacht",
+      "target": "OffMarketYacht"
+    },
+    {
+      "source": "MOX YACHT",
+      "target": "MOX YACHT"
+    },
+    {
+      "source": "Lürssen",
+      "target": "Lürssen"
+    },
+    {
+      "source": "Feadship",
+      "target": "Feadship"
+    },
+    {
+      "source": "Benetti",
+      "target": "Benetti"
+    },
+    {
+      "source": "Heesen",
+      "target": "Heesen"
+    },
+    {
+      "source": "Oceanco",
+      "target": "Oceanco"
+    },
+    {
+      "source": "Abeking & Rasmussen",
+      "target": "Abeking & Rasmussen"
+    },
+    {
+      "source": "Sunseeker",
+      "target": "Sunseeker"
+    },
+    {
+      "source": "Azimut",
+      "target": "Azimut"
+    },
+    {
+      "source": "Ferretti",
+      "target": "Ferretti"
+    },
+    {
+      "source": "Riva",
+      "target": "Riva"
+    },
+    {
+      "source": "Sanlorenzo",
+      "target": "Sanlorenzo"
+    },
+    {
+      "source": "Princess",
+      "target": "Princess"
+    },
+    {
+      "source": "Viking",
+      "target": "Viking"
+    },
+    {
+      "source": "Horizon",
+      "target": "Horizon"
+    },
+    {
+      "source": "Red Ensign Group",
+      "target": "Red Ensign Group"
+    },
+    {
+      "source": "IALA",
+      "target": "IALA"
+    },
+    {
+      "source": "USCG",
+      "target": "USCG"
+    },
+    {
+      "source": "MCA",
+      "target": "MCA"
+    },
+    {
+      "source": "IMO",
+      "target": "IMO"
+    },
+    {
+      "source": "SOLAS",
+      "target": "SOLAS"
+    },
+    {
+      "source": "MARPOL",
+      "target": "MARPOL"
+    },
+    {
+      "source": "MYBA",
+      "target": "MYBA"
+    },
+    {
+      "source": "LYBRA",
+      "target": "LYBRA"
+    },
+    {
+      "source": "USD",
+      "target": "USD"
+    },
+    {
+      "source": "EUR",
+      "target": "EUR"
+    },
+    {
+      "source": "GBP",
+      "target": "GBP"
+    },
+    {
+      "source": "condition survey",
+      "target": "Zustandsgutachten"
+    },
+    {
+      "source": "surveyor",
+      "target": "Gutachter"
+    },
+    {
+      "source": "survey",
+      "target": "Gutachten"
+    },
+    {
+      "source": "haul-out",
+      "target": "Auswasser"
+    },
+    {
+      "source": "deposit",
+      "target": "Anzahlung"
+    },
+    {
+      "source": "purchase agreement",
+      "target": "Kaufvertrag"
+    },
+    {
+      "source": "acceptance period",
+      "target": "Abnahmefrist"
+    },
+    {
+      "source": "bill of sale",
+      "target": "Kaufurkunde"
+    },
+    {
+      "source": "liens",
+      "target": "Pfandrecht"
+    },
+    {
+      "source": "charter",
+      "target": "Charter"
+    },
+    {
+      "source": "crew",
+      "target": "Crew"
+    },
+    {
+      "source": "captain",
+      "target": "Kapitän"
+    },
+    {
+      "source": "superyachts",
+      "target": "Superyachten"
+    },
+    {
+      "source": "superyacht",
+      "target": "Superyacht"
+    },
+    {
+      "source": "explorer",
+      "target": "Explorer"
+    },
+    {
+      "source": "sailing yacht",
+      "target": "Segelyacht"
+    },
+    {
+      "source": "catamaran",
+      "target": "Katamaran"
+    },
+    {
+      "source": "flybridge",
+      "target": "Flybridge"
+    },
+    {
+      "source": "displacement",
+      "target": "Verdränger"
+    },
+    {
+      "source": "import duty",
+      "target": "Einfuhrzoll"
+    },
+    {
+      "source": "cruising permit",
+      "target": "Cruising Permit"
+    },
+    {
+      "source": "price on request",
+      "target": "Preis auf Anfrage"
+    },
+    {
+      "source": "price band",
+      "target": "Preisspanne"
+    },
+    {
+      "source": "new build",
+      "target": "Neubau"
+    },
+    {
+      "source": "running costs",
+      "target": "Betriebskosten"
+    },
+    {
+      "source": "marina",
+      "target": "Marina"
+    },
+    {
+      "source": "confidentiality agreement",
+      "target": "Vertraulichkeitsvereinbarung"
+    },
+    {
+      "source": "proof of funds",
+      "target": "Finanzierungsnachweis"
+    },
+    {
+      "source": "cabins",
+      "target": "Kabinen"
+    },
+    {
+      "source": "guests",
+      "target": "Gäste"
+    },
+    {
+      "source": "hull",
+      "target": "Rumpf"
+    },
+    {
+      "source": "superstructure",
+      "target": "Aufbau"
+    },
+    {
+      "source": "tender",
+      "target": "Tender"
+    },
+    {
+      "source": "stabilisers",
+      "target": "Stabilisatoren"
+    },
+    {
+      "source": "management company",
+      "target": "Management"
+    }
+  ],
+  "fr": [
+    {
+      "source": "verified off-market",
+      "target": "opportunité hors marché vérifiée"
+    },
+    {
+      "source": "potential opportunity",
+      "target": "opportunité potentielle"
+    },
+    {
+      "source": "off-market opportunities",
+      "target": "opportunités hors marché"
+    },
+    {
+      "source": "off-market inventory",
+      "target": "offre hors marché"
+    },
+    {
+      "source": "off-market yachts",
+      "target": "yachts hors marché"
+    },
+    {
+      "source": "off-market yacht",
+      "target": "yacht hors marché"
+    },
+    {
+      "source": "off-market",
+      "target": "hors marché"
+    },
+    {
+      "source": "private market intelligence",
+      "target": "veille du marché privé"
+    },
+    {
+      "source": "private market",
+      "target": "marché privé"
+    },
+    {
+      "source": "private sale",
+      "target": "vente privée"
+    },
+    {
+      "source": "private listing",
+      "target": "annonce confidentielle"
+    },
+    {
+      "source": "pocket listing",
+      "target": "mandat non diffusé"
+    },
+    {
+      "source": "private access",
+      "target": "accès privé"
+    },
+    {
+      "source": "private search",
+      "target": "recherche privée"
+    },
+    {
+      "source": "yacht brokers",
+      "target": "courtiers en yachts"
+    },
+    {
+      "source": "yacht broker",
+      "target": "courtier en yachts"
+    },
+    {
+      "source": "yacht brokerage",
+      "target": "courtage en yachts"
+    },
+    {
+      "source": "retained acquisition search",
+      "target": "recherche d’acquisition sous mandat"
+    },
+    {
+      "source": "acquisition brief",
+      "target": "cahier des charges d’acquisition"
+    },
+    {
+      "source": "seller mandate",
+      "target": "mandat de vente"
+    },
+    {
+      "source": "buyer qualification",
+      "target": "qualification de l’acheteur"
+    },
+    {
+      "source": "sea trial",
+      "target": "essai en mer"
+    },
+    {
+      "source": "shipyards",
+      "target": "chantiers navals"
+    },
+    {
+      "source": "shipyard",
+      "target": "chantier naval"
+    },
+    {
+      "source": "cruising area",
+      "target": "zone de navigation"
+    },
+    {
+      "source": "build region",
+      "target": "région de construction"
+    },
+    {
+      "source": "asking price",
+      "target": "prix demandé"
+    },
+    {
+      "source": "asking range",
+      "target": "fourchette de prix demandée"
+    },
+    {
+      "source": "masked opportunity",
+      "target": "opportunité masquée"
+    },
+    {
+      "source": "masked profile",
+      "target": "profil masqué"
+    },
+    {
+      "source": "broker-sourced",
+      "target": "apporté par un courtier"
+    },
+    {
+      "source": "seller position confirmed",
+      "target": "position du vendeur confirmée"
+    },
+    {
+      "source": "owner representation",
+      "target": "représentation du propriétaire"
+    },
+    {
+      "source": "qualified buyers",
+      "target": "acheteurs qualifiés"
+    },
+    {
+      "source": "qualified buyer",
+      "target": "acheteur qualifié"
+    },
+    {
+      "source": "family office",
+      "target": "family office"
+    },
+    {
+      "source": "vessels",
+      "target": "navires"
+    },
+    {
+      "source": "vessel",
+      "target": "navire"
+    },
+    {
+      "source": "refit",
+      "target": "refit"
+    },
+    {
+      "source": "escrow",
+      "target": "compte séquestre"
+    },
+    {
+      "source": "VAT status",
+      "target": "statut TVA"
+    },
+    {
+      "source": "flag state",
+      "target": "État du pavillon"
+    },
+    {
+      "source": "class society",
+      "target": "société de classification"
+    },
+    {
+      "source": "yacht shows",
+      "target": "salons nautiques"
+    },
+    {
+      "source": "yacht show",
+      "target": "salon nautique"
+    },
+    {
+      "source": "closing agent",
+      "target": "agent de clôture"
+    },
+    {
+      "source": "OffMarketYacht.com",
+      "target": "OffMarketYacht.com"
+    },
+    {
+      "source": "OffMarketYacht",
+      "target": "OffMarketYacht"
+    },
+    {
+      "source": "MOX YACHT",
+      "target": "MOX YACHT"
+    },
+    {
+      "source": "Lürssen",
+      "target": "Lürssen"
+    },
+    {
+      "source": "Feadship",
+      "target": "Feadship"
+    },
+    {
+      "source": "Benetti",
+      "target": "Benetti"
+    },
+    {
+      "source": "Heesen",
+      "target": "Heesen"
+    },
+    {
+      "source": "Oceanco",
+      "target": "Oceanco"
+    },
+    {
+      "source": "Abeking & Rasmussen",
+      "target": "Abeking & Rasmussen"
+    },
+    {
+      "source": "Sunseeker",
+      "target": "Sunseeker"
+    },
+    {
+      "source": "Azimut",
+      "target": "Azimut"
+    },
+    {
+      "source": "Ferretti",
+      "target": "Ferretti"
+    },
+    {
+      "source": "Riva",
+      "target": "Riva"
+    },
+    {
+      "source": "Sanlorenzo",
+      "target": "Sanlorenzo"
+    },
+    {
+      "source": "Princess",
+      "target": "Princess"
+    },
+    {
+      "source": "Viking",
+      "target": "Viking"
+    },
+    {
+      "source": "Horizon",
+      "target": "Horizon"
+    },
+    {
+      "source": "Red Ensign Group",
+      "target": "Red Ensign Group"
+    },
+    {
+      "source": "IALA",
+      "target": "IALA"
+    },
+    {
+      "source": "USCG",
+      "target": "USCG"
+    },
+    {
+      "source": "MCA",
+      "target": "MCA"
+    },
+    {
+      "source": "IMO",
+      "target": "IMO"
+    },
+    {
+      "source": "SOLAS",
+      "target": "SOLAS"
+    },
+    {
+      "source": "MARPOL",
+      "target": "MARPOL"
+    },
+    {
+      "source": "MYBA",
+      "target": "MYBA"
+    },
+    {
+      "source": "LYBRA",
+      "target": "LYBRA"
+    },
+    {
+      "source": "USD",
+      "target": "USD"
+    },
+    {
+      "source": "EUR",
+      "target": "EUR"
+    },
+    {
+      "source": "GBP",
+      "target": "GBP"
+    },
+    {
+      "source": "condition survey",
+      "target": "expertise"
+    },
+    {
+      "source": "surveyor",
+      "target": "expert"
+    },
+    {
+      "source": "survey",
+      "target": "expertise"
+    },
+    {
+      "source": "haul-out",
+      "target": "mise au sec"
+    },
+    {
+      "source": "deposit",
+      "target": "acompte"
+    },
+    {
+      "source": "purchase agreement",
+      "target": "contrat"
+    },
+    {
+      "source": "acceptance period",
+      "target": "acceptation"
+    },
+    {
+      "source": "bill of sale",
+      "target": "acte de vente"
+    },
+    {
+      "source": "liens",
+      "target": "privilège"
+    },
+    {
+      "source": "charter",
+      "target": "charter"
+    },
+    {
+      "source": "crew",
+      "target": "équipage"
+    },
+    {
+      "source": "captain",
+      "target": "capitaine"
+    },
+    {
+      "source": "superyachts",
+      "target": "superyachts"
+    },
+    {
+      "source": "superyacht",
+      "target": "superyacht"
+    },
+    {
+      "source": "explorer",
+      "target": "explorer"
+    },
+    {
+      "source": "sailing yacht",
+      "target": "voilier"
+    },
+    {
+      "source": "catamaran",
+      "target": "catamaran"
+    },
+    {
+      "source": "flybridge",
+      "target": "flybridge"
+    },
+    {
+      "source": "displacement",
+      "target": "déplacement"
+    },
+    {
+      "source": "import duty",
+      "target": "importation"
+    },
+    {
+      "source": "cruising permit",
+      "target": "permis de croisière"
+    },
+    {
+      "source": "price on request",
+      "target": "prix sur demande"
+    },
+    {
+      "source": "price band",
+      "target": "fourchette de prix"
+    },
+    {
+      "source": "new build",
+      "target": "construction neuve"
+    },
+    {
+      "source": "running costs",
+      "target": "coûts d"
+    },
+    {
+      "source": "marina",
+      "target": "marina"
+    },
+    {
+      "source": "confidentiality agreement",
+      "target": "accord de confidentialité"
+    },
+    {
+      "source": "proof of funds",
+      "target": "justificatif de fonds"
+    },
+    {
+      "source": "cabins",
+      "target": "cabines"
+    },
+    {
+      "source": "guests",
+      "target": "invités"
+    },
+    {
+      "source": "hull",
+      "target": "coque"
+    },
+    {
+      "source": "superstructure",
+      "target": "superstructure"
+    },
+    {
+      "source": "tender",
+      "target": "tender"
+    },
+    {
+      "source": "stabilisers",
+      "target": "stabilisateurs"
+    },
+    {
+      "source": "management company",
+      "target": "société de gestion"
+    }
+  ]
+}

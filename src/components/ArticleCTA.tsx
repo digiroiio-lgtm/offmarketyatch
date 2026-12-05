@@ -1,12 +1,15 @@
 "use client";
 
-import Link from "next/link";
-
+import LocaleLink from "@/components/LocaleLink";
+import { useLocale } from "@/components/LocaleProvider";
 import { track } from "@/lib/analytics";
+import { t } from "@/lib/i18n";
 
 /**
  * The call to action placed right under an article's key takeaway, so a
  * reader who got the answer has an obvious next step before scrolling on.
+ * Links keep the reader's locale; the secondary label arrives already
+ * translated from the server-rendered article.
  */
 export default function ArticleCTA({
   slug,
@@ -15,19 +18,20 @@ export default function ArticleCTA({
   slug: string;
   secondary?: { href: string; label: string };
 }) {
+  const locale = useLocale();
   return (
     <div className="mt-6 flex flex-wrap gap-3">
-      <Link
+      <LocaleLink
         href="/request-private-access"
         className="btn-primary"
         onClick={() => track("request_access_click", { form: "article_cta", article: slug })}
       >
-        Request Private Access
-      </Link>
+        {t(locale, "Request Private Access")}
+      </LocaleLink>
       {secondary && (
-        <Link href={secondary.href} className="btn-secondary">
+        <LocaleLink href={secondary.href} className="btn-secondary">
           {secondary.label}
-        </Link>
+        </LocaleLink>
       )}
     </div>
   );

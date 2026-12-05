@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 
 import { SITE, canonical } from "@/lib/site";
+import { isPathReady, languageAlternates, LOCALE_CONFIG, localizedPath, t, type Locale } from "@/lib/i18n";
 import type { PublicOpportunity } from "@/lib/types";
 
 /**
@@ -42,10 +43,15 @@ export function pageMetadata({
   // Search results cut titles at about 60 characters, so the "| OffMarketYacht"
   // suffix is only added where the whole title still fits.
   const fitsWithSuffix = `${title} | ${SITE.name}`.length <= TITLE_MAX;
+  // Point to the translated versions of this page, where any are published.
+  const languages = languageAlternates(path);
+  const hasTranslation = Object.keys(languages).some(
+    (tag) => tag !== "x-default" && !tag.startsWith("en")
+  );
   return {
     title: absoluteTitle || !fitsWithSuffix ? { absolute: title } : title,
     description,
-    alternates: { canonical: url },
+    alternates: { canonical: url, ...(hasTranslation ? { languages } : {}) },
     robots: noindex
       ? { index: false, follow: true, googleBot: { index: false, follow: true } }
       : { index: true, follow: true, googleBot: { index: true, follow: true } },
@@ -69,9 +75,57 @@ export function pageMetadata({
   };
 }
 
+
+export function localizedPageMetadata(locale: Locale, path: string, base: Metadata): Metadata {
+  const localizedUrl = canonical(localizedPath(locale, path));
+  // The English title may be a plain string or { absolute } (see pageMetadata);
+  // either way translate the text and re-apply the 60-character rule, since a
+  // German title is usually longer than its English source.
+  const rawTitle =
+    typeof base.title === "string"
+      ? base.title
+      : base.title && typeof base.title === "object" && "absolute" in base.title
+        ? base.title.absolute
+        : undefined;
+  const titleText = rawTitle ? t(locale, rawTitle) : undefined;
+  const title: Metadata["title"] =
+    titleText === undefined
+      ? base.title
+      : `${titleText} | ${SITE.name}`.length <= TITLE_MAX
+        ? titleText
+        : { absolute: titleText };
+  const description = typeof base.description === "string" ? t(locale, base.description) : SITE.description;
+  const baseOpenGraph = (base.openGraph && typeof base.openGraph === "object" ? base.openGraph : {}) as Record<string, unknown>;
+  const baseTwitter = (base.twitter && typeof base.twitter === "object" ? base.twitter : {}) as Record<string, unknown>;
+
+  return {
+    ...base,
+    title,
+    description,
+    alternates: {
+      ...(base.alternates ?? {}),
+      canonical: localizedUrl,
+      languages: languageAlternates(path),
+    },
+    ...(!isPathReady(locale, path) ? { robots: { index: false, follow: true } } : {}),
+    openGraph: {
+      ...baseOpenGraph,
+      url: localizedUrl,
+      locale: LOCALE_CONFIG[locale].ogLocale,
+      title: typeof baseOpenGraph.title === "string" ? t(locale, baseOpenGraph.title) : titleText,
+      description: typeof baseOpenGraph.description === "string" ? t(locale, baseOpenGraph.description) : description,
+    } as Metadata["openGraph"],
+    twitter: {
+      ...baseTwitter,
+      title: typeof baseTwitter.title === "string" ? t(locale, baseTwitter.title) : titleText,
+      description: typeof baseTwitter.description === "string" ? t(locale, baseTwitter.description) : description,
+    } as Metadata["twitter"],
+  };
+}
+
 // ─── JSON-LD ─────────────────────────────────────────────────────────────────
 
-export function organizationSchema() {
+export function organizationSchema(locale: Locale = "en") {
   return {
     "@context": "https://schema.org",
     "@type": "Organization",
@@ -81,19 +135,30 @@ export function organizationSchema() {
     url: SITE.url,
     logo: { "@type": "ImageObject", url: `${SITE.url}/logo.png` },
     image: `${SITE.url}/og-default.jpg`,
-    description: SITE.description,
+    description: t(locale, SITE.description),
     email: SITE.email,
     contactPoint: [
       {
         "@type": "ContactPoint",
         contactType: "sales",
         email: SITE.email,
-        areaServed: ["US", "Worldwide"],
-        availableLanguage: ["English"],
+        areaServed: ["US", "DE", "AT", "CH", "Worldwide"],
+        availableLanguage: ["English", "German"],
       },
     ],
     areaServed: [
       { "@type": "Country", name: "United States" },
+      { "@type": "Country", name: "United Kingdom" },
+      { "@type": "Country", name: "Luxembourg" },
+      { "@type": "Country", name: "Qatar" },
+      { "@type": "Country", name: "Italy" },
+      { "@type": "Country", name: "Germany" },
+      { "@type": "Country", name: "Austria" },
+      { "@type": "Country", name: "Switzerland" },
+      { "@type": "Country", name: "France" },
+      { "@type": "Country", name: "Belgium" },
+      { "@type": "Country", name: "United Arab Emirates" },
+      { "@type": "Country", name: "Saudi Arabia" },
       { "@type": "Place", name: "Caribbean" },
       { "@type": "Place", name: "Mediterranean" },
     ],
@@ -107,16 +172,16 @@ export function organizationSchema() {
   };
 }
 
-export function websiteSchema() {
+export function websiteSchema(locale: Locale = "en") {
   return {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    "@id": `${SITE.url}/#website`,
-    url: SITE.url,
+    "@id": `${canonical(localizedPath(locale, "/"))}#website`,
+    url: canonical(localizedPath(locale, "/")),
     name: SITE.name,
-    description: SITE.description,
+    description: t(locale, SITE.description),
     publisher: { "@id": `${SITE.url}/#organization` },
-    inLanguage: "en-US",
+    inLanguage: LOCALE_CONFIG[locale].htmlLang,
   };
 }
 
