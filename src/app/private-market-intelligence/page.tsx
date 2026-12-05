@@ -4,7 +4,7 @@ import LocaleLink from "@/components/LocaleLink";
 import Breadcrumb from "@/components/Breadcrumb";
 import FinalCTA from "@/components/FinalCTA";
 import SchemaOrg from "@/components/SchemaOrg";
-import { ARTICLES, getArticlesByCluster } from "@/data/articles";
+import { ARTICLES, getArticlesByHub } from "@/data/articles";
 import { breadcrumbSchema, pageMetadata } from "@/lib/seo";
 import { canonical } from "@/lib/site";
 
@@ -16,7 +16,7 @@ export const metadata: Metadata = pageMetadata({
 });
 
 export default function IntelligenceHub() {
-  const clusters = getArticlesByCluster();
+  const hubs = getArticlesByHub();
 
   return (
     <>
@@ -59,9 +59,9 @@ export default function IntelligenceHub() {
 
       <section className="section">
         <div className="container-wide">
-          {clusters.map(({ cluster, articles }) => (
-            <div key={cluster} className="mb-16 last:mb-0">
-              <h2 className="label-mono mb-6 text-accent">{cluster}</h2>
+          {hubs.map(({ key, label, articles }) => (
+            <div key={key} id={key} className="mb-16 scroll-mt-24 last:mb-0">
+              <h2 className="label-mono mb-6 text-accent">{label}</h2>
               <div className="grid gap-px border border-line bg-line sm:grid-cols-2 lg:grid-cols-3">
                 {articles.map((article) => (
                   <LocaleLink

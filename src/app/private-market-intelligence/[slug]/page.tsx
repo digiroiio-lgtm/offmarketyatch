@@ -39,10 +39,12 @@ export async function generateMetadata(
   props: PageProps<"/private-market-intelligence/[slug]">
 ): Promise<Metadata> {
   const { slug } = await props.params;
-  const article = getArticle(slug);
+  const article = getArticle(slug, { includeDrafts: true });
   if (!article) return {};
 
   return pageMetadata({
+    // A draft is reviewable at its URL but never indexed.
+    noindex: article.status === "draft",
     title: article.metaTitle,
     description: article.metaDescription,
     path: `/private-market-intelligence/${article.slug}`,
@@ -56,7 +58,7 @@ export default async function ArticlePage(
   props: PageProps<"/private-market-intelligence/[slug]">
 ) {
   const { slug } = await props.params;
-  const article = getArticle(slug);
+  const article = getArticle(slug, { includeDrafts: true });
   if (!article) notFound();
 
   const path = `/private-market-intelligence/${article.slug}`;
@@ -246,7 +248,7 @@ export default async function ArticlePage(
 
       {article.sources && <SourcesNote sources={article.sources} />}
 
-      <FinalCTA />
+      <FinalCTA title={article.cta?.title} body={article.cta?.body} />
     </>
   );
 }

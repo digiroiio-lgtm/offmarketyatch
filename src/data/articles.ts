@@ -25,6 +25,18 @@ export interface ArticleSection {
   table?: ContentTable;
 }
 
+/** The six Buyer Intelligence Hub categories, in the order the hub shows them. */
+export const HUBS = [
+  { key: "off-market", label: "Off-Market Intelligence" },
+  { key: "shipyard", label: "Shipyard Intelligence" },
+  { key: "budget", label: "Budget Intelligence" },
+  { key: "location", label: "Location Intelligence" },
+  { key: "ownership", label: "Ownership Intelligence" },
+  { key: "market", label: "Market Intelligence" },
+] as const;
+
+export type HubKey = (typeof HUBS)[number]["key"];
+
 export interface Article {
   slug: string;
   title: string;
@@ -33,6 +45,22 @@ export interface Article {
   standfirst: string;
   /** Grouping shown on the hub. */
   cluster: "Private Market" | "Buying" | "USA & Florida" | "Process";
+  /** Buyer Intelligence Hub category the article is filed under on the hub page. */
+  hub: HubKey;
+  /**
+   * "draft": written but not yet through quality review. A draft renders for
+   * review only — noindex, left out of the sitemap, llms.txt, the hub and every
+   * related-article list — and is never put into PUBLISHED_PATHS for a locale.
+   */
+  status?: "draft";
+  /**
+   * The one search phrase this article is written to rank for. scripts/intel-qa.mjs
+   * rejects an article whose primary keyword repeats another page's, so two
+   * pages never compete for the same query.
+   */
+  primaryKeyword?: string;
+  /** Buyer-intent call to action closing the article, in place of the default. */
+  cta?: { title: string; body: string };
   readingMinutes: number;
   published: string;
   updated: string;
@@ -66,7 +94,8 @@ export interface Article {
   };
 }
 
-export const ARTICLES: Article[] = [
+/** Every article, drafts included. Public surfaces use ARTICLES instead. */
+export const ALL_ARTICLES: Article[] = [
   {
     slug: "what-is-an-off-market-yacht",
     title: "What Is an Off-Market Yacht?",
@@ -76,6 +105,7 @@ export const ARTICLES: Article[] = [
     standfirst:
       "The definition, the reasons the category exists, and what it actually means for a buyer.",
     cluster: "Private Market",
+    hub: "off-market",
     readingMinutes: 6,
     published: "2026-06-02",
     updated: "2026-11-27",
@@ -180,6 +210,7 @@ export const ARTICLES: Article[] = [
       "Four ways to find yachts that aren't publicly listed — brokers, captains, direct owner approaches and a retained search — with the trade-offs of each.",
     standfirst: "Four routes into private inventory, and what each one realistically delivers.",
     cluster: "Private Market",
+    hub: "off-market",
     readingMinutes: 7,
     published: "2026-06-09",
     updated: "2026-11-27",
@@ -293,6 +324,7 @@ export const ARTICLES: Article[] = [
       "A yacht pocket listing is a boat a broker may sell but hasn't advertised. Why brokers hold them, what it does to price, and how buyers get shown them.",
     standfirst: "The unadvertised mandate: who holds them, why, and what it costs you.",
     cluster: "Private Market",
+    hub: "off-market",
     readingMinutes: 5,
     published: "2026-06-16",
     updated: "2026-11-27",
@@ -384,6 +416,7 @@ export const ARTICLES: Article[] = [
       "A direct comparison of off-market and publicly listed yachts across price, choice, information, speed, diligence and negotiating position.",
     standfirst: "Where each route genuinely wins, and where the received wisdom is wrong.",
     cluster: "Private Market",
+    hub: "off-market",
     readingMinutes: 6,
     published: "2026-06-23",
     updated: "2026-11-27",
@@ -490,6 +523,7 @@ export const ARTICLES: Article[] = [
       "How a private yacht purchase works end to end: defining criteria, accessing unlisted inventory, making an approach, diligence, and closing confidentially.",
     standfirst: "The process end to end, from defining criteria to closing.",
     cluster: "Buying",
+    hub: "off-market",
     readingMinutes: 8,
     published: "2026-06-30",
     updated: "2026-09-03",
@@ -607,6 +641,7 @@ export const ARTICLES: Article[] = [
       "Buying a yacht in Florida: the sales tax position, where to survey, seasonal timing, hurricane insurance conditions, and why Florida is the deepest US market.",
     standfirst: "The deepest US market, and the practical questions specific to it.",
     cluster: "USA & Florida",
+    hub: "location",
     readingMinutes: 7,
     published: "2026-07-07",
     updated: "2026-09-04",
@@ -704,6 +739,7 @@ export const ARTICLES: Article[] = [
       "South Florida leads on choice, refit yards and tax; the West Coast and Northeast on condition. US yacht-buying regions compared side by side in one table.",
     standfirst: "Four US markets compared on what actually matters to a buyer.",
     cluster: "USA & Florida",
+    hub: "location",
     readingMinutes: 6,
     published: "2026-07-14",
     updated: "2026-11-27",
@@ -806,6 +842,7 @@ export const ARTICLES: Article[] = [
       "Buying a yacht in Fort Lauderdale: the yards, dockage reality, survey logistics, boat show timing, and how the off-market network actually works.",
     standfirst: "The yachting capital, and how to use it as a buyer.",
     cluster: "USA & Florida",
+    hub: "location",
     readingMinutes: 6,
     published: "2026-07-21",
     updated: "2026-08-31",
@@ -901,6 +938,7 @@ export const ARTICLES: Article[] = [
       "Buying a yacht in Miami: what the market holds, dockage realities, the Bahamas crossing, and what heavy year-round use means for diligence.",
     standfirst: "A faster market, a younger buyer, and boats that have worked.",
     cluster: "USA & Florida",
+    hub: "location",
     readingMinutes: 5,
     published: "2026-07-28",
     updated: "2026-08-27",
@@ -985,6 +1023,7 @@ export const ARTICLES: Article[] = [
       "How the Florida yacht market works: why Fort Lauderdale dominates, the seasonal cycle, hurricane risk, and why many sales close before a listing appears.",
     standfirst: "How the market is structured, and why so much of it is invisible.",
     cluster: "USA & Florida",
+    hub: "market",
     readingMinutes: 6,
     published: "2026-08-04",
     updated: "2026-11-27",
@@ -1076,6 +1115,7 @@ export const ARTICLES: Article[] = [
       "Used superyachts cost about $5M–$15M at 100–130 ft, $10M–$30M at 130–165 ft and $25M+ above that, plus about 10% a year to run. Breakdown by size.",
     standfirst: "Purchase price is the smaller question. Here is the whole picture.",
     cluster: "Buying",
+    hub: "budget",
     readingMinutes: 7,
     published: "2026-08-11",
     updated: "2026-11-27",
@@ -1197,6 +1237,7 @@ export const ARTICLES: Article[] = [
       "A $10 million yacht is typically 110–140 ft with 5–8 crew and about $1M a year to run. What each budget buys, compared in one table, and how to buy.",
     standfirst: "What the money buys, and what the ownership actually involves.",
     cluster: "Buying",
+    hub: "budget",
     readingMinutes: 7,
     published: "2026-08-18",
     updated: "2026-11-27",
@@ -1345,6 +1386,7 @@ export const ARTICLES: Article[] = [
     metaDescription: "A $5 million yacht is typically 60–100 ft, with 0–2 permanent crew and $200k–$500k a year to run. What the budget buys, and how to buy one.",
     standfirst: "Length, crew and running costs at the entry point of the private yacht market.",
     cluster: "Buying",
+    hub: "budget",
     readingMinutes: 6,
     published: "2026-12-01",
     updated: "2026-12-01",
@@ -1504,6 +1546,7 @@ export const ARTICLES: Article[] = [
     metaDescription: "A $10M–$25M yacht is typically 120–165 ft with 8–12 crew and $1M–$2.5M a year to run. What changes above $25M and how these deals close.",
     standfirst: "Crew, management and diligence at superyacht scale, and what changes above $25M.",
     cluster: "Buying",
+    hub: "budget",
     readingMinutes: 7,
     published: "2026-12-01",
     updated: "2026-12-01",
@@ -1665,6 +1708,7 @@ export const ARTICLES: Article[] = [
       "The superyacht purchase process: representation, ownership structure, class and flag, diligence, negotiation and closing above 100 feet.",
     standfirst: "Above 100 feet the process changes shape. Here is how.",
     cluster: "Buying",
+    hub: "ownership",
     readingMinutes: 8,
     published: "2026-08-25",
     updated: "2026-11-27",
@@ -1768,6 +1812,7 @@ export const ARTICLES: Article[] = [
       "The US yacht purchase process step by step: offer, deposit, escrow, survey, sea trial, acceptance, closing, documentation and registration.",
     standfirst: "Offer to closing, in the sequence it actually happens.",
     cluster: "Process",
+    hub: "location",
     readingMinutes: 7,
     published: "2026-09-01",
     updated: "2026-11-27",
@@ -1888,6 +1933,7 @@ export const ARTICLES: Article[] = [
       "What a yacht survey covers, what a sea trial should test, what each costs, how to choose a surveyor, and how to use the findings in negotiation.",
     standfirst: "What each one covers, what it costs, and how to use the findings.",
     cluster: "Process",
+    hub: "ownership",
     readingMinutes: 6,
     published: "2026-09-02",
     updated: "2026-09-06",
@@ -1991,6 +2037,7 @@ export const ARTICLES: Article[] = [
       "Finding a yacht takes 3–9 months; closing takes 4–8 weeks after an accepted offer. A stage-by-stage timeline table and the delays buyers don't plan for.",
     standfirst: "Realistic timelines, and where the delays actually come from.",
     cluster: "Process",
+    hub: "ownership",
     readingMinutes: 5,
     published: "2026-09-03",
     updated: "2026-11-27",
@@ -2091,6 +2138,7 @@ export const ARTICLES: Article[] = [
       "A complete guide to private yacht acquisition: defining a brief, buyer representation, approaching owners, valuation without comparables, and closing.",
     standfirst: "The complete picture, for a buyer running a serious acquisition.",
     cluster: "Buying",
+    hub: "off-market",
     readingMinutes: 9,
     published: "2026-09-04",
     updated: "2026-09-06",
@@ -2203,6 +2251,7 @@ export const ARTICLES: Article[] = [
     standfirst:
       "For brokers representing a buyer: how to turn a client's brief into yachts that are not on the market.",
     cluster: "Process",
+    hub: "off-market",
     readingMinutes: 7,
     published: "2026-11-24",
     updated: "2026-11-24",
@@ -2308,6 +2357,7 @@ export const ARTICLES: Article[] = [
       "How to weigh build year against refit history when buying a superyacht: what counts as a major refit, which records to review, and what to ask the seller.",
     standfirst: "Why the refit history can matter more than the build year, and how to check it.",
     cluster: "Buying",
+    hub: "ownership",
     readingMinutes: 7,
     published: "2026-11-24",
     updated: "2026-11-24",
@@ -2411,6 +2461,7 @@ export const ARTICLES: Article[] = [
       "Why off-market yacht profiles are masked, what is withheld and why, and the stages at which a yacht's identity, full specification and price are shared.",
     standfirst: "What a masked profile withholds, why, and when the detail is shared.",
     cluster: "Private Market",
+    hub: "off-market",
     readingMinutes: 6,
     published: "2026-11-24",
     updated: "2026-11-24",
@@ -2506,6 +2557,7 @@ export const ARTICLES: Article[] = [
       "What to weigh when buying a 60 m (around 200 ft) superyacht: what the size brings, builder and build region, age against refit history, and a realistic budget.",
     standfirst: "Size, builder, age and budget: the four choices that decide a 60 m search.",
     cluster: "Buying",
+    hub: "budget",
     readingMinutes: 7,
     published: "2026-11-24",
     updated: "2026-11-24",
@@ -2611,6 +2663,7 @@ export const ARTICLES: Article[] = [
       "How the Mediterranean and Caribbean yacht markets differ for a buyer: seasons, delivery location, repositioning, survey yards, charter history and tax.",
     standfirst: "Where the yacht is today matters less than buyers expect, but it changes the process.",
     cluster: "Buying",
+    hub: "location",
     readingMinutes: 6,
     published: "2026-11-24",
     updated: "2026-11-24",
@@ -2710,6 +2763,7 @@ export const ARTICLES: Article[] = [
       "How a buyer can use the Monaco Yacht Show: what is on display, how viewings work, why many deals happen away from the pontoons, and how to prepare.",
     standfirst: "What the show is for, and how buyers actually use it.",
     cluster: "Private Market",
+    hub: "market",
     readingMinutes: 6,
     published: "2026-11-24",
     updated: "2026-11-24",
@@ -2804,21 +2858,29 @@ export const ARTICLES: Article[] = [
   },
 ];
 
-const BY_SLUG = new Map(ARTICLES.map((article) => [article.slug, article]));
+/** Published articles only: what the sitemap, hub, llms.txt and related links may show. */
+export const ARTICLES: Article[] = ALL_ARTICLES.filter((article) => article.status !== "draft");
 
-export function getArticle(slug: string): Article | undefined {
-  return BY_SLUG.get(slug);
+const BY_SLUG = new Map(ALL_ARTICLES.map((article) => [article.slug, article]));
+
+/**
+ * A published article by slug. With includeDrafts, a draft is returned too, so
+ * the article route can render it (noindex) for review.
+ */
+export function getArticle(
+  slug: string,
+  { includeDrafts = false }: { includeDrafts?: boolean } = {}
+): Article | undefined {
+  const article = BY_SLUG.get(slug);
+  if (!article || (article.status === "draft" && !includeDrafts)) return undefined;
+  return article;
 }
 
-export function getArticlesByCluster(): { cluster: string; articles: Article[] }[] {
-  const clusters: Article["cluster"][] = [
-    "Private Market",
-    "Buying",
-    "USA & Florida",
-    "Process",
-  ];
-  return clusters.map((cluster) => ({
-    cluster,
-    articles: ARTICLES.filter((article) => article.cluster === cluster),
-  }));
+/** Published articles grouped by hub category, empty categories left out. */
+export function getArticlesByHub(): { key: HubKey; label: string; articles: Article[] }[] {
+  return HUBS.map((hub) => ({
+    key: hub.key,
+    label: hub.label,
+    articles: ARTICLES.filter((article) => article.hub === hub.key),
+  })).filter((group) => group.articles.length > 0);
 }
