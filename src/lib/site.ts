@@ -142,6 +142,8 @@ export const INTERNATIONAL_NAV: NavItem[] = [
   { href: "/yachts-for-sale-greece", label: "Greece" },
   { href: "/yachts-for-sale-uk", label: "United Kingdom" },
   { href: "/yachts-for-sale-turkey", label: "Turkey" },
+  { href: "/yachts-for-sale-croatia", label: "Croatia" },
+  { href: "/yachts-for-sale-spain", label: "Spain & Mallorca" },
   { href: "/yachts-for-sale-europe", label: "Europe" },
 ];
 

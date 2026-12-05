@@ -493,6 +493,126 @@ export const INTERNATIONAL_PAGES: LandingPage[] = [
   },
 
   {
+    slug: "yachts-for-sale-croatia",
+    title: "Yachts for Sale Croatia | Private Adriatic Yachts",
+    metaDescription:
+      "Yachts for sale in Croatia and the Adriatic through private channels. Confidential motor yacht and sailing yacht opportunities for qualified buyers.",
+    h1: "Yachts for Sale in Croatia",
+    standfirst: "The Adriatic's island coast, inside the EU.",
+    intro: [
+      "Croatia's coastline and its more than a thousand islands make it one of the Mediterranean's busiest cruising grounds, with a large private and charter fleet based in its marinas from Istria to Dubrovnik.",
+      "For a buyer that means a steady supply of motor and sailing yachts that are used every summer and laid up nearby in winter. Charter history is common here, so how hard a yacht has worked matters as much as its age.",
+      "Croatia is an EU member state, so a yacht's EU VAT status is part of the purchase from the start. The opportunities below cover Croatia and the wider Eastern Mediterranean.",
+    ],
+    query: { countries: ["Croatia", "Greece", "Turkey"], sort: "recent" },
+    inventoryHeading: "Croatia and Eastern Mediterranean opportunities",
+    emptyMessage:
+      "Nothing is currently published in Croatia or the Eastern Mediterranean. Register your criteria and we will search the market directly.",
+    answers: [
+      {
+        question: "Is Croatia a good place to buy a yacht?",
+        answer:
+          "It can be. The fleet is large, yachts are used and serviced locally, and the Adriatic is a cruising ground in its own right. Many yachts have a charter history, so check usage and maintenance records closely.",
+      },
+      {
+        question: "Does EU VAT apply to a yacht bought in Croatia?",
+        answer:
+          "Croatia is in the EU, so a yacht's EU VAT position has to be established before purchase: whether VAT has been paid, and on what basis. Confirm it with maritime counsel before an offer.",
+      },
+      {
+        question: "What should I check on a former charter yacht?",
+        answer:
+          "Engine and generator hours against the service intervals, the condition of interiors and deck gear, the maintenance records and whether the yacht was run commercially. A charter yacht has usually worked harder than a privately used one of the same age.",
+      },
+    ],
+    faqs: [
+      {
+        question: "Can a foreign buyer keep a yacht in Croatia?",
+        answer:
+          "Yes. Foreign-flagged yachts are common in Croatian marinas. Rules on berthing, length of stay and commercial use should be confirmed with a local agent.",
+      },
+      {
+        question: "Do you cover Greece and Turkey as well?",
+        answer:
+          "Yes. Eastern Mediterranean searches usually include Greece and Turkey; tell us where you are open to buying.",
+      },
+      {
+        question: "Are sailing yachts included?",
+        answer:
+          "Yes. Motor yachts, sailing yachts and catamarans can all be part of a search; tell us the type, size and budget you have in mind.",
+      },
+    ],
+    related: [
+      { href: "/yachts-for-sale-greece", label: "Greece" },
+      { href: "/yachts-for-sale-turkey", label: "Turkey" },
+      { href: "/yachts-for-sale-mediterranean", label: "Mediterranean" },
+      { href: "/yachts-for-sale-europe", label: "Europe" },
+    ],
+    breadcrumb: [{ label: "Yachts for Sale Croatia" }],
+    sources: EU_VAT_SOURCES,
+  },
+
+  {
+    slug: "yachts-for-sale-spain",
+    title: "Yachts for Sale Spain & Mallorca | Private Yachts",
+    metaDescription:
+      "Yachts for sale in Spain and Mallorca through private channels. Confidential motor yacht and superyacht opportunities in the Balearics and the Western Med.",
+    h1: "Yachts for Sale in Spain and Mallorca",
+    standfirst: "The Western Mediterranean's working base for large yachts.",
+    intro: [
+      "Spain's Mediterranean coast and the Balearic Islands are among the most visited cruising grounds in Europe, and Palma de Mallorca is one of the main bases for large yachts, crew and refit work in the Western Mediterranean.",
+      "For a buyer, that concentration helps: survey, haul-out and specialist contractors are close at hand, and many yachts spend the winter in Palma for maintenance, which is also when sales are most often discussed.",
+      "Spain is an EU member state, so a yacht's EU VAT status is part of the purchase, and Spanish residents face their own registration and tax rules. The opportunities below cover Spain and the Western Mediterranean.",
+    ],
+    query: { countries: ["Spain", "France", "Monaco", "Italy"], sort: "recent" },
+    inventoryHeading: "Spain and Western Mediterranean opportunities",
+    emptyMessage:
+      "Nothing is currently published in Spain or the Western Mediterranean. Register your criteria and we will search the market directly.",
+    answers: [
+      {
+        question: "Why buy a yacht in Mallorca?",
+        answer:
+          "Palma de Mallorca is one of the Western Mediterranean's main yachting centres, so survey, haul-out and refit capacity are close by, and many yachts are there over winter when they are serviced and when sales are often discussed.",
+      },
+      {
+        question: "Does EU VAT apply to a yacht bought in Spain?",
+        answer:
+          "Spain is in the EU, so a yacht's EU VAT position has to be established before purchase. Spanish residents are also subject to their own registration and tax rules, so take advice from maritime counsel before an offer.",
+      },
+      {
+        question: "What size of yacht is typical in the Balearics?",
+        answer:
+          "Everything from day boats to large superyachts. The Balearics are a summer base for many yachts that cruise the whole Western Mediterranean, so a search there is rarely limited to Spanish-based yachts.",
+      },
+    ],
+    faqs: [
+      {
+        question: "Can a foreign buyer keep a yacht in Spain?",
+        answer:
+          "Yes. Foreign-flagged yachts are common in Spanish marinas. Rules on length of stay, residence and commercial use should be confirmed with a local agent and counsel.",
+      },
+      {
+        question: "Do you cover France, Monaco and Italy as well?",
+        answer:
+          "Yes. Western Mediterranean searches usually include the French Riviera, Monaco and Italy; tell us where you are open to buying.",
+      },
+      {
+        question: "When is the best time to view yachts in Mallorca?",
+        answer:
+          "Outside the summer season, when yachts are in port for maintenance and owners and crew are available. Viewings are arranged after qualification.",
+      },
+    ],
+    related: [
+      { href: "/yachts-for-sale-mediterranean", label: "Mediterranean" },
+      { href: "/yachts-for-sale-monaco", label: "Monaco & French Riviera" },
+      { href: "/yachts-for-sale-europe", label: "Europe" },
+      { href: "/superyachts-for-sale", label: "Superyachts for Sale" },
+    ],
+    breadcrumb: [{ label: "Yachts for Sale Spain" }],
+    sources: EU_VAT_SOURCES,
+  },
+
+  {
     slug: "yachts-for-sale-europe",
     title: "Yachts for Sale Europe | Private & Off-Market Yachts",
     metaDescription:
