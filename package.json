@@ -14,7 +14,9 @@
     "test:intake-e2e": "node scripts/intake-e2e.mjs",
     "i18n:qa": "node scripts/translation-qa.mjs",
     "i18n:extract": "node scripts/i18n-extract.mjs",
-    "i18n:apply": "node scripts/i18n-apply.mjs"
+    "i18n:apply": "node scripts/i18n-apply.mjs",
+    "intel:qa": "node scripts/intel-qa.mjs",
+    "intel:research": "node scripts/intel/research.mjs"
   },
   "dependencies": {
     "@neondatabase/serverless": "^1.2.0",

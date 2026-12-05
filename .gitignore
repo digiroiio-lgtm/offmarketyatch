@@ -42,3 +42,4 @@ next-env.d.ts
 
 # Agent working batches (translations, listing copy)
 /translation-work/
+research/intel/.cache/
