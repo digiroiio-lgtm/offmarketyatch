@@ -60,7 +60,7 @@ async function getRouteMetadata(path: string): Promise<Metadata> {
   }
 
   const landingSlug = path.slice(1);
-  if (!path.includes("/") && getLandingPage(landingSlug)) {
+  if (!landingSlug.includes("/") && getLandingPage(landingSlug)) {
     return landingMetadata({ params: Promise.resolve({ landing: landingSlug }) } as never);
   }
 
@@ -85,7 +85,7 @@ async function renderRoute(path: string): Promise<ReactNode> {
   }
 
   const landingSlug = path.slice(1);
-  if (!path.includes("/") && getLandingPage(landingSlug)) {
+  if (!landingSlug.includes("/") && getLandingPage(landingSlug)) {
     return LandingRoute({ params: Promise.resolve({ landing: landingSlug }) } as never);
   }
 

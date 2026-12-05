@@ -22,7 +22,6 @@ export const PUBLISHED_PATHS: Partial<Record<SupportedLocale, string[]>> = {
   de: [
     "/",
     "/off-market-yachts",
-    "/request-private-access",
     "/sell-your-yacht-privately",
     "/contact",
     "/off-market-yachts-for-sale",

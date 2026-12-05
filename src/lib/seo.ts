@@ -43,10 +43,15 @@ export function pageMetadata({
   // Search results cut titles at about 60 characters, so the "| OffMarketYacht"
   // suffix is only added where the whole title still fits.
   const fitsWithSuffix = `${title} | ${SITE.name}`.length <= TITLE_MAX;
+  // Point to the translated versions of this page, where any are published.
+  const languages = languageAlternates(path);
+  const hasTranslation = Object.keys(languages).some(
+    (tag) => tag !== "x-default" && !tag.startsWith("en")
+  );
   return {
     title: absoluteTitle || !fitsWithSuffix ? { absolute: title } : title,
     description,
-    alternates: { canonical: url },
+    alternates: { canonical: url, ...(hasTranslation ? { languages } : {}) },
     robots: noindex
       ? { index: false, follow: true, googleBot: { index: false, follow: true } }
       : { index: true, follow: true, googleBot: { index: true, follow: true } },

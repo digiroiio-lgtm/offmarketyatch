@@ -227,7 +227,7 @@ export default async function LandingRoute(props: PageProps<"/[landing]">) {
       )}
 
       <div className="defer-render">
-        <FAQSection faqs={page.faqs} />
+        <FAQSection faqs={page.faqs} heading="Frequently Asked Questions" />
       </div>
 
       {/* Internal links */}

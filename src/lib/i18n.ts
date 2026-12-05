@@ -203,6 +203,7 @@ const MESSAGES: Record<string, Message> = {
   "Catamaran": { it: "Catamarano", de: "Katamaran", fr: "Catamaran", ar: "قارب كاتاماران" },
   "Trimaran": { it: "Trimarano", de: "Trimaran", fr: "Trimaran", ar: "قارب ثلاثي البدن" },
   "Italian Build": { it: "Costruzione italiana", de: "Italienischer Bau", fr: "Construction italienne", ar: "صناعة إيطالية" },
+  "Turkish Build": { it: "Costruzione turca", de: "Türkischer Bau", fr: "Construction turque", ar: "صناعة تركية" },
   "European Build": { it: "Costruzione europea", de: "Europäischer Bau", fr: "Construction européenne", ar: "صناعة أوروبية" },
   "North American Build": { it: "Costruzione nordamericana", de: "Nordamerikanischer Bau", fr: "Construction nord-américaine", ar: "صناعة أمريكية شمالية" },
   "British Build": { it: "Costruzione britannica", de: "Britischer Bau", fr: "Construction britannique", ar: "صناعة بريطانية" },
@@ -525,7 +526,7 @@ export function displayYachtText(locale: Locale, source: string): string {
   const terms = [
     "North American Build", "Northern European Build", "Mediterranean Build", "Long-Range", "Flybridge", "Pilothouse", "Mega Yacht",
     "European Build", "Italian Build", "British Build", "Dutch Build", "German Build",
-    "Asian Build", "Explorer Yacht", "Motor Yacht", "Sailing Yacht", "Sport Yacht",
+    "Turkish Build", "Asian Build", "Explorer Yacht", "Motor Yacht", "Sailing Yacht", "Sport Yacht",
     "Superyacht", "Catamaran", "Trimaran",
   ];
   return terms.reduce((value, term) => value.split(term).join(t(locale, term)), source);
