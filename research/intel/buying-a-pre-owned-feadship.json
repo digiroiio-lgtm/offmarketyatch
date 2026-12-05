@@ -1,0 +1,106 @@
+{
+  "slug": "buying-a-pre-owned-feadship",
+  "primaryKeyword": "pre-owned feadship buyer guide",
+  "collected": "2026-12-05",
+  "demand": {
+    "de": {
+      "feadship": 590
+    },
+    "us": {
+      "used feadship": 0
+    },
+    "semrush_date": "2026-12-05"
+  },
+  "sources": [
+    {
+      "accessed": "2026-12-05",
+      "id": "s1",
+      "url": "https://feadship.nl/services",
+      "title": "Feadship Services",
+      "publisher": "feadship.nl",
+      "official": true
+    },
+    {
+      "accessed": "2026-12-05",
+      "id": "s2",
+      "url": "https://feadship.nl/en/press/feadship-refit-services-opens-for-business",
+      "title": "Feadship Refit & Services opens for business",
+      "publisher": "feadship.nl",
+      "official": true
+    },
+    {
+      "accessed": "2026-12-05",
+      "id": "s3",
+      "url": "https://www.burgessyachts.com/fr/build-a-yacht/shipyards/feadship%3B-feadship-c-van-lent-zonen%3B-feadship-de-vries%3B-feadship-royal-van-lent",
+      "title": "Feadship profile",
+      "publisher": "burgessyachts.com"
+    },
+    {
+      "accessed": "2026-12-05",
+      "id": "s4",
+      "url": "https://shipyards.marinelink.com/yard/royal-van-lent-shipyard-jacht-scheepswerf",
+      "title": "Royal Van Lent Shipyard",
+      "publisher": "marinelink.com"
+    },
+    {
+      "accessed": "2026-12-05",
+      "id": "s5",
+      "url": "https://www.journalbyyatco.com/editorial/feadship",
+      "title": "Feadship",
+      "publisher": "journalbyyatco.com"
+    },
+    {
+      "accessed": "2026-12-05",
+      "id": "s6",
+      "url": "https://feadship.nl/refit",
+      "title": "Feadship Refit",
+      "publisher": "feadship.nl",
+      "official": true
+    }
+  ],
+  "facts": [
+    {
+      "claim": "Feadship formed in 1949; First Export Association of Dutch Shipbuilders; De Vries and Van Lent",
+      "sources": [
+        "s3",
+        "s4",
+        "s5"
+      ]
+    },
+    {
+      "claim": "Yards in Aalsmeer, Kaag, Makkum and Amsterdam; shared De Voogt naval architecture",
+      "sources": [
+        "s3",
+        "s4"
+      ]
+    },
+    {
+      "claim": "Every yacht is full custom / one-off; typical project three to four years",
+      "sources": [
+        "s4",
+        "s5"
+      ]
+    },
+    {
+      "claim": "Feadship Approved: assessment, Certificate of Authenticity, post-resale warranty for young pre-owned Feadships",
+      "sources": [
+        "s1"
+      ]
+    },
+    {
+      "claim": "Feadship Refit & Services; refit best at Dutch yards; global service network",
+      "sources": [
+        "s1",
+        "s2",
+        "s6"
+      ]
+    },
+    {
+      "claim": "Feadship offers a resale brokerage for pre-owned Feadships",
+      "sources": [
+        "s4",
+        "s6"
+      ]
+    }
+  ]
+}

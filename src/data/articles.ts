@@ -14,6 +14,7 @@ import {
   mergeSources,
   type SourceNotes,
 } from "@/data/sources";
+import { INTEL_GUIDES } from "@/data/intel-guides";
 import type { OpportunityQuery } from "@/lib/opportunities";
 import type { ContentTable } from "@/lib/types";
 
@@ -88,6 +89,11 @@ export interface Article {
     query: OpportunityQuery;
     /** Order the cards by how close their published price range is to this. */
     nearPrice?: number;
+    /**
+     * What the matched profiles share. "build-region" says so in the intro line and
+     * that the yard name is withheld (shipyard guides match on build region only).
+     */
+    scope?: "budget" | "build-region";
     limit: number;
     href: string;
     label: string;
@@ -2856,6 +2862,7 @@ export const ALL_ARTICLES: Article[] = [
       { href: "/request-private-access", label: "Register your criteria" },
     ],
   },
+  ...INTEL_GUIDES,
 ];
 
 /** Published articles only: what the sitemap, hub, llms.txt and related links may show. */

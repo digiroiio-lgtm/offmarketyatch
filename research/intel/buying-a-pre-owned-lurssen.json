@@ -1,0 +1,106 @@
+{
+  "slug": "buying-a-pre-owned-lurssen",
+  "primaryKeyword": "pre-owned lürssen buyer guide",
+  "collected": "2026-12-05",
+  "demand": {
+    "de": {
+      "lürssen yacht": 880
+    },
+    "us": {
+      "used lurssen yacht": 0
+    },
+    "semrush_date": "2026-12-05"
+  },
+  "sources": [
+    {
+      "accessed": "2026-12-05",
+      "id": "s1",
+      "url": "https://www.luerssen-yachts.com",
+      "title": "Lürssen Yachts",
+      "publisher": "luerssen-yachts.com",
+      "official": true
+    },
+    {
+      "accessed": "2026-12-05",
+      "id": "s2",
+      "url": "https://www.karriere.luerssen.de/en/standorte",
+      "title": "Lürssen locations",
+      "publisher": "luerssen.de",
+      "official": true
+    },
+    {
+      "accessed": "2026-12-05",
+      "id": "s3",
+      "url": "https://marineforum.online/en/140-years-of-fr-luerssen-shipyard",
+      "title": "140 years of the Fr. Lürssen shipyard",
+      "publisher": "marineforum.online"
+    },
+    {
+      "accessed": "2026-12-05",
+      "id": "s4",
+      "url": "https://en.wikipedia.org/wiki/L%C3%BCrssen",
+      "title": "Lürssen",
+      "publisher": "wikipedia.org"
+    },
+    {
+      "accessed": "2026-12-05",
+      "id": "s5",
+      "url": "https://www.yachting-pleasure.com/140-years-of-lurssen-shipbuilding",
+      "title": "140 years of Lürssen shipbuilding",
+      "publisher": "yachting-pleasure.com"
+    }
+  ],
+  "facts": [
+    {
+      "claim": "Lürssen was founded in 1875 by Friedrich Lürssen near Bremen",
+      "sources": [
+        "s3",
+        "s4",
+        "s5"
+      ]
+    },
+    {
+      "claim": "Headquarters in Bremen-Vegesack with yards across northern Germany",
+      "sources": [
+        "s2",
+        "s4"
+      ]
+    },
+    {
+      "claim": "Family-owned, run by the fourth generation",
+      "sources": [
+        "s3",
+        "s5"
+      ]
+    },
+    {
+      "claim": "Custom yacht business intensified from the late 1980s alongside naval shipbuilding",
+      "sources": [
+        "s3",
+        "s5"
+      ]
+    },
+    {
+      "claim": "Azzam, 180 m, built by Lürssen, longest private yacht when delivered",
+      "value": "180 m",
+      "sources": [
+        "s3",
+        "s4"
+      ]
+    },
+    {
+      "claim": "Lürssen operates its own refit and services business",
+      "sources": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "claim": "Confidential sale practice (NDA before disclosure) and process steps",
+      "basis": "editorial",
+      "sources": [
+        "s1"
+      ]
+    }
+  ]
+}

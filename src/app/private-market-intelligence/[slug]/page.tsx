@@ -162,12 +162,21 @@ export default async function ArticlePage(
           <div className="section-tight border-b border-line">
             <div className="container-wide">
               <h2 className="display text-[26px] text-ink sm:text-[30px]">{preview.heading}</h2>
+              {preview.scope === "build-region" ? (
+                <p className="mt-3 max-w-2xl text-[15px] leading-relaxed text-ink-muted">
+                  {previewMatches.length} confidential{" "}
+                  {previewMatches.length === 1 ? "profile from this build region is" : "profiles from this build region are"}{" "}
+                  published. Builder names are withheld on masked profiles; the yard, price and
+                  location are disclosed privately to qualified buyers.
+                </p>
+              ) : (
               <p className="mt-3 max-w-2xl text-[15px] leading-relaxed text-ink-muted">
                 {previewMatches.length} confidential{" "}
                 {previewMatches.length === 1 ? "profile is" : "profiles are"} currently published
                 in this budget. Exact identity, price and location are shared privately with
                 qualified buyers.
               </p>
+              )}
               <div className="mt-8">
                 <OpportunityGrid opportunities={previewCards} compact />
               </div>
