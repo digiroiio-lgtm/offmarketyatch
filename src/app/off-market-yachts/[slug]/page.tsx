@@ -21,7 +21,7 @@ import {
   sharesPublicTitle,
 } from "@/lib/opportunities";
 import { IS_SAMPLE_INVENTORY } from "@/lib/inventory-mode";
-import { breadcrumbSchema, pageMetadata } from "@/lib/seo";
+import { breadcrumbSchema, faqSchema, pageMetadata } from "@/lib/seo";
 import { SITE } from "@/lib/site";
 import type { PublicOpportunity } from "@/lib/types";
 
@@ -199,23 +199,29 @@ export default async function OpportunityDetailPage(
     { term: "Usage Profile", value: opportunity.usageProfile },
     { term: "Opportunity Type", value: opportunity.availabilityType },
   ].filter((row): row is { term: string; value: string } => Boolean(row.value));
+  const faqs = profileFaqs(opportunity);
 
   return (
     <>
       {/*
-        Structured data is limited to BreadcrumbList. There is deliberately no
+        Structured data is limited to BreadcrumbList and the page's visible
+        FAQ. There is deliberately no
         Product or Offer markup: a masked opportunity has no published price,
         no identified product and no purchasable offer, so the schema
         requirements are not genuinely satisfied.
       */}
       <SchemaOrg
-        schema={breadcrumbSchema([
-          { name: "Off-Market Yachts", path: "/off-market-yachts" },
-          {
-            name: `${opportunity.reference} — ${opportunity.titlePublic}`,
-            path: `/off-market-yachts/${opportunity.slug}`,
-          },
-        ])}
+        schema={[
+          breadcrumbSchema([
+            { name: "Off-Market Yachts", path: "/off-market-yachts" },
+            {
+              name: `${opportunity.reference} — ${opportunity.titlePublic}`,
+              path: `/off-market-yachts/${opportunity.slug}`,
+            },
+          ]),
+          // The same questions the page shows, so answer engines can lift them.
+          ...(faqs.length > 0 ? [faqSchema(faqs)] : []),
+        ]}
       />
 
       <Breadcrumb
@@ -365,7 +371,7 @@ export default async function OpportunityDetailPage(
       </section>
 
       <div className="defer-render">
-        <FAQSection faqs={profileFaqs(opportunity)} heading={`Questions about this ${yachtLabel}`} />
+        <FAQSection faqs={faqs} heading={`Questions about this ${yachtLabel}`} />
         <div className="container-site -mt-6 pb-10">
           <Link
             href="/private-market-intelligence/off-market-yacht-confidentiality"

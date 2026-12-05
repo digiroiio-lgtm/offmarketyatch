@@ -115,6 +115,7 @@ export const FOOTER_NAV: { heading: string; links: NavItem[] }[] = [
       { href: "/yacht-brokers", label: "Broker Cooperation" },
       { href: "/family-offices", label: "Family Offices" },
       { href: "/yacht-shows", label: "Yacht Shows & Events" },
+      { href: "/partners/mox-yacht", label: "Refit Partner: MOX Yacht" },
       { href: "/privacy", label: "Privacy Policy" },
       { href: "/terms", label: "Terms of Use" },
     ],

@@ -3,7 +3,7 @@ import { canonical } from "@/lib/site";
 import MoxYachtClient from "./MoxYachtClient";
 
 export const metadata: Metadata = {
-  title: "MOX YACHT — Refit, Production & Project Management | Partner",
+  title: { absolute: "MOX YACHT — Yacht Refit & Project Management Partner" },
   description:
     "MOX YACHT delivers yacht refit coordination, new build production management, and owner representation across the Mediterranean. Antalya Freezone operations.",
   robots: { index: true, follow: true },

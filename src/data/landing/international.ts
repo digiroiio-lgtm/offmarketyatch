@@ -11,7 +11,7 @@ export const INTERNATIONAL_PAGES: LandingPage[] = [
   // ── United Kingdom ────────────────────────────────────────────────────────
   {
     slug: "yachts-for-sale-uk",
-    title: "Yachts for Sale UK | Private & Off-Market Yacht Opportunities",
+    title: "Yachts for Sale UK | Private & Off-Market Yachts",
     metaDescription:
       "Yachts for sale in the UK through private channels. Confidential motor and sailing yacht opportunities for UK buyers, at home and in the Mediterranean.",
     h1: "Yachts for Sale in the UK",
@@ -78,7 +78,7 @@ export const INTERNATIONAL_PAGES: LandingPage[] = [
   // ── Monaco & the French Riviera ───────────────────────────────────────────
   {
     slug: "yachts-for-sale-monaco",
-    title: "Yachts for Sale Monaco & French Riviera | Private Superyacht Opportunities",
+    title: "Yachts for Sale Monaco & French Riviera | Superyachts",
     metaDescription:
       "Yachts for sale in Monaco, Cannes, Antibes and the French Riviera through private channels. Confidential superyacht opportunities for qualified buyers.",
     h1: "Yachts for Sale in Monaco & the French Riviera",
@@ -152,7 +152,7 @@ export const INTERNATIONAL_PAGES: LandingPage[] = [
   // ── Greece ────────────────────────────────────────────────────────────────
   {
     slug: "yachts-for-sale-greece",
-    title: "Yachts for Sale Greece | Private Motor & Sailing Yacht Opportunities",
+    title: "Yachts for Sale Greece | Private Motor & Sailing Yachts",
     metaDescription:
       "Yachts for sale in Greece through private channels. Confidential motor and sailing yacht opportunities in the Eastern Mediterranean for qualified buyers.",
     h1: "Yachts for Sale in Greece",
@@ -223,7 +223,7 @@ export const INTERNATIONAL_PAGES: LandingPage[] = [
   // ── Builders ──────────────────────────────────────────────────────────────
   {
     slug: "sunseeker-yachts-for-sale",
-    title: "Sunseeker Yachts for Sale | Private Search for Sunseeker Motor Yachts",
+    title: "Sunseeker Yachts for Sale | Private Sunseeker Search",
     metaDescription:
       "Looking for a Sunseeker yacht for sale? Register a confidential, builder-specific search for Sunseeker flybridge and performance motor yachts.",
     h1: "Sunseeker Yachts for Sale",
@@ -289,7 +289,7 @@ export const INTERNATIONAL_PAGES: LandingPage[] = [
 
   {
     slug: "benetti-yachts-for-sale",
-    title: "Benetti Yachts for Sale | Private Search for Benetti Superyachts",
+    title: "Benetti Yachts for Sale | Private Benetti Superyachts",
     metaDescription:
       "Looking for a Benetti yacht for sale? Register a confidential, builder-specific search for Benetti semi-custom and custom superyachts.",
     h1: "Benetti Yachts for Sale",
@@ -357,7 +357,7 @@ export const INTERNATIONAL_PAGES: LandingPage[] = [
 
   {
     slug: "feadship-yachts-for-sale",
-    title: "Feadship Yachts for Sale | Private Search for Feadship Superyachts",
+    title: "Feadship Yachts for Sale | Private Feadship Superyachts",
     metaDescription:
       "Looking for a Feadship for sale? Most change hands privately. Register a confidential, builder-specific search for Feadship custom superyachts.",
     h1: "Feadship Yachts for Sale",
@@ -425,7 +425,7 @@ export const INTERNATIONAL_PAGES: LandingPage[] = [
 
   {
     slug: "yachts-for-sale-turkey",
-    title: "Yachts for Sale Turkey | Private Motor Yacht & Superyacht Opportunities",
+    title: "Yachts for Sale Turkey | Private Motor & Superyachts",
     metaDescription:
       "Yachts for sale in Turkey and the Eastern Mediterranean through private channels. Confidential motor yacht and superyacht opportunities for qualified buyers.",
     h1: "Yachts for Sale in Turkey",
@@ -494,9 +494,9 @@ export const INTERNATIONAL_PAGES: LandingPage[] = [
 
   {
     slug: "yachts-for-sale-europe",
-    title: "Yachts for Sale Europe | Private & Off-Market European Opportunities",
+    title: "Yachts for Sale Europe | Private & Off-Market Yachts",
     metaDescription:
-      "Yachts for sale in Europe through private channels. Confidential opportunities in the UK, France, Monaco, Italy, Spain, Greece, Croatia, Turkey and Northern Europe.",
+      "Yachts for sale in Europe through private channels: confidential opportunities in the UK, France, Monaco, Italy, Spain, Greece, Croatia and Turkey.",
     h1: "Yachts for Sale in Europe",
     standfirst: "One continent, several markets, one recurring question: VAT.",
     intro: [
