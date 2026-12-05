@@ -1,6 +1,6 @@
 import { canonical } from "@/lib/site";
 import { GENERATED_TRANSLATIONS } from "@/i18n/catalog.generated";
-import { TRANSLATION_REVIEW_STATUS } from "@/i18n/review-status";
+import { PUBLISHED_PATHS, TRANSLATION_REVIEW_STATUS } from "@/i18n/review-status";
 
 export const SUPPORTED_LOCALES = ["it", "de", "fr", "ar"] as const;
 export type SupportedLocale = (typeof SUPPORTED_LOCALES)[number];
@@ -449,6 +449,10 @@ const LOCALIZED_SLUGS: Record<SupportedLocale, Record<string, string>> = {
     "/request-private-access": "/privaten-zugang-anfragen", "/sell-your-yacht-privately": "/yacht-privat-verkaufen",
     "/terms": "/nutzungsbedingungen", "/yacht-brokers": "/yachtmakler", "/yacht-shows": "/yachtmessen",
     "/off-market-yachts": "/off-market-yachten", "/private-market-intelligence": "/private-marktanalysen",
+    "/off-market-yachts-for-sale": "/yacht-kaufen", "/motor-yachts-for-sale": "/motoryacht-kaufen",
+    "/sailing-yachts-for-sale": "/segelyacht-kaufen", "/catamarans-for-sale": "/katamaran-kaufen",
+    "/superyachts-for-sale": "/superyacht-kaufen", "/mega-yachts-for-sale": "/megayacht-kaufen",
+    "/luxury-yachts-for-sale": "/luxusyacht-kaufen",
   },
   fr: {
     "/about": "/a-propos", "/contact": "/contact", "/family-offices": "/family-offices",
@@ -492,6 +496,14 @@ export function isLocaleReady(locale: Locale): boolean {
   return locale === "en" || (TRANSLATION_REVIEW_STATUS[locale] === "approved" && Object.keys(GENERATED_TRANSLATIONS[locale] ?? {}).length > 0);
 }
 
+/** Whether this page may be indexed in this locale (see PUBLISHED_PATHS). */
+export function isPathReady(locale: Locale, path: string): boolean {
+  if (locale === "en") return true;
+  if (!isLocaleReady(locale)) return false;
+  const englishPath = internalPath(locale, path.startsWith("/") ? path : "/" + path);
+  return (PUBLISHED_PATHS[locale] ?? []).includes(englishPath);
+}
+
 export function languageAlternates(path: string): Record<string, string> {
   const basePath = localizedPath("en", path);
   const urlFor = (locale: Locale) => canonical(localizedPath(locale, basePath));
@@ -500,7 +512,7 @@ export function languageAlternates(path: string): Record<string, string> {
     "en-GB": urlFor("en"),
   };
   for (const locale of SUPPORTED_LOCALES) {
-    if (!isLocaleReady(locale)) continue;
+    if (!isPathReady(locale, basePath)) continue;
     for (const languageTag of LOCALE_CONFIG[locale].hreflang) {
       result[languageTag] = urlFor(locale);
     }

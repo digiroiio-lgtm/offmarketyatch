@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 import { SITE, canonical } from "@/lib/site";
-import { isLocaleReady, languageAlternates, LOCALE_CONFIG, localizedPath, t, type Locale } from "@/lib/i18n";
+import { isPathReady, languageAlternates, LOCALE_CONFIG, localizedPath, t, type Locale } from "@/lib/i18n";
 import type { PublicOpportunity } from "@/lib/types";
 
 /**
@@ -13,6 +13,9 @@ import type { PublicOpportunity } from "@/lib/types";
  * identified product and no purchasable offer, so claiming otherwise would be
  * structured-data abuse.
  */
+
+/** Longest title shown in full on a search results page. */
+export const TITLE_MAX = 60;
 
 interface PageMetaInput {
   title: string;
@@ -37,8 +40,11 @@ export function pageMetadata({
   modifiedTime,
 }: PageMetaInput): Metadata {
   const url = canonical(path);
+  // Search results cut titles at about 60 characters, so the "| OffMarketYacht"
+  // suffix is only added where the whole title still fits.
+  const fitsWithSuffix = `${title} | ${SITE.name}`.length <= TITLE_MAX;
   return {
-    title: absoluteTitle ? { absolute: title } : title,
+    title: absoluteTitle || !fitsWithSuffix ? { absolute: title } : title,
     description,
     alternates: { canonical: url },
     robots: noindex
@@ -67,7 +73,22 @@ export function pageMetadata({
 
 export function localizedPageMetadata(locale: Locale, path: string, base: Metadata): Metadata {
   const localizedUrl = canonical(localizedPath(locale, path));
-  const title = typeof base.title === "string" ? t(locale, base.title) : base.title;
+  // The English title may be a plain string or { absolute } (see pageMetadata);
+  // either way translate the text and re-apply the 60-character rule, since a
+  // German title is usually longer than its English source.
+  const rawTitle =
+    typeof base.title === "string"
+      ? base.title
+      : base.title && typeof base.title === "object" && "absolute" in base.title
+        ? base.title.absolute
+        : undefined;
+  const titleText = rawTitle ? t(locale, rawTitle) : undefined;
+  const title: Metadata["title"] =
+    titleText === undefined
+      ? base.title
+      : `${titleText} | ${SITE.name}`.length <= TITLE_MAX
+        ? titleText
+        : { absolute: titleText };
   const description = typeof base.description === "string" ? t(locale, base.description) : SITE.description;
   const baseOpenGraph = (base.openGraph && typeof base.openGraph === "object" ? base.openGraph : {}) as Record<string, unknown>;
   const baseTwitter = (base.twitter && typeof base.twitter === "object" ? base.twitter : {}) as Record<string, unknown>;
@@ -81,17 +102,17 @@ export function localizedPageMetadata(locale: Locale, path: string, base: Metada
       canonical: localizedUrl,
       languages: languageAlternates(path),
     },
-    ...(!isLocaleReady(locale) ? { robots: { index: false, follow: false } } : {}),
+    ...(!isPathReady(locale, path) ? { robots: { index: false, follow: true } } : {}),
     openGraph: {
       ...baseOpenGraph,
       url: localizedUrl,
       locale: LOCALE_CONFIG[locale].ogLocale,
-      title: typeof baseOpenGraph.title === "string" ? t(locale, baseOpenGraph.title) : title,
+      title: typeof baseOpenGraph.title === "string" ? t(locale, baseOpenGraph.title) : titleText,
       description: typeof baseOpenGraph.description === "string" ? t(locale, baseOpenGraph.description) : description,
     } as Metadata["openGraph"],
     twitter: {
       ...baseTwitter,
-      title: typeof baseTwitter.title === "string" ? t(locale, baseTwitter.title) : title,
+      title: typeof baseTwitter.title === "string" ? t(locale, baseTwitter.title) : titleText,
       description: typeof baseTwitter.description === "string" ? t(locale, baseTwitter.description) : description,
     } as Metadata["twitter"],
   };
@@ -116,8 +137,8 @@ export function organizationSchema(locale: Locale = "en") {
         "@type": "ContactPoint",
         contactType: "sales",
         email: SITE.email,
-        areaServed: ["US", "IT", "DE", "AT", "CH", "FR", "BE", "LU", "AE", "SA", "QA", "Worldwide"],
-        availableLanguage: ["English", "Italian", "German", "French"],
+        areaServed: ["US", "DE", "AT", "CH", "Worldwide"],
+        availableLanguage: ["English", "German"],
       },
     ],
     areaServed: [

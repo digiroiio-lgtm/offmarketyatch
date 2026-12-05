@@ -7,7 +7,30 @@ import type { SupportedLocale } from "@/lib/i18n";
  */
 export const TRANSLATION_REVIEW_STATUS: Record<SupportedLocale, "draft" | "approved"> = {
   it: "draft",
-  de: "draft",
+  de: "approved",
   fr: "draft",
   ar: "draft",
+};
+
+/**
+ * Pages a ready locale may index, as English internal paths. A locale being
+ * approved does not make every page indexable: a page whose own copy is not
+ * fully translated would be a half-English duplicate, so it stays noindex,
+ * out of hreflang and out of the sitemap until it is listed here.
+ */
+export const PUBLISHED_PATHS: Partial<Record<SupportedLocale, string[]>> = {
+  de: [
+    "/",
+    "/off-market-yachts",
+    "/request-private-access",
+    "/sell-your-yacht-privately",
+    "/contact",
+    "/off-market-yachts-for-sale",
+    "/motor-yachts-for-sale",
+    "/sailing-yachts-for-sale",
+    "/catamarans-for-sale",
+    "/superyachts-for-sale",
+    "/mega-yachts-for-sale",
+    "/luxury-yachts-for-sale",
+  ],
 };

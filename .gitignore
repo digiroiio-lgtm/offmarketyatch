@@ -40,5 +40,5 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
-# Localisation working batches (agent input/output)
+# Agent working batches (translations, listing copy)
 /translation-work/

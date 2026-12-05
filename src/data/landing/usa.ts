@@ -145,7 +145,7 @@ export const USA_PAGES: LandingPage[] = [
   {
     slug: "yachts-for-sale-florida",
     sources: FLORIDA_TAX_SOURCES,
-    title: "Yachts for Sale Florida | Private & Off-Market Florida Yachts",
+    title: "Yachts for Sale Florida | Private & Off-Market Yachts",
     metaDescription:
       "Yachts for sale in Florida through private channels. Off-market opportunities in Fort Lauderdale, Miami, Palm Beach, Naples and Tampa. Private inquiry.",
     h1: "Yachts for Sale in Florida",
@@ -159,6 +159,20 @@ export const USA_PAGES: LandingPage[] = [
     inventoryHeading: "Florida opportunities",
     emptyMessage:
       "No Florida opportunities are currently published in this view. Florida inventory moves quickly and much of it is never published — submit your criteria and we will search directly.",
+    keyTakeaway:
+      "Florida is the deepest private yacht market in the world. Its refit yards, crew agencies, surveyors and most American large-yacht brokerage sit along roughly a hundred miles of coastline from Palm Beach to Miami. Fort Lauderdale offers the largest inventory and refit capacity, while Miami favors sport yachts and Naples and Tampa suit Gulf coast cruising boats.",
+    table: {
+      caption: "Where to look in Florida, by area",
+      columns: ["Area", "Best for", "Practical note"],
+      rows: [
+        ["Fort Lauderdale", "Largest inventory and refit industry", "Usually practical base for survey and closing"],
+        ["Miami", "Sport and performance yachts", "Younger buyer profile"],
+        ["Palm Beach", "Privately used yachts", "Long single-owner histories"],
+        ["Naples", "Shallower-draft cruising boats", "Gulf coast"],
+        ["Tampa", "Shallower-draft cruising boats", "Gulf coast"],
+      ],
+      note: "Hurricane season runs June through November and affects insurance terms and yard space.",
+    },
     answers: [
       {
         question: "Why are so many yachts for sale in Florida?",
@@ -222,7 +236,7 @@ export const USA_PAGES: LandingPage[] = [
 
   {
     slug: "off-market-yachts-florida",
-    title: "Off-Market Yachts Florida | Confidential Florida Opportunities",
+    title: "Off-Market Yachts Florida | Confidential Opportunities",
     metaDescription:
       "Off-market yachts in Florida: confidential, privately available opportunities never listed publicly. Fort Lauderdale, Miami, Palm Beach and the Bahamas.",
     h1: "Off-Market Yachts in Florida",
@@ -291,7 +305,7 @@ export const USA_PAGES: LandingPage[] = [
   {
     slug: "superyachts-for-sale-florida",
     sources: FLORIDA_TAX_SOURCES,
-    title: "Superyachts for Sale Florida | Private Florida Superyacht Market",
+    title: "Superyachts for Sale Florida | Private Superyacht Market",
     metaDescription:
       "Superyachts for sale in Florida. Confidential opportunities over 100 ft in Fort Lauderdale, Miami and Palm Beach, presented to qualified buyers.",
     h1: "Superyachts for Sale in Florida",
@@ -355,7 +369,7 @@ export const USA_PAGES: LandingPage[] = [
 
   {
     slug: "yachts-for-sale-fort-lauderdale",
-    title: "Yachts for Sale Fort Lauderdale | Private Market Opportunities",
+    title: "Yachts for Sale Fort Lauderdale | Private Opportunities",
     metaDescription:
       "Yachts for sale in Fort Lauderdale through private channels. Off-market opportunities in the yachting capital of the world. Masked listings, qualified buyers.",
     h1: "Yachts for Sale in Fort Lauderdale",
@@ -424,7 +438,7 @@ export const USA_PAGES: LandingPage[] = [
 
   {
     slug: "off-market-yachts-fort-lauderdale",
-    title: "Off-Market Yachts Fort Lauderdale | Confidential Opportunities",
+    title: "Off-Market Yachts Fort Lauderdale | Confidential Yachts",
     metaDescription:
       "Off-market yachts in Fort Lauderdale. Confidential opportunities never publicly listed, in the largest concentration of large yachts in the United States.",
     h1: "Off-Market Yachts in Fort Lauderdale",
@@ -492,7 +506,7 @@ export const USA_PAGES: LandingPage[] = [
 
   {
     slug: "yachts-for-sale-miami",
-    title: "Yachts for Sale Miami | Private & Off-Market Miami Opportunities",
+    title: "Yachts for Sale Miami | Private & Off-Market Yachts",
     metaDescription:
       "Yachts for sale in Miami through private channels. Confidential opportunities from sport yachts to superyachts, with Bahamas cruising on the doorstep.",
     h1: "Yachts for Sale in Miami",
@@ -690,7 +704,7 @@ export const USA_PAGES: LandingPage[] = [
 
   {
     slug: "yachts-for-sale-california",
-    title: "Yachts for Sale California | Private West Coast Opportunities",
+    title: "Yachts for Sale California | Private West Coast Yachts",
     metaDescription:
       "Yachts for sale in California through private channels. Confidential West Coast opportunities in San Diego, Newport Beach and Los Angeles.",
     h1: "Yachts for Sale in California",
@@ -704,6 +718,19 @@ export const USA_PAGES: LandingPage[] = [
     inventoryHeading: "California and West Coast opportunities",
     emptyMessage:
       "No West Coast opportunities are currently published. The California private market is thin and relationship-driven — submit your criteria and we will approach it directly.",
+    keyTakeaway:
+      "California's yacht market is a fraction of Florida's by volume, so transactions rely more on relationships and take longer. San Diego has the largest concentration of large yachts and the best yard capacity. West Coast yachts often present better on survey, with less humidity and no hurricane exposure.",
+    table: {
+      caption: "Main California yacht markets",
+      columns: ["Market", "Best known for", "Practical note"],
+      rows: [
+        ["San Diego", "Largest concentration of large yachts", "Full haul-out and survey capacity"],
+        ["Newport Beach", "Highest density of private ownership", "One of three main markets"],
+        ["Marina del Rey", "Serves greater Los Angeles", "Alongside Long Beach"],
+        ["Long Beach", "Serves greater Los Angeles", "Alongside Marina del Rey"],
+      ],
+      note: "Summer cruising runs to the Pacific Northwest and Alaska; winter to Baja and mainland Mexico.",
+    },
     answers: [
       {
         question: "Where are yachts for sale in California?",

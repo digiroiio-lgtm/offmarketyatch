@@ -5,7 +5,7 @@ import SchemaOrg from "@/components/SchemaOrg";
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
-  description: "Privacy Policy for OffMarketYacht.com — how we collect, use, and protect your personal information.",
+  description: "Privacy Policy for OffMarketYacht.com: what personal information we collect through our inquiry forms, how we use it, and how we protect it.",
   alternates: {
     canonical: canonical("/privacy"),
   },

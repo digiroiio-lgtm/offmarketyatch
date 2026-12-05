@@ -2,7 +2,7 @@ import { ARTICLES } from "@/data/articles";
 import { getIndexableLandingPages } from "@/data/landing";
 import { getAllOpportunitySlugs } from "@/lib/opportunities";
 import { canonical, SITE } from "@/lib/site";
-import { isLocaleReady, languageAlternates, localizedPath, SUPPORTED_LOCALES, type Locale } from "@/lib/i18n";
+import { isPathReady, languageAlternates, localizedPath, SUPPORTED_LOCALES, type Locale } from "@/lib/i18n";
 
 /**
  * Sitemaps list only pages we actually want indexed.
@@ -114,7 +114,6 @@ function latest(entries: Entry[]): string {
 }
 
 export function renderSectionSitemap(section: SitemapSection): string {
-  const locales: Locale[] = ["en", ...SUPPORTED_LOCALES.filter(isLocaleReady)];
   const urls = entriesFor(section)
     .flatMap(({ path, lastModified }) => {
       const alternates = Object.entries(languageAlternates(path))
@@ -122,6 +121,7 @@ export function renderSectionSitemap(section: SitemapSection): string {
           `<xhtml:link rel="alternate" hreflang="${escapeXml(language)}" href="${escapeXml(href)}" />`
         )
         .join("\n");
+      const locales: Locale[] = ["en", ...SUPPORTED_LOCALES.filter((l) => isPathReady(l, path))];
       return locales.map((locale) => {
         const localizedUrl = canonical(localizedPath(locale, path));
         return `<url>\n<loc>${escapeXml(localizedUrl)}</loc>\n<lastmod>${isoDate(lastModified)}</lastmod>\n${alternates}\n</url>`;

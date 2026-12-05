@@ -9,10 +9,21 @@ import FAQSection from "@/components/FAQSection";
 import DataTable from "@/components/DataTable";
 import FinalCTA from "@/components/FinalCTA";
 import KeyTakeaway from "@/components/KeyTakeaway";
+import OpportunityGrid from "@/components/OpportunityGrid";
 import SourcesNote from "@/components/SourcesNote";
 import SchemaOrg from "@/components/SchemaOrg";
 import { ARTICLES, getArticle } from "@/data/articles";
+import { getOpportunities } from "@/lib/opportunities";
 import { articleSchema, breadcrumbSchema, faqSchema, pageMetadata } from "@/lib/seo";
+import type { PublicOpportunity } from "@/lib/types";
+
+/** Distance of a profile's published price range from a target budget. */
+function priceDistance(opportunity: PublicOpportunity, target: number): number {
+  const low = opportunity.priceMin ?? opportunity.priceMax;
+  const high = opportunity.priceMax ?? opportunity.priceMin;
+  if (low === null || high === null) return Number.POSITIVE_INFINITY;
+  return Math.abs((low + high) / 2 - target);
+}
 
 /*
   Regenerable on demand, so a cache invalidation can never leave the cluster
@@ -52,6 +63,14 @@ export default async function ArticlePage(
   const related = article.related
     .map((relatedSlug) => getArticle(relatedSlug))
     .filter((item): item is NonNullable<typeof item> => Boolean(item));
+
+  const preview = article.inventoryPreview;
+  const previewMatches = preview ? getOpportunities(preview.query) : [];
+  if (preview?.nearPrice !== undefined) {
+    const target = preview.nearPrice;
+    previewMatches.sort((a, b) => priceDistance(a, target) - priceDistance(b, target));
+  }
+  const previewCards = preview ? previewMatches.slice(0, preview.limit) : [];
 
   return (
     <>
@@ -136,6 +155,30 @@ export default async function ArticlePage(
             </div>
           </div>
         </div>
+
+        {preview && previewCards.length > 0 && (
+          <div className="section-tight border-b border-line">
+            <div className="container-wide">
+              <h2 className="display text-[26px] text-ink sm:text-[30px]">{preview.heading}</h2>
+              <p className="mt-3 max-w-2xl text-[15px] leading-relaxed text-ink-muted">
+                {previewMatches.length} confidential{" "}
+                {previewMatches.length === 1 ? "profile is" : "profiles are"} currently published
+                in this budget. Exact identity, price and location are shared privately with
+                qualified buyers.
+              </p>
+              <div className="mt-8">
+                <OpportunityGrid opportunities={previewCards} compact />
+              </div>
+              {previewMatches.length > previewCards.length && (
+                <div className="mt-8">
+                  <LocaleLink href={preview.href} className="btn-secondary">
+                    {preview.label}
+                  </LocaleLink>
+                </div>
+              )}
+            </div>
+          </div>
+        )}
 
         <div className="section-tight">
           <div className="container-prose prose-editorial">
