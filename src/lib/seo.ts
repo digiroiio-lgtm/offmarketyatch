@@ -110,6 +110,9 @@ export function localizedPageMetadata(locale: Locale, path: string, base: Metada
     ...(!isPathReady(locale, path) ? { robots: { index: false, follow: true } } : {}),
     openGraph: {
       ...baseOpenGraph,
+      // The English home page inherits its image from the root layout; a
+      // localized page builds its own openGraph and would otherwise lose it.
+      images: baseOpenGraph.images ?? [{ url: "/og-default.jpg", width: 1200, height: 630, alt: SITE.tagline }],
       url: localizedUrl,
       locale: LOCALE_CONFIG[locale].ogLocale,
       title: typeof baseOpenGraph.title === "string" ? t(locale, baseOpenGraph.title) : titleText,
