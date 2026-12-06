@@ -15,9 +15,12 @@
       "date": "2026-12-06",
       "pr": 37,
       "title": "AOGE: German home canonical/hreflang/sitemap point to /de",
-      "status": "draft, not merged",
+      "status": "merged (owner-approved)",
       "files": 2,
-      "reason": "touches shared i18n logic and German home links"
+      "reason": "touches shared i18n logic and German home links",
+      "merge_sha": "8fd3ba4835594d0a5a563811e45b1f30abd058fb",
+      "deploy": "success",
+      "smoke": "/de canonical=/de, hreflang de-* =/de, og:image present, sitemap one /de entry; /, /de, /de/yachtmakler 200"
     }
   ]
 }

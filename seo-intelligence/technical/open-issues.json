@@ -39,11 +39,13 @@
     },
     {
       "id": "tech-005",
-      "status": "new",
+      "status": "resolved",
       "severity": "major",
       "title": "German home /de canonical + hreflang de-* point to English root; sitemap lists root twice; /de missing og:image",
       "action": "Draft PR #37 (localizedPath('/') -> /<locale>; keeps og:image). Needs owner review (nav side effects).",
-      "first_seen": "2026-12-06"
+      "first_seen": "2026-12-06",
+      "resolved_by": "PR #37 merged by owner approval",
+      "resolved_at": "2026-12-06"
     }
   ]
 }

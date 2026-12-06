@@ -1,8 +1,9 @@
 {
   "tasks": {
     "technical": {
-      "score": 97.5,
-      "date": "2026-12-06"
+      "score": 100,
+      "date": "2026-12-06",
+      "note": "after PR #37; CWV/GSC unmeasured"
     },
     "growth": {
       "score": 35,

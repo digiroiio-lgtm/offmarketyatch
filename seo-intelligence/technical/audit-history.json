@@ -30,6 +30,13 @@
         "metadata": -0.5
       },
       "notes": "titles now <=60 chars (PR #32). New defect: German home canonical/hreflang/sitemap -> English root; draft PR #37. CWV/GSC sitemap status still unmeasured"
+    },
+    {
+      "date": "2026-12-06",
+      "score": 100,
+      "previous": 97.5,
+      "scope": "post-merge verification of PR #37 on production",
+      "deductions": {}
     }
   ]
 }
