@@ -90,8 +90,10 @@
         "repo code review",
         "aoge-memory"
       ],
-      "outcome": "baseline overall 39.3; 3 issues; no code change, no auto-merge",
-      "prs": [],
+      "outcome": "baseline overall 39.3; 3 issues; no code change, no auto-merge; follow-up draft PR #41 (owner request)",
+      "prs": [
+        "https://github.com/digiroiio-lgtm/offmarketyatch/pull/41"
+      ],
       "issues": [
         "https://github.com/digiroiio-lgtm/offmarketyatch/issues/38",
         "https://github.com/digiroiio-lgtm/offmarketyatch/issues/39",

@@ -21,6 +21,23 @@
         "https://github.com/digiroiio-lgtm/offmarketyatch/issues/38",
         "https://github.com/digiroiio-lgtm/offmarketyatch/issues/39",
         "https://github.com/digiroiio-lgtm/offmarketyatch/issues/40"
+      ],
+      "implemented": [
+        {
+          "pr": 41,
+          "status": "draft",
+          "scope": "Florida + mega depth, $5M/$25M internal links, under-$10M detail; DE translation for mega",
+          "measure_from": "merge date",
+          "window_days": "28-56",
+          "pages": [
+            "/yachts-for-sale-florida",
+            "/mega-yachts-for-sale",
+            "/yachts-for-sale-under-10-million",
+            "/yachts-for-sale-under-5-million",
+            "/yachts-for-sale-10-million-25-million",
+            "/superyachts-for-sale-over-25-million"
+          ]
+        }
       ]
     }
   ]
