@@ -185,6 +185,11 @@ export const USA_PAGES: LandingPage[] = [
           "Florida caps the total sales and use tax, including any discretionary county surtax, on a vessel sale at $18,000, according to the Florida Department of Revenue. The cap is one of the reasons large vessels are frequently closed in Florida. Rates and thresholds change, so confirm the current position with a Florida marine tax attorney rather than relying on a general figure.",
       },
       {
+        question: "What kind of motor yachts are for sale in Florida?",
+        answer:
+          "Mostly used motor yachts: production flybridge and sport yachts under 100 feet, and semi-custom and custom displacement yachts above that. Florida has the widest choice of pre-owned motor yachts in the US because so many spend the winter season and their refits there, which also makes survey and sea trial straightforward to arrange.",
+      },
+      {
         question: "Where in Florida should I look for a yacht?",
         answer:
           "Fort Lauderdale for the largest inventory and the refit industry, Miami for sport and performance yachts and a younger buyer profile, Palm Beach for privately used yachts with long single-owner histories, and Naples and Tampa on the Gulf coast for shallower-draft cruising boats.",
@@ -207,6 +212,11 @@ export const USA_PAGES: LandingPage[] = [
           "Yes, subject to the state's use tax rules and your insurer's named windstorm conditions. Both are worth resolving before closing rather than after.",
       },
       {
+        question: "What should I check when buying a used yacht in Florida?",
+        answer:
+          "Ask for the maintenance and refit records, any hurricane or storm-damage history and insurance claims, and how the yacht was stored during hurricane season. Then commission an independent condition and valuation survey, an engine survey and a haul-out, and do the sea trial in the conditions you expect to cruise in.",
+      },
+      {
         question: "Do Florida yachts hold their value?",
         answer:
           "Condition and maintenance history drive resale far more than location. A Florida yacht sees heavy sun and salt exposure, so a documented maintenance regime matters more here than in a cooler cruising ground.",
@@ -226,9 +236,15 @@ export const USA_PAGES: LandingPage[] = [
       { href: "/yachts-for-sale-miami", label: "Miami" },
       { href: "/yachts-for-sale-palm-beach", label: "Palm Beach" },
       { href: "/yachts-for-sale-bahamas", label: "Bahamas" },
+      { href: "/motor-yachts-for-sale", label: "Motor Yachts for Sale" },
+      { href: "/yachts-for-sale-under-5-million", label: "Yachts Under $5M" },
       {
         href: "/private-market-intelligence/how-to-buy-a-yacht-in-florida",
         label: "How to Buy a Yacht in Florida",
+      },
+      {
+        href: "/private-market-intelligence/florida-yacht-sales-market",
+        label: "Florida Yacht Sales Market",
       },
     ],
     breadcrumb: [{ label: "Yachts for Sale Florida" }],
