@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-06",
+  "items": [
+    {
+      "window": "30d",
+      "rank": 1,
+      "item": "Mark generate_lead as GA4 key event (#39)",
+      "impact": "high",
+      "confidence": "high",
+      "cost": "very low",
+      "risk": "low",
+      "owner": "site owner"
+    },
+    {
+      "window": "30d",
+      "rank": 2,
+      "item": "Review/merge PR #37 (DE canonical) and PR #25 (GEO answers, sameAs)",
+      "impact": "medium",
+      "confidence": "high",
+      "cost": "low",
+      "risk": "low",
+      "owner": "site owner"
+    },
+    {
+      "window": "30d",
+      "rank": 3,
+      "item": "GSC manual-action check; confirm no paid links (#38)",
+      "impact": "medium",
+      "confidence": "medium",
+      "cost": "very low",
+      "risk": "low",
+      "owner": "site owner"
+    },
+    {
+      "window": "30d",
+      "rank": 4,
+      "item": "Close stale PR #16 (superseded by #32)",
+      "impact": "low",
+      "confidence": "high",
+      "cost": "very low",
+      "risk": "low",
+      "owner": "site owner"
+    },
+    {
+      "window": "60d",
+      "rank": 5,
+      "item": "Entity foundation: team/legal entity, editorial policy, methodology, authorship (#40)",
+      "impact": "high",
+      "confidence": "medium",
+      "cost": "medium",
+      "risk": "low",
+      "owner": "owner facts + AOGE draft PR"
+    },
+    {
+      "window": "60d",
+      "rank": 6,
+      "item": "Budget-tier cluster $5M/$25M after $10M window ends 2026-12-29 (comp-001)",
+      "impact": "medium",
+      "confidence": "medium",
+      "cost": "medium",
+      "risk": "low",
+      "owner": "growth draft PR"
+    },
+    {
+      "window": "60d",
+      "rank": 7,
+      "item": "Anonymised intake counts export -> proprietary data baseline",
+      "impact": "high",
+      "confidence": "medium",
+      "cost": "low",
+      "risk": "medium (privacy)",
+      "owner": "site owner"
+    },
+    {
+      "window": "90d",
+      "rank": 8,
+      "item": "Ownership cost calculator (comp-004) with methodology page",
+      "impact": "medium",
+      "confidence": "medium",
+      "cost": "high",
+      "risk": "medium",
+      "owner": "owner approval"
+    },
+    {
+      "window": "90d",
+      "rank": 9,
+      "item": "First data-led PR asset (Buyer Demand snapshot) if n sufficient; PR target list (no outreach w/o approval)",
+      "impact": "high",
+      "confidence": "low",
+      "cost": "medium",
+      "risk": "medium",
+      "owner": "owner approval"
+    },
+    {
+      "window": "90d",
+      "rank": 10,
+      "item": "Length-tier hubs 100/130/150 ft (comp-002)",
+      "impact": "medium",
+      "confidence": "medium",
+      "cost": "medium",
+      "risk": "low",
+      "owner": "growth"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "history": [
+    {
+      "date": "2026-12-06",
+      "period": "2026-11-06..2026-12-05",
+      "funnel": {
+        "gsc_impressions": 9516,
+        "gsc_clicks": 29,
+        "ga4_sessions_total_main_channels": 149,
+        "organic_sessions": 68,
+        "ai_assistant_sessions": 29,
+        "request_access_started": 25,
+        "generate_lead": 19,
+        "qualified_buyers": "unavailable",
+        "broker_introductions": "unavailable",
+        "transactions": "unavailable",
+        "realised_revenue": "unavailable"
+      },
+      "previous_30d": {
+        "gsc_clicks": 13,
+        "gsc_impressions": 2210,
+        "organic_sessions": 24,
+        "ai_sessions": 4,
+        "key_events": 3
+      },
+      "notes": "GA4 keyEvents=0 so leads cannot be split by channel; generate_lead carries modelled value (omy-ga4-values.js) = estimate, NOT revenue",
+      "issue": "https://github.com/digiroiio-lgtm/offmarketyatch/issues/39"
+    }
+  ]
+}

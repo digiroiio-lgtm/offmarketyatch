@@ -1,0 +1,33 @@
+{
+  "history": [
+    {
+      "date": "2026-12-06",
+      "source": "Semrush backlinks_overview/refdomains/anchors",
+      "backlinks": 2535,
+      "referring_domains": 2358,
+      "authority_score": 5,
+      "spam_anchor_share": 0.82,
+      "newest_refdomains": "20 spam/SEO-tool domains 2026-12-02..06",
+      "issue": "https://github.com/digiroiio-lgtm/offmarketyatch/issues/38"
+    }
+  ],
+  "opportunities": [
+    {
+      "target_type": "superyacht/maritime trade press (data-led story once Buyer Demand Index exists)",
+      "status": "blocked: no proprietary data yet"
+    },
+    {
+      "target_type": "buyer-side brokers, yacht lawyers/tax advisers (expert quotes, guides)",
+      "status": "recommendation only; outreach needs owner approval"
+    },
+    {
+      "target_type": "family-office networks (family-offices page as asset)",
+      "status": "recommendation only"
+    },
+    {
+      "target_type": "yacht show listings / associations membership",
+      "status": "verify eligibility; owner decision"
+    }
+  ],
+  "rules": "no link buying, no PBN, no outreach without explicit authorisation"
+}

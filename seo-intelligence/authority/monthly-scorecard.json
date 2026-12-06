@@ -1,0 +1,82 @@
+{
+  "method": "each area 0-100, documented evidence; overall = unweighted mean of 17 areas",
+  "history": [
+    {
+      "date": "2026-12-06",
+      "overall": 39.3,
+      "entity_authority_score": 25,
+      "geo_visibility_score": 30,
+      "areas": {
+        "technical_seo": {
+          "score": 97.5,
+          "evidence": "from technical task 2026-12-06"
+        },
+        "international_seo": {
+          "score": 45,
+          "evidence": "DE live but /de canonical->EN root (PR #37); 0 GSC impressions on /de,/it,/fr"
+        },
+        "semantic_seo": {
+          "score": 60,
+          "evidence": "structured landing+intel hub; FAQ schema"
+        },
+        "entity_authority": {
+          "score": 25,
+          "evidence": "no team/legal entity/address/sameAs; no 3rd-party brand mentions found"
+        },
+        "eeat": {
+          "score": 30,
+          "evidence": "no author/editorial/methodology pages; confidentiality section exists"
+        },
+        "geo_aeo": {
+          "score": 35,
+          "evidence": "ChatGPT 28 sessions/30d (prev 3); Nov GEO probe 0/10 citations; llms.txt present"
+        },
+        "search_intent": {
+          "score": 55,
+          "evidence": "$10M guide pos 14; commercial heads pos 40-65"
+        },
+        "topical_authority": {
+          "score": 45,
+          "evidence": "27 articles + 3 shipyard guides; 97 pages with impressions"
+        },
+        "information_gain": {
+          "score": 40,
+          "evidence": "no proprietary data published yet"
+        },
+        "programmatic_seo": {
+          "score": 60,
+          "evidence": "location/length/builder landings get impressions (FL 1406, mega 822) but pos 46+"
+        },
+        "interactive_tools": {
+          "score": 10,
+          "evidence": "none live (comp-004 pending)"
+        },
+        "digital_pr_backlinks": {
+          "score": 10,
+          "evidence": "Semrush AS 5; 2358 ref domains ~82% spam anchors"
+        },
+        "conversion": {
+          "score": 45,
+          "evidence": "19 generate_lead / ~150 sessions; keyEvents=0"
+        },
+        "ai_citation_intelligence": {
+          "score": 20,
+          "evidence": "no citation tool; GA4 referral only"
+        },
+        "revenue_attribution": {
+          "score": 10,
+          "evidence": "no lead DB/CRM access; key events unmarked"
+        },
+        "competitive_positioning": {
+          "score": 40,
+          "evidence": "competitive score 58; OMY absent from 6 tested SERPs"
+        },
+        "commercial_growth_strategy": {
+          "score": 40,
+          "evidence": "backlog exists, measurement gaps block prioritisation"
+        }
+      },
+      "previous": null
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "history": [
+    {
+      "date": "2026-12-06",
+      "score": 25,
+      "present": [
+        "About: what we do/confidentiality/what we won't do",
+        "Organization schema (name,url,logo,email,contactPoint,areaServed,knowsAbout)",
+        "llms.txt / llms-full.txt",
+        "privacy & terms"
+      ],
+      "missing": [
+        "founder/team",
+        "legal entity + address",
+        "editorial policy",
+        "research methodology",
+        "article authorship/review",
+        "sameAs profiles (PR #25 infra, empty)",
+        "verified partnerships (only mox-yacht partner page)",
+        "third-party mentions (0 found in 6 queries)"
+      ],
+      "issue": "https://github.com/digiroiio-lgtm/offmarketyatch/issues/40"
+    }
+  ]
+}

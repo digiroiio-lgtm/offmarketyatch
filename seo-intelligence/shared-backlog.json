@@ -19,7 +19,9 @@
       "confidence": "high",
       "effort": "low",
       "risk": "low",
-      "status": "open"
+      "status": "open",
+      "evidence": "GA4 2026-12-06: generate_lead 19, keyEvents 0",
+      "issue": "https://github.com/digiroiio-lgtm/offmarketyatch/issues/39"
     },
     {
       "id": "comp-001",
@@ -86,7 +88,49 @@
       "effort": "low",
       "risk": "low",
       "status": "open"
+    },
+    {
+      "id": "auth-001",
+      "source_task": "authority",
+      "title": "Spam backlink profile (82% spam anchors) - owner check, manual-action review",
+      "issue": "https://github.com/digiroiio-lgtm/offmarketyatch/issues/38",
+      "impact": "medium",
+      "confidence": "medium",
+      "effort": "low",
+      "risk": "low",
+      "status": "open - owner"
+    },
+    {
+      "id": "auth-002",
+      "source_task": "authority",
+      "title": "Entity/E-E-A-T foundation (team, legal entity, editorial policy, methodology, sameAs)",
+      "issue": "https://github.com/digiroiio-lgtm/offmarketyatch/issues/40",
+      "impact": "high",
+      "confidence": "medium",
+      "effort": "medium",
+      "risk": "low",
+      "status": "open - needs owner facts"
+    },
+    {
+      "id": "auth-003",
+      "source_task": "authority",
+      "title": "Proprietary data baseline from anonymised intake counts",
+      "impact": "high",
+      "confidence": "medium",
+      "effort": "low",
+      "risk": "medium",
+      "status": "open - owner"
+    },
+    {
+      "id": "auth-004",
+      "source_task": "authority",
+      "title": "Owner review of draft PRs #25 (GEO) and #37 (DE canonical); close stale #16",
+      "impact": "medium",
+      "confidence": "high",
+      "effort": "low",
+      "risk": "low",
+      "status": "open - owner"
     }
   ],
-  "updated_at": "2026-12-04"
+  "updated_at": "2026-12-06"
 }

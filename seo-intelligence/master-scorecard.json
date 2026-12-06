@@ -13,6 +13,11 @@
       "score": 58,
       "date": "2026-12-04",
       "note": "baseline; thin evidence, fetch limits"
+    },
+    "authority": {
+      "score": 39.3,
+      "date": "2026-12-06",
+      "note": "baseline; entity 25, GEO 30"
     }
   },
   "updated_at": "2026-12-06"

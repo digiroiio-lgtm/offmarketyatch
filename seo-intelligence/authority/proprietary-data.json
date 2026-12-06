@@ -1,0 +1,19 @@
+{
+  "history": [
+    {
+      "date": "2026-12-06",
+      "readiness": "insufficient",
+      "evidence": "19 generate_lead events/30d (GA4); intake_submission table exists (db/intake.sql) but AOGE has no read access",
+      "products": {
+        "buyer_demand_index": "plan",
+        "budget_trends": "plan",
+        "builder_demand_index": "plan (view_listing by builder in GA4 = proxy)",
+        "demand_by_length": "plan",
+        "ownership_cost_benchmarks": "possible from public sources; needs methodology page",
+        "med_vs_us": "plan",
+        "quarterly_report": "earliest Q2 2027 if >=50 qualified requests/quarter"
+      },
+      "next_step": "owner provides anonymised monthly counts by budget band/length/region from intake DB; publish only aggregates with n>=10 per cell"
+    }
+  ]
+}
