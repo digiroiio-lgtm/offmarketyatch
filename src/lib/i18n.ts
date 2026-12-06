@@ -490,7 +490,9 @@ export function internalPath(locale: Locale, path: string): string {
 export function localizedPath(locale: Locale, path: string): string {
   const clean = path.startsWith("/") ? path : "/" + path;
   const englishPath = internalPath(locale, clean);
-  if (locale === "en" || englishPath === "/") return englishPath;
+  if (locale === "en") return englishPath;
+  // The localized home page lives at /<locale>, not at the English root.
+  if (englishPath === "/") return "/" + locale;
   // A whole path can carry its own localized URL (an article, for example).
   const wholePath = LOCALIZED_SLUGS[locale][englishPath];
   if (wholePath) return "/" + locale + wholePath;
