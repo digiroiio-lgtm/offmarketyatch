@@ -391,13 +391,36 @@ export const CORE_PAGES: LandingPage[] = [
         answer:
           "Yes. A significant share of activity at this size runs through family offices and their advisors rather than through principals directly.",
       },
+      {
+        question: "Is it megayacht or mega yacht?",
+        answer:
+          "Both spellings are used for the same thing: the largest privately owned yachts, generally above roughly 165 feet or 50 metres. Neither is a formal classification, so what matters in a search is the length, gross tonnage and how the vessel is registered and operated.",
+      },
     ],
+    detail: {
+      heading: "What changes in diligence above 165 feet",
+      body: [
+        "At this size a yacht is usually built and maintained to a classification society's rules, such as Lloyd's Register, ABS, DNV, Bureau Veritas or RINA. Whether class is current, and what conditions or recommendations are outstanding, is one of the first documents to review rather than a detail for the survey.",
+        "Registration and use matter as much as the vessel. A yacht operated commercially for charter is typically built and run to a recognised yacht code, such as the Red Ensign Group Yacht Code, and larger commercially operated yachts generally carry safety-management and crew-employment obligations that a privately registered vessel may not. Changing between private and commercial use after purchase is possible, but it is rarely quick or cheap.",
+        "Because most yachts at this level are held in a company, the buyer is often acquiring liabilities as well as a vessel. Maritime counsel, a technical surveyor experienced with the builder and an independent review of the management and crew arrangements are the core of the diligence team.",
+      ],
+    },
     related: [
       { href: "/superyachts-for-sale", label: "Superyachts for Sale" },
       { href: "/superyachts-for-sale-over-25-million", label: "Superyachts Over $25M" },
       { href: "/yachts-for-sale-130-165-feet", label: "Yachts 130–165 ft" },
       { href: "/family-offices", label: "Family Office Advisory" },
       { href: "/lurssen-yachts-for-sale", label: "Lürssen Yachts for Sale" },
+      { href: "/feadship-yachts-for-sale", label: "Feadship Yachts for Sale" },
+      { href: "/benetti-yachts-for-sale", label: "Benetti Yachts for Sale" },
+      {
+        href: "/private-market-intelligence/how-to-buy-a-25-million-dollar-yacht",
+        label: "Guide: 25 Million Dollar Yachts",
+      },
+      {
+        href: "/private-market-intelligence/how-much-does-a-superyacht-cost",
+        label: "How Much Does a Superyacht Cost?",
+      },
     ],
     breadcrumb: [{ label: "Mega Yachts for Sale" }],
   },
