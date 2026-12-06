@@ -19,6 +19,17 @@
         "metadata": -6
       },
       "notes": "CWV and GSC sitemap status still not measurable"
+    },
+    {
+      "date": "2026-12-06",
+      "score": 97.5,
+      "previous": 94,
+      "scope": "incremental: 5 commits since 3e953ec incl. German publish; lint/tsc/build/confidentiality; local crawl 147 URLs; live status 146/146 200",
+      "deductions": {
+        "international": -2,
+        "metadata": -0.5
+      },
+      "notes": "titles now <=60 chars (PR #32). New defect: German home canonical/hreflang/sitemap -> English root; draft PR #37. CWV/GSC sitemap status still unmeasured"
     }
   ]
 }

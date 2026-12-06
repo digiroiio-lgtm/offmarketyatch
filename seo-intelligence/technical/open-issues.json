@@ -2,13 +2,15 @@
   "issues": [
     {
       "id": "tech-001",
-      "status": "recurring",
+      "status": "resolved",
       "severity": "major",
       "title": "75 of 124 indexable pages have <title> longer than 65 chars (was ~70 of 122); PR #16 still stale/unmerged",
       "scope": "landing, article, service, partner pages",
       "action": "Existing PR #16 (stale, non-draft, old base) shortens 58 titles; rebase/refresh it. Not low-risk (>10 files).",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-03"
+      "last_seen": "2026-12-03",
+      "resolved_by": "PR #32 (owner, titles <=60 chars)",
+      "resolved_at": "2026-12-06"
     },
     {
       "id": "tech-002",
@@ -17,7 +19,7 @@
       "title": "Next 16 typegen: `tsc --noEmit` fails on clean checkout until `next build` generates PageProps/RouteContext types",
       "action": "Run tsc after build in QA order",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-03"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "tech-003",
@@ -25,7 +27,7 @@
       "severity": "minor",
       "title": "2 unused-var lint warnings in public/omy-ga4-values.js (analytics file, out of auto-fix scope)",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-03"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "tech-004",
@@ -34,6 +36,14 @@
       "title": "/partners/mox-yacht missing og:image",
       "resolved_by": "PR #26 (auto-merged)",
       "resolved_at": "2026-11-30"
+    },
+    {
+      "id": "tech-005",
+      "status": "new",
+      "severity": "major",
+      "title": "German home /de canonical + hreflang de-* point to English root; sitemap lists root twice; /de missing og:image",
+      "action": "Draft PR #37 (localizedPath('/') -> /<locale>; keeps og:image). Needs owner review (nav side effects).",
+      "first_seen": "2026-12-06"
     }
   ]
 }

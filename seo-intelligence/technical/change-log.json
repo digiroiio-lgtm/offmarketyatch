@@ -10,6 +10,14 @@
       "deploy": "success",
       "smoke": "/, /partners/mox-yacht (og:image present), /sitemap.xml, /robots.txt all 200",
       "revert": null
+    },
+    {
+      "date": "2026-12-06",
+      "pr": 37,
+      "title": "AOGE: German home canonical/hreflang/sitemap point to /de",
+      "status": "draft, not merged",
+      "files": 2,
+      "reason": "touches shared i18n logic and German home links"
     }
   ]
 }

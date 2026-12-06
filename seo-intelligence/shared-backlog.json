@@ -9,7 +9,7 @@
       "confidence": "high",
       "effort": "medium",
       "risk": "low",
-      "status": "open"
+      "status": "done"
     },
     {
       "id": "growth-001",
@@ -75,6 +75,17 @@
       "source_task": "competitive",
       "impact": "medium",
       "confidence": "medium"
+    },
+    {
+      "id": "tech-005",
+      "source_task": "technical",
+      "title": "Fix German home canonical/hreflang (PR #37 draft)",
+      "evidence": "live /de canonical = English root, 2026-12-06",
+      "impact": "medium",
+      "confidence": "high",
+      "effort": "low",
+      "risk": "low",
+      "status": "open"
     }
   ],
   "updated_at": "2026-12-04"

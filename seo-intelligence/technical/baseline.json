@@ -1,18 +1,18 @@
 {
-  "audited_commit": "3e953ec",
-  "audited_at": "2026-12-03",
-  "urls_in_sitemap": 124,
+  "audited_commit": "7a19c7e",
+  "audited_at": "2026-12-06",
+  "urls_in_sitemap": 146,
   "sitemaps": [
     "pages",
     "listings",
     "intelligence"
   ],
   "active_languages": [
-    "en"
+    "en",
+    "de (published pages only)"
   ],
   "locales_noindex_pending": [
     "it",
-    "de",
     "fr"
   ],
   "method": "local next start crawl of all sitemap URLs (status, title, meta, canonical, h1, og, JSON-LD parse, img alt, internal links)"
