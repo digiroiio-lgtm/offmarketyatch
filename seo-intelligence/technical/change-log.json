@@ -21,6 +21,17 @@
       "merge_sha": "8fd3ba4835594d0a5a563811e45b1f30abd058fb",
       "deploy": "success",
       "smoke": "/de canonical=/de, hreflang de-* =/de, og:image present, sitemap one /de entry; /, /de, /de/yachtmakler 200"
+    },
+    {
+      "date": "2026-12-07",
+      "pr": 41,
+      "title": "AOGE content: Florida/mega depth, 5M/25M guide links",
+      "status": "merged (owner-approved)",
+      "merge_sha": "d0027faeb06572e94987289b6010000d270a4657",
+      "deploy": "success",
+      "smoke": "/mega-yachts-for-sale live with new section; other URLs not re-fetched (Vercel bot challenge on agent IP), verified locally 146/146",
+      "measure_from": "2026-12-07",
+      "measure_window_days": "28-56"
     }
   ]
 }
