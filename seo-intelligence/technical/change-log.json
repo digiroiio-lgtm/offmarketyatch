@@ -50,6 +50,19 @@
         "off market yachts for sale"
       ],
       "baseline": "10M yachts pos 17.1 (93 imp); 10M yacht 12.6; 25M yacht 9.5; off market yachts for sale: homepage pos 7"
+    },
+    {
+      "date": "2026-12-07",
+      "pr": 43,
+      "supersedes": 25,
+      "title": "GEO: whisper listings, family-office answers, sameAs (conflict with main resolved in seo.ts)",
+      "status": "merged (owner-approved)",
+      "merge_sha": "c31f117fbeacbe390280af44579ca98eab856508",
+      "deploy": "success",
+      "smoke": "/family-offices and pocket-listings guide 200, new content live; phone number not reintroduced",
+      "measure_from": "2026-12-07",
+      "measure_window_days": "28-56",
+      "note": "re-test same 10 P1 buyer questions ~2027-01-26 (AI answer visibility)"
     }
   ]
 }
