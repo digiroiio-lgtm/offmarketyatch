@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 
-import { SITE, canonical } from "@/lib/site";
+import { SAME_AS, SITE, canonical } from "@/lib/site";
 import { isPathReady, languageAlternates, LOCALE_CONFIG, localizedPath, t, type Locale } from "@/lib/i18n";
 import type { PublicOpportunity } from "@/lib/types";
 
@@ -139,6 +139,7 @@ export function organizationSchema(locale: Locale = "en") {
     logo: { "@type": "ImageObject", url: `${SITE.url}/logo.png` },
     image: `${SITE.url}/og-default.jpg`,
     description: t(locale, SITE.description),
+    ...(SAME_AS.length ? { sameAs: SAME_AS } : {}),
     email: SITE.email,
     contactPoint: [
       {

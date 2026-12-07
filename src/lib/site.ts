@@ -10,6 +10,13 @@ export const SITE = {
   email: "private@offmarketyacht.com",
 } as const;
 
+/**
+ * Official profiles of the brand (LinkedIn, Crunchbase, directories).
+ * Output as `sameAs` in the Organization schema so search and AI systems can
+ * connect the entity. Add a URL only once the profile is live and owned by us.
+ */
+export const SAME_AS: string[] = [];
+
 export interface NavItem {
   href: string;
   label: string;
