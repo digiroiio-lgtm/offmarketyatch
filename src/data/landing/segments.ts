@@ -265,6 +265,10 @@ export const SEGMENT_PAGES: LandingPage[] = [
       { href: "/yachts-for-sale-80-100-feet", label: "80–100 ft" },
       { href: "/motor-yachts-for-sale", label: "Motor Yachts" },
       { href: "/yachts-for-sale-florida", label: "Florida" },
+      {
+        href: "/private-market-intelligence/how-to-buy-a-5-million-dollar-yacht",
+        label: "Guide: 5 Million Dollar Yachts",
+      },
     ],
     breadcrumb: [{ label: "Yachts for Sale Under $5 Million" }],
   },
@@ -339,8 +343,20 @@ export const SEGMENT_PAGES: LandingPage[] = [
           "Our focus is on existing vessels. New build slots are a different market with different dynamics and are handled directly with yards.",
       },
     ],
+    detail: {
+      heading: "How to run a search under $10 million",
+      body: [
+        "Start from use, not length. Decide how many nights a year the yacht will be aboard, where it will cruise and whether it will carry permanent crew. Those three answers narrow a ten-million-dollar budget faster than any filter, because they decide whether a 100 foot production yacht or a 125 foot semi-custom displacement hull is the right tool.",
+        "Then set a real ceiling that includes the first year. Survey findings, a crew build-up, insurance and any deferred maintenance typically land in the first twelve months. A buyer who spends the whole budget on the purchase price usually ends up compromising on the refit instead.",
+        "Finally, look below the bracket as well as inside it. A well-documented yacht in the five-million range can be the better answer for owner-operated use, while the step to permanent crew is what moves most buyers toward the upper half of this bracket.",
+      ],
+    },
     related: [
       { href: "/yachts-for-sale-under-5-million", label: "Under $5M" },
+      {
+        href: "/private-market-intelligence/how-to-buy-a-5-million-dollar-yacht",
+        label: "Guide: 5 Million Dollar Yachts",
+      },
       { href: "/yachts-for-sale-10-million-25-million", label: "$10M – $25M" },
       { href: "/yachts-for-sale-100-130-feet", label: "100–130 ft" },
       { href: "/luxury-yachts-for-sale", label: "Luxury Yachts" },
@@ -417,6 +433,10 @@ export const SEGMENT_PAGES: LandingPage[] = [
       { href: "/superyachts-for-sale-over-25-million", label: "Over $25M" },
       { href: "/yachts-for-sale-130-165-feet", label: "130–165 ft" },
       { href: "/superyachts-for-sale", label: "Superyachts for Sale" },
+      {
+        href: "/private-market-intelligence/how-to-buy-a-25-million-dollar-yacht",
+        label: "Guide: 25 Million Dollar Yachts",
+      },
     ],
     breadcrumb: [{ label: "Yachts for Sale $10M – $25M" }],
   },
@@ -486,6 +506,10 @@ export const SEGMENT_PAGES: LandingPage[] = [
       { href: "/mega-yachts-for-sale", label: "Mega Yachts for Sale" },
       { href: "/yachts-for-sale-10-million-25-million", label: "$10M – $25M" },
       { href: "/family-offices", label: "Family Office Advisory" },
+      {
+        href: "/private-market-intelligence/how-to-buy-a-25-million-dollar-yacht",
+        label: "Guide: 25 Million Dollar Yachts",
+      },
     ],
     breadcrumb: [{ label: "Superyachts for Sale Over $25 Million" }],
   },
