@@ -32,6 +32,24 @@
       "smoke": "/mega-yachts-for-sale live with new section; other URLs not re-fetched (Vercel bot challenge on agent IP), verified locally 146/146",
       "measure_from": "2026-12-07",
       "measure_window_days": "28-56"
+    },
+    {
+      "date": "2026-12-07",
+      "pr": 42,
+      "title": "AOGE growth: internal links to 10M/25M guides",
+      "status": "merged (owner-approved)",
+      "merge_sha": "54ea6e9a5fe5fa99bec8327dab936231240dda19",
+      "deploy": "success",
+      "smoke": "/luxury-yachts-for-sale live with both guide links",
+      "measure_from": "2026-12-07",
+      "measure_window_days": 28,
+      "watch_queries": [
+        "10 million dollar yacht(s)",
+        "25 million dollar yacht",
+        "5 million dollar yacht",
+        "off market yachts for sale"
+      ],
+      "baseline": "10M yachts pos 17.1 (93 imp); 10M yacht 12.6; 25M yacht 9.5; off market yachts for sale: homepage pos 7"
     }
   ]
 }
