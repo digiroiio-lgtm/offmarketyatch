@@ -631,6 +631,7 @@ export const ALL_ARTICLES: Article[] = [
       "yacht-purchase-process-united-states",
       "yacht-survey-and-sea-trial-explained",
       "private-yacht-acquisition-guide",
+      "how-to-buy-a-10-million-dollar-yacht",
     ],
     inventoryLinks: [
       { href: "/request-private-access", label: "Start a private search" },
@@ -1802,6 +1803,7 @@ export const ALL_ARTICLES: Article[] = [
       "how-much-does-a-superyacht-cost",
       "yacht-purchase-process-united-states",
       "yacht-survey-and-sea-trial-explained",
+      "how-to-buy-a-25-million-dollar-yacht",
     ],
     inventoryLinks: [
       { href: "/superyachts-for-sale", label: "Superyachts for sale" },
@@ -2129,6 +2131,7 @@ export const ALL_ARTICLES: Article[] = [
       "yacht-purchase-process-united-states",
       "yacht-survey-and-sea-trial-explained",
       "how-to-buy-a-yacht-privately",
+      "how-to-buy-a-10-million-dollar-yacht",
     ],
     inventoryLinks: [
       { href: "/request-private-access", label: "Start a private search" },
@@ -2241,6 +2244,8 @@ export const ALL_ARTICLES: Article[] = [
       "how-to-buy-a-yacht-privately",
       "how-to-find-off-market-yachts-for-sale",
       "how-to-buy-a-superyacht",
+      "how-to-buy-a-10-million-dollar-yacht",
+      "how-to-buy-a-25-million-dollar-yacht",
     ],
     inventoryLinks: [
       { href: "/request-private-access", label: "Start a private search" },
@@ -2452,6 +2457,7 @@ export const ALL_ARTICLES: Article[] = [
       "yacht-survey-and-sea-trial-explained",
       "60-metre-superyacht-buying-guide",
       "how-much-does-a-superyacht-cost",
+      "how-to-buy-a-25-million-dollar-yacht",
     ],
     inventoryLinks: [
       { href: "/superyachts-for-sale", label: "Superyacht opportunities" },
@@ -2652,6 +2658,7 @@ export const ALL_ARTICLES: Article[] = [
       "buying-a-refitted-superyacht",
       "how-much-does-a-superyacht-cost",
       "how-to-buy-a-superyacht",
+      "how-to-buy-a-25-million-dollar-yacht",
     ],
     inventoryLinks: [
       { href: "/mega-yachts-for-sale", label: "Opportunities over 165 ft / 50 m" },

@@ -437,6 +437,10 @@ export const SEGMENT_PAGES: LandingPage[] = [
         href: "/private-market-intelligence/how-to-buy-a-25-million-dollar-yacht",
         label: "Guide: 25 Million Dollar Yachts",
       },
+      {
+        href: "/private-market-intelligence/how-to-buy-a-10-million-dollar-yacht",
+        label: "Guide: 10 Million Dollar Yachts",
+      },
     ],
     breadcrumb: [{ label: "Yachts for Sale $10M – $25M" }],
   },
@@ -713,6 +717,10 @@ export const SEGMENT_PAGES: LandingPage[] = [
       { href: "/yachts-for-sale-80-100-feet", label: "80–100 ft" },
       { href: "/superyachts-for-sale", label: "Superyachts for Sale" },
       { href: "/yachts-for-sale-under-10-million", label: "Under $10M" },
+      {
+        href: "/private-market-intelligence/how-to-buy-a-10-million-dollar-yacht",
+        label: "Guide: 10 Million Dollar Yachts",
+      },
     ],
     breadcrumb: [{ label: "Yachts for Sale 100–130 Feet" }],
   },
@@ -777,6 +785,14 @@ export const SEGMENT_PAGES: LandingPage[] = [
       { href: "/yachts-for-sale-100-130-feet", label: "100–130 ft" },
       { href: "/yachts-for-sale-10-million-25-million", label: "$10M – $25M" },
       { href: "/explorer-yachts-for-sale", label: "Explorer Yachts" },
+      {
+        href: "/private-market-intelligence/how-to-buy-a-10-million-dollar-yacht",
+        label: "Guide: 10 Million Dollar Yachts",
+      },
+      {
+        href: "/private-market-intelligence/how-to-buy-a-25-million-dollar-yacht",
+        label: "Guide: 25 Million Dollar Yachts",
+      },
     ],
     breadcrumb: [{ label: "Yachts for Sale 130–165 Feet" }],
   },
