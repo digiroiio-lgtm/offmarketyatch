@@ -232,6 +232,14 @@ export const CORE_PAGES: LandingPage[] = [
         href: "/private-market-intelligence/how-much-does-a-superyacht-cost",
         label: "How Much Does a Superyacht Cost?",
       },
+      {
+        href: "/private-market-intelligence/how-to-buy-a-10-million-dollar-yacht",
+        label: "Guide: 10 Million Dollar Yachts",
+      },
+      {
+        href: "/private-market-intelligence/how-to-buy-a-25-million-dollar-yacht",
+        label: "Guide: 25 Million Dollar Yachts",
+      },
     ],
     breadcrumb: [{ label: "Luxury Yachts for Sale" }],
   },
@@ -320,6 +328,10 @@ export const CORE_PAGES: LandingPage[] = [
       {
         href: "/private-market-intelligence/how-to-buy-a-superyacht",
         label: "How to Buy a Superyacht",
+      },
+      {
+        href: "/private-market-intelligence/how-to-buy-a-25-million-dollar-yacht",
+        label: "Guide: 25 Million Dollar Yachts",
       },
     ],
     breadcrumb: [{ label: "Superyachts for Sale" }],
