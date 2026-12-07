@@ -333,7 +333,7 @@ export const ALL_ARTICLES: Article[] = [
     hub: "off-market",
     readingMinutes: 5,
     published: "2026-06-16",
-    updated: "2026-11-27",
+    updated: "2026-11-29",
     keyTakeaway:
       "A yacht pocket listing is a vessel a broker is authorised to sell but has not advertised. Brokers hold them because the owner wants confidentiality, or because they expect to match a known buyer and keep the full commission. Buyers see pocket listings by registering specific criteria and showing they can genuinely transact.",
     intro: [
@@ -356,6 +356,11 @@ export const ALL_ARTICLES: Article[] = [
         answer:
           "By being known to the brokers who hold them. That means registering specific criteria, demonstrating you can transact at the level you claim, and being someone a broker will think of when a mandate arrives. Casual enquiries do not surface pocket inventory.",
       },
+      {
+        question: "What is a whisper listing?",
+        answer:
+          "A whisper listing is a yacht formally signed to a central agent but marketed without public advertising: the broker circulates it quietly to selected brokers and buyers. It differs from a pocket listing in that the mandate is usually exclusive and actively marketed, just discreetly. Usage varies, so ask a broker which they mean.",
+      },
     ],
     sections: [
       {
@@ -372,6 +377,22 @@ export const ALL_ARTICLES: Article[] = [
           "Pocket listings widen that opacity. A vessel that never carried a public asking price gives you no anchor at all — which cuts both ways. You cannot tell whether you are being quoted well, and neither can the seller tell whether they are asking well.",
           "The practical response is to build your own comparable set from listed inventory before engaging on a private opportunity, so you arrive with an independent view of value.",
         ],
+      },
+      {
+        heading: "Pocket, whisper and off-market: the differences",
+        paragraphs: [
+          "The three terms are used loosely and sometimes interchangeably. The distinctions below reflect common usage in brokerage; individual brokers may draw the lines differently, so confirm what a broker means before relying on the label.",
+        ],
+        table: {
+          caption: "Common types of unadvertised yacht inventory",
+          columns: ["Term", "Broker engaged?", "How it is marketed", "Who typically sees it"],
+          rows: [
+            ["Pocket listing", "Yes, the holding broker", "Not advertised; shown selectively", "That broker's known, qualified buyers"],
+            ["Whisper listing", "Yes, usually a central agent", "Circulated discreetly, without public ads", "Selected brokers and their clients"],
+            ["Off-market (owner-direct)", "Not necessarily", "Not for sale publicly; the owner may respond to an approach", "Buyers whose representative makes a targeted approach"],
+          ],
+          note: "Definitions describe common usage, not legal categories. Terms vary between brokers and markets.",
+        },
       },
       {
         heading: "How to become a buyer brokers call",
@@ -401,6 +422,11 @@ export const ALL_ARTICLES: Article[] = [
         question: "Is a pocket listing the same as off-market?",
         answer:
           "It is one type of off-market inventory. Off-market also covers owners who have not engaged a broker at all, which pocket listing by definition excludes.",
+      },
+      {
+        question: "Is a whisper listing the same as a pocket listing?",
+        answer:
+          "Not quite. Both avoid public advertising, but a whisper listing is typically an exclusive central-agent mandate circulated quietly to other brokers, while a pocket listing is held by one broker and often shown only to that broker's own clients.",
       },
     ],
     related: [
