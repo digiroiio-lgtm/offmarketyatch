@@ -1,1 +1,123 @@
-{"history":[{"date":"2026-12-02","source":"GSC (sc-domain) + GA4 558372243 via MCP","gsc_28d":{"period":"2026-11-04..2026-12-01","clicks":21,"impressions":7197,"ctr":0.0029,"position":46.5},"gsc_prev_28d":{"period":"2026-10-07..2026-11-03","clicks":11,"impressions":1902,"ctr":0.0058,"position":45.1},"ga4_28d_sessions":{"organic_search":56,"direct":54,"ai_assistant":26},"ga4_key_events":0,"limitations":"very low volume; GA4 keyEvents=0 (conversion events likely not configured/marked); no lead DB, no country/device split pulled"}]}
+{
+  "history": [
+    {
+      "date": "2026-12-02",
+      "source": "GSC (sc-domain) + GA4 558372243 via MCP",
+      "gsc_28d": {
+        "period": "2026-11-04..2026-12-01",
+        "clicks": 21,
+        "impressions": 7197,
+        "ctr": 0.0029,
+        "position": 46.5
+      },
+      "gsc_prev_28d": {
+        "period": "2026-10-07..2026-11-03",
+        "clicks": 11,
+        "impressions": 1902,
+        "ctr": 0.0058,
+        "position": 45.1
+      },
+      "ga4_28d_sessions": {
+        "organic_search": 56,
+        "direct": 54,
+        "ai_assistant": 26
+      },
+      "ga4_key_events": 0,
+      "limitations": "very low volume; GA4 keyEvents=0 (conversion events likely not configured/marked); no lead DB, no country/device split pulled"
+    },
+    {
+      "date": "2026-12-09",
+      "source": "GSC+GA4 MCP",
+      "gsc_7d": {
+        "period": "12-02..12-08",
+        "clicks": 14,
+        "impressions": 3117,
+        "ctr": 0.0045,
+        "position": 44.2,
+        "prev": {
+          "clicks": 8,
+          "impressions": 3765,
+          "ctr": 0.0021,
+          "position": 45.2
+        }
+      },
+      "gsc_28d": {
+        "period": "11-11..12-08",
+        "clicks": 34,
+        "impressions": 10454,
+        "ctr": 0.0033,
+        "position": 45.4,
+        "prev": {
+          "clicks": 12,
+          "impressions": 3077,
+          "ctr": 0.0039,
+          "position": 47.1
+        }
+      },
+      "countries_28d_top": {
+        "usa": [
+          13,
+          7007
+        ],
+        "gbr": [
+          1,
+          1430
+        ],
+        "fra": [
+          1,
+          501
+        ],
+        "can": [
+          1,
+          108
+        ],
+        "aus": [
+          2,
+          90
+        ]
+      },
+      "ga4_28d_sessions": {
+        "organic_search": 72,
+        "direct": 58,
+        "ai_assistant": 28
+      },
+      "ga4_events_28d": {
+        "view_request_access": 38,
+        "request_access_click": 36,
+        "request_access_started": 12,
+        "request_access_completed": 5,
+        "generate_lead": 5,
+        "form_start": 5,
+        "click_phone": 2
+      },
+      "ga4_key_events": 0,
+      "top_pages_28d": {
+        "/": [
+          10,
+          543
+        ],
+        "/private-market-intelligence/how-to-buy-a-10-million-dollar-yacht": [
+          6,
+          530,
+          14.0
+        ],
+        "/superyachts-for-sale": [
+          3,
+          487,
+          47.4
+        ],
+        "/luxury-yachts-for-sale": [
+          0,
+          1320,
+          61.7
+        ],
+        "/mega-yachts-for-sale": [
+          0,
+          991,
+          45.3
+        ]
+      },
+      "limitations": "low volume; no lead DB/CRM; no language split (DE pages had 64 impr DE); AI visibility not measured"
+    }
+  ]
+}

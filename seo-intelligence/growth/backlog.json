@@ -6,7 +6,8 @@
       "impact": "high",
       "effort": "low",
       "risk": "low",
-      "status": "open - owner action in GA4"
+      "status": "open - owner action in GA4",
+      "evidence_update": "2026-12-09: generate_lead=5 and request_access_completed=5 events exist in 28d but keyEvents=0 -> mark both as key events"
     },
     {
       "id": "growth-002",

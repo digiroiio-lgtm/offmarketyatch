@@ -1,1 +1,4 @@
-{"experiments":[],"note":"No growth-owned experiments yet. Content changes by other PRs on 2026-11-27 (#19) and 2026-12-01 (#31) define measurement windows ending ~2026-12-25 / 2026-12-29."}
+{
+  "experiments": [],
+  "note": "No growth-owned experiments. Windows: #31 (2026-12-01) ends ~12-29; #42/#41 (~12-08) end ~01-05..01-19; do not re-touch /private-market-intelligence/how-to-buy-a-*-million-dollar-yacht before then."
+}
