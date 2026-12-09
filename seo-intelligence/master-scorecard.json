@@ -2,8 +2,8 @@
   "tasks": {
     "technical": {
       "score": 100,
-      "date": "2026-12-06",
-      "note": "after PR #37; CWV/GSC unmeasured"
+      "date": "2026-12-09",
+      "note": "CWV/GSC sitemap unmeasured"
     },
     "growth": {
       "score": 35,
@@ -21,5 +21,5 @@
       "note": "baseline; entity 25, GEO 30"
     }
   },
-  "updated_at": "2026-12-06"
+  "updated_at": "2026-12-09"
 }
