@@ -19,7 +19,7 @@
       "title": "Next 16 typegen: `tsc --noEmit` fails on clean checkout until `next build` generates PageProps/RouteContext types",
       "action": "Run tsc after build in QA order",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-12"
     },
     {
       "id": "tech-003",
@@ -27,7 +27,7 @@
       "severity": "minor",
       "title": "2 unused-var lint warnings in public/omy-ga4-values.js (analytics file, out of auto-fix scope)",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-12"
     },
     {
       "id": "tech-004",

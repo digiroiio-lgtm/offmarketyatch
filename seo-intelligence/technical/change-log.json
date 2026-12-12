@@ -49,7 +49,14 @@
         "5 million dollar yacht",
         "off market yachts for sale"
       ],
-      "baseline": "10M yachts pos 17.1 (93 imp); 10M yacht 12.6; 25M yacht 9.5; off market yachts for sale: homepage pos 7"
+      "baseline": "10M yachts pos 17.1 (93 imp); 10M yacht 12.6; 25M yacht 9.5; off market yachts for sale: homepage pos 7",
+      "readings": [
+        {
+          "date": "2026-12-12",
+          "gsc_data_through": "2026-12-09",
+          "note": "only 3 days post-merge; 10M yachts pos 13.8 (13 imp, base 17.1), 10M yacht 15 (2 imp), 25M yacht 10.3 (9 imp, base 9.5), 5M guide first click ('what does a 5 million dollar yacht look like', pos 11). Too early to conclude; re-read ~2026-12-18+"
+        }
+      ]
     },
     {
       "date": "2026-12-07",
