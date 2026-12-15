@@ -75,6 +75,16 @@
       "measure_from": "2026-12-07",
       "measure_window_days": "28-56",
       "note": "re-test same 10 P1 buyer questions ~2027-01-26 (AI answer visibility)"
+    },
+    {
+      "date": "2026-12-15",
+      "pr": 36,
+      "title": "Six masked potential-opportunity profiles (OMY-1313..1318)",
+      "status": "merged (owner-approved after broker confirmation)",
+      "merge_sha": "2dafa6e4bd7162c2356f7d1ffd622ca28519e057",
+      "deploy": "success",
+      "smoke": "6 new listing pages 200 with POTENTIAL OPPORTUNITY badge; listing index 200; in listings sitemap",
+      "note": "inventory change, owner-approved; no seller/broker contact by AOGE"
     }
   ]
 }
