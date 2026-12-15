@@ -1,5 +1,6 @@
 import "server-only";
 
+import { OWNING_RESEARCH_CANDIDATES } from "@/data/research-candidates-owning";
 import type { BuildRegion, CruisingArea, YachtType } from "@/lib/types";
 
 /**
@@ -85,7 +86,11 @@ export interface ResearchCandidate {
   /** True when the input describes a model rather than one hull. */
   modelOnly: boolean;
   /** The price exactly as supplied, in its own currency. */
-  suppliedPrice: { amount: number; amountHigh?: number; currency: ResearchCurrency };
+  suppliedPrice: {
+    amount: number;
+    amountHigh?: number;
+    currency: ResearchCurrency;
+  };
   observedPrices: ObservedPrice[];
   sources: ResearchSource[];
   verification: {
@@ -95,7 +100,10 @@ export interface ResearchCandidate {
     /** Other broker pages found for the same hull (not separate records). */
     sameHullListingCount: number;
     advertisedPublicly: boolean;
-    availabilityEvidence: "none" | "public-advertisement-unverified" | "broker-confirmed";
+    availabilityEvidence:
+      | "none"
+      | "public-advertisement-unverified"
+      | "broker-confirmed";
     sellerPosition: "unconfirmed";
     classMatch: "luxury-yacht" | "scope-mismatch" | "not-applicable";
     gaps: string[];
@@ -124,39 +132,99 @@ export interface ResearchBuilder {
 }
 
 export const RESEARCH_BUILDERS: ResearchBuilder[] = [
-  { key: "benetti", name: "Benetti", region: null, regionEvidence: null },
-  { key: "majesty", name: "Majesty Yachts", region: null, regionEvidence: null },
+  {
+    key: "benetti",
+    name: "Benetti",
+    region: "Italy",
+    regionEvidence:
+      "Yard pages state the headquarters and production sites are in Viareggio, Italy (checked 2026-12-06).",
+  },
+  {
+    key: "majesty",
+    name: "Majesty Yachts",
+    region: null,
+    regionEvidence: null,
+  },
   {
     key: "numarine",
     name: "Numarine",
     region: "Turkey",
-    regionEvidence: "Broker summaries describe a Turkish shipyard (checked 2026-10-11).",
+    regionEvidence:
+      "Broker summaries describe a Turkish shipyard (checked 2026-10-11).",
   },
   { key: "sanlorenzo", name: "Sanlorenzo", region: null, regionEvidence: null },
   {
     key: "ocean-alexander",
     name: "Ocean Alexander",
     region: "Taiwan",
-    regionEvidence: "One broker summary states the OA 120 was completed at a Kaohsiung yard.",
+    regionEvidence:
+      "One broker summary states the OA 120 was completed at a Kaohsiung yard.",
   },
   { key: "crescent", name: "Crescent", region: null, regionEvidence: null },
   {
     key: "rmk-marine",
     name: "RMK Marine",
     region: "Turkey",
-    regionEvidence: "Broker summaries state the 120 was built at Tuzla, Turkey.",
+    regionEvidence:
+      "Broker summaries state the 120 was built at Tuzla, Turkey.",
   },
   {
     key: "isa",
     name: "ISA",
     region: "Italy",
-    regionEvidence: "Broker summary states the ISA 120 Sport is built in Italy.",
+    regionEvidence:
+      "Broker summary states the ISA 120 Sport is built in Italy.",
   },
   { key: "alia", name: "Alia Yachts", region: null, regionEvidence: null },
-  { key: "naval-yachts", name: "Naval Yachts", region: null, regionEvidence: null },
+  {
+    key: "naval-yachts",
+    name: "Naval Yachts",
+    region: null,
+    regionEvidence: null,
+  },
   { key: "bering", name: "Bering Yachts", region: null, regionEvidence: null },
-  { key: "louisbourg-custom", name: "Louisbourg / Custom", region: null, regionEvidence: null },
+  {
+    key: "louisbourg-custom",
+    name: "Louisbourg / Custom",
+    region: null,
+    regionEvidence: null,
+  },
   { key: "stardust", name: "Stardust", region: null, regionEvidence: null },
+  {
+    key: "mmgi",
+    name: "MMGI",
+    region: "Italy",
+    regionEvidence:
+      "Broker page names the builder as Cantieri MMGI di Monfalcone (Italy) (checked 2026-12-05).",
+  },
+  {
+    key: "azimut",
+    name: "Azimut",
+    region: "Italy",
+    regionEvidence:
+      "Broker page lists the builder country as Italy (checked 2026-12-05).",
+  },
+  {
+    key: "yildiz",
+    name: "Yildiz Shipyard",
+    region: "Turkey",
+    regionEvidence:
+      "Listing page gives the builder country as Turkey (checked 2026-12-05).",
+  },
+  {
+    key: "wally",
+    name: "Wally",
+    region: "Italy",
+    regionEvidence:
+      "Broker page lists the builder country as Italy (checked 2026-12-05).",
+  },
+  {
+    key: "palmer-johnson",
+    name: "Palmer Johnson",
+    region: "United States",
+    regionEvidence:
+      "Listing pages describe Palmer Johnson as an American shipyard (checked 2026-12-05).",
+  },
 ];
 
 /**
@@ -197,7 +265,8 @@ export const RESEARCH_CANDIDATES: ResearchCandidate[] = [
         amount: 20_995_000,
         currency: "USD",
         kind: "advertised-unverified",
-        sourceUrl: "https://www.denisonyachtsales.com/yachts-for-sale/?state=WA",
+        sourceUrl:
+          "https://www.denisonyachtsales.com/yachts-for-sale/?state=WA",
         checkedOn: CHECKED,
         note: "Second broker; the two prices conflict.",
       },
@@ -324,7 +393,8 @@ export const RESEARCH_CANDIDATES: ResearchCandidate[] = [
         amount: 15_500_000,
         currency: "EUR",
         kind: "advertised-unverified",
-        sourceUrl: "https://www.yachtbuyer.com/en-gb/fleet/one-zero-121-numarine",
+        sourceUrl:
+          "https://www.yachtbuyer.com/en-gb/fleet/one-zero-121-numarine",
         checkedOn: CHECKED,
         note: "Listed in euros; keep EUR, do not convert.",
       },
@@ -389,21 +459,24 @@ export const RESEARCH_CANDIDATES: ResearchCandidate[] = [
         amount: 16_250_000,
         currency: "USD",
         kind: "advertised-unverified",
-        sourceUrl: "https://www.jamesedition.com/yachts/rmk_marine/120/rmk-marine-120-17885137",
+        sourceUrl:
+          "https://www.jamesedition.com/yachts/rmk_marine/120/rmk-marine-120-17885137",
         checkedOn: CHECKED,
       },
       {
         amount: 20_200_000,
         currency: "USD",
         kind: "advertised-unverified",
-        sourceUrl: "https://denisonyachtsales.com/yachts-for-sale/seven-seas-121-rmk-marine",
+        sourceUrl:
+          "https://denisonyachtsales.com/yachts-for-sale/seven-seas-121-rmk-marine",
         checkedOn: CHECKED,
       },
       {
         amount: 13_900_000,
         currency: "EUR",
         kind: "advertised-unverified",
-        sourceUrl: "https://www.yachtbuyer.com/en-us/rmk-marine/for-sale/seven-seas-989c18e6",
+        sourceUrl:
+          "https://www.yachtbuyer.com/en-us/rmk-marine/for-sale/seven-seas-989c18e6",
         checkedOn: CHECKED,
         note: "Page headed 'Listing Ended (March 2026)'.",
       },
@@ -467,7 +540,8 @@ export const RESEARCH_CANDIDATES: ResearchCandidate[] = [
         amount: 11_950_000,
         currency: "USD",
         kind: "advertised-unverified",
-        sourceUrl: "https://www.worthavenueyachts.com/yachts-for-sale/wreckless/",
+        sourceUrl:
+          "https://www.worthavenueyachts.com/yachts-for-sale/wreckless/",
         checkedOn: CHECKED,
         note: "Same price across several broker pages per search summary.",
       },
@@ -523,7 +597,8 @@ export const RESEARCH_CANDIDATES: ResearchCandidate[] = [
         amount: 8_700_000,
         currency: "USD",
         kind: "advertised-unverified",
-        sourceUrl: "https://www.worthavenueyachts.com/yachts-for-sale/back-9-and-a-half/",
+        sourceUrl:
+          "https://www.worthavenueyachts.com/yachts-for-sale/back-9-and-a-half/",
         checkedOn: CHECKED,
       },
       {
@@ -581,7 +656,11 @@ export const RESEARCH_CANDIDATES: ResearchCandidate[] = [
     namePrivate: null,
     modelPrivate: "Benetti 120",
     modelOnly: true,
-    suppliedPrice: { amount: 5_486_250, amountHigh: 8_095_360, currency: "USD" },
+    suppliedPrice: {
+      amount: 5_486_250,
+      amountHigh: 8_095_360,
+      currency: "USD",
+    },
     observedPrices: [
       {
         amount: 5_486_250,
@@ -637,7 +716,8 @@ export const RESEARCH_CANDIDATES: ResearchCandidate[] = [
         amount: 2_850_000,
         currency: "USD",
         kind: "advertised-unverified",
-        sourceUrl: "https://www.yatco.com/yacht/120-08-louisbourg-motor-yacht-2004-416190/",
+        sourceUrl:
+          "https://www.yatco.com/yacht/120-08-louisbourg-motor-yacht-2004-416190/",
         checkedOn: CHECKED,
         note: "Also on an HMY page.",
       },
@@ -645,7 +725,8 @@ export const RESEARCH_CANDIDATES: ResearchCandidate[] = [
         amount: 4_500_000,
         currency: "USD",
         kind: "advertised-unverified",
-        sourceUrl: "https://boatinternational.com/yachts-for-sale/touch-louisbourg-2004",
+        sourceUrl:
+          "https://boatinternational.com/yachts-for-sale/touch-louisbourg-2004",
         checkedOn: CHECKED,
         note: "Other pages show $3.45M to $4.9M; the prices conflict and some may be historical.",
       },
@@ -709,7 +790,8 @@ export const RESEARCH_CANDIDATES: ResearchCandidate[] = [
         amount: 1_300_000,
         currency: "USD",
         kind: "advertised-unverified",
-        sourceUrl: "https://www.denisonyachtsales.com/yachts-for-sale/120-stardust-cruisers",
+        sourceUrl:
+          "https://www.denisonyachtsales.com/yachts-for-sale/120-stardust-cruisers",
         checkedOn: CHECKED,
         note: "Single broker page.",
       },
@@ -745,4 +827,5 @@ export const RESEARCH_CANDIDATES: ResearchCandidate[] = [
       proposedPublic: null,
     },
   },
+  ...OWNING_RESEARCH_CANDIDATES,
 ];
