@@ -55,6 +55,11 @@
           "date": "2026-12-12",
           "gsc_data_through": "2026-12-09",
           "note": "only 3 days post-merge; 10M yachts pos 13.8 (13 imp, base 17.1), 10M yacht 15 (2 imp), 25M yacht 10.3 (9 imp, base 9.5), 5M guide first click ('what does a 5 million dollar yacht look like', pos 11). Too early to conclude; re-read ~2026-12-18+"
+        },
+        {
+          "date": "2026-12-15",
+          "gsc_data_through": "2026-12-12",
+          "note": "6 days post-merge: 10M yachts pos 14.2 (17 imp, base 17.1); 10M yacht pos 10.75 (4 imp, base 12.6, first-page edge); 25M yacht pos 9.25 (8 imp, base 9.5). Direction positive but small samples; site-wide avg position drifted 44->48-51 (long-tail impressions), clicks Dec10-12: 0,1,1. Next read ~2026-12-21+ (14 days post-merge)."
         }
       ]
     },
