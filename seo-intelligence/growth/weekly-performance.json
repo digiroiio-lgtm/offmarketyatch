@@ -118,6 +118,70 @@
         ]
       },
       "limitations": "low volume; no lead DB/CRM; no language split (DE pages had 64 impr DE); AI visibility not measured"
+    },
+    {
+      "date": "2026-12-16",
+      "gsc_7d": {
+        "period": "12-09..12-15",
+        "clicks": 5,
+        "impressions": 3231,
+        "ctr": 0.0015,
+        "position": 50.1,
+        "prev": {
+          "clicks": 17,
+          "impressions": 4281,
+          "ctr": 0.004,
+          "position": 44.2
+        }
+      },
+      "gsc_28d": {
+        "period": "11-18..12-15",
+        "clicks": 35,
+        "impressions": 13227,
+        "ctr": 0.0026,
+        "position": 45.8,
+        "prev": {
+          "clicks": 16,
+          "impressions": 4367,
+          "ctr": 0.0037,
+          "position": 48.5
+        }
+      },
+      "countries_28d": {
+        "usa": [
+          14,
+          8320
+        ],
+        "gbr": [
+          2,
+          2085
+        ],
+        "deu": [
+          2,
+          465
+        ],
+        "aus": [
+          4,
+          92
+        ]
+      },
+      "ga4_28d_sessions": {
+        "direct": 153,
+        "organic_search": 81,
+        "ai_assistant": 18
+      },
+      "direct_engaged": 19,
+      "ga4_events_28d": {
+        "view_request_access": 51,
+        "request_access_click": 39,
+        "request_access_started": 14,
+        "request_access_completed": 7,
+        "generate_lead": 7,
+        "click_phone": 2
+      },
+      "ga4_key_events": 0,
+      "notes": "Direct sessions 54->153 with only 19 engaged (12%): likely bot/low-quality traffic (unverified). DE pages /de/* now get impressions (465 DE). 1st page: 10M guide pos 13.2, 5M guide pos 11.6, 25M guide pos 12.5.",
+      "limitations": "low volume; no lead DB; no AI visibility measurement"
     }
   ]
 }

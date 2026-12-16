@@ -70,6 +70,14 @@
       "status": "open",
       "source_task": "competitive",
       "impact": "medium"
+    },
+    {
+      "id": "growth-004",
+      "title": "Investigate Direct traffic spike (54->153 sessions, 12% engaged): likely bots; consider GA4 bot filter / exclude from lead KPI",
+      "impact": "medium",
+      "effort": "low",
+      "risk": "low",
+      "status": "open - owner/analytics"
     }
   ]
 }
