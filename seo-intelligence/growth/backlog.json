@@ -73,11 +73,11 @@
     },
     {
       "id": "growth-004",
-      "title": "Investigate Direct traffic spike (54->153 sessions, 12% engaged): likely bots; consider GA4 bot filter / exclude from lead KPI",
+      "title": "Direct traffic spike CONFIRMED bot-like: ~102 Singapore sessions, 0 engaged, mostly Windows/Chrome, one session per /de/* URL, ~5s, on 12-07..12-12",
       "impact": "medium",
       "effort": "low",
       "risk": "low",
-      "status": "open - owner/analytics"
+      "status": "open - owner: GA4 exclusion + Vercel bot protection"
     }
   ]
 }
