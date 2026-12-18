@@ -29,7 +29,7 @@
       "score": 72,
       "effort": "medium",
       "risk": "low",
-      "status": "open",
+      "status": "largely delivered by PR #31/#41/#42 (5M/10M/25M guides); measure to 2026-12-29/2027-01-05, no new work",
       "source_task": "competitive",
       "impact": "medium",
       "confidence": "medium"
@@ -40,7 +40,7 @@
       "score": 66,
       "effort": "medium",
       "risk": "low",
-      "status": "open",
+      "status": "partly delivered (length-tier pages live); measure, then consider cost/price context sections",
       "source_task": "competitive",
       "impact": "medium",
       "confidence": "medium"
@@ -51,7 +51,7 @@
       "score": 64,
       "effort": "medium",
       "risk": "low",
-      "status": "open",
+      "status": "open - head page 'off market yachts for sale' unstable pos 15-32",
       "source_task": "competitive",
       "impact": "medium",
       "confidence": "medium"
@@ -132,5 +132,5 @@
       "status": "open - owner"
     }
   ],
-  "updated_at": "2026-12-06"
+  "updated_at": "2026-12-18"
 }

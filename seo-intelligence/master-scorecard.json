@@ -11,9 +11,9 @@
       "note": "28d clicks 35 vs 16; 7d dip; key events still 0; direct traffic anomaly"
     },
     "competitive": {
-      "score": 58,
-      "date": "2026-12-04",
-      "note": "baseline; thin evidence, fetch limits"
+      "score": 60,
+      "date": "2026-12-18",
+      "note": "2nd run; thin competitor evidence (fetch blocked); site coverage improved"
     },
     "authority": {
       "score": 39.3,

@@ -29,5 +29,13 @@
       "serp": "no confidentiality-specific results",
       "action": "DE page is first-wave localisation; test"
     }
+  ],
+  "history": [
+    {
+      "date": "2026-12-18",
+      "gsc_window": "2026-11-18..2026-12-15",
+      "note": "10M cluster stable pos 11-17 (82 impr '10 million dollar yachts'); '100 foot yacht for sale' 61 impr pos 40.7, '100 ft yacht for sale' 78 impr pos 42.1 (pos improved from ~45); 'off market yachts for sale' 31 impr pos 32.4 (was 15.5 on a 44-impr sample, volatile, tiny n); first DE query hit ('yacht kaufen luxus', 1 click).",
+      "site_coverage": "Budget guides (5M/10M/25M), length-tier pages (60-80/80-100/100-130/130-165 ft), DE wave and off-market guides now live; competitive value now = measurement, not new pages"
+    }
   ]
 }
