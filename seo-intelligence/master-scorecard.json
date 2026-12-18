@@ -2,8 +2,8 @@
   "tasks": {
     "technical": {
       "score": 100,
-      "date": "2026-12-15",
-      "note": "CWV/GSC sitemap unmeasured"
+      "date": "2026-12-18",
+      "note": "CWV/GSC sitemap unmeasured; tech-006 lead delivery open (owner action)"
     },
     "growth": {
       "score": 38,
@@ -21,5 +21,5 @@
       "note": "baseline; entity 25, GEO 30"
     }
   },
-  "updated_at": "2026-12-16"
+  "updated_at": "2026-12-18"
 }

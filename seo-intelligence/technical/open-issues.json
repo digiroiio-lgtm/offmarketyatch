@@ -19,7 +19,7 @@
       "title": "Next 16 typegen: `tsc --noEmit` fails on clean checkout until `next build` generates PageProps/RouteContext types",
       "action": "Run tsc after build in QA order",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-18"
     },
     {
       "id": "tech-003",
@@ -27,7 +27,7 @@
       "severity": "minor",
       "title": "2 unused-var lint warnings in public/omy-ga4-values.js (analytics file, out of auto-fix scope)",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-18"
     },
     {
       "id": "tech-004",
@@ -46,6 +46,14 @@
       "first_seen": "2026-12-06",
       "resolved_by": "PR #37 merged by owner approval",
       "resolved_at": "2026-12-06"
+    },
+    {
+      "id": "tech-006",
+      "status": "open",
+      "severity": "critical",
+      "title": "Owner reports contact/lead forms not arriving (site shows 'request received'); code unchanged since Oct; Formspree-side delivery suspected (quota/spam/verification)",
+      "action": "Owner to check Formspree submissions (incl. spam), quota, notification email; AOGE cannot access Formspree/Vercel logs",
+      "first_seen": "2026-12-17"
     }
   ]
 }

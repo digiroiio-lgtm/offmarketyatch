@@ -60,6 +60,11 @@
           "date": "2026-12-15",
           "gsc_data_through": "2026-12-12",
           "note": "6 days post-merge: 10M yachts pos 14.2 (17 imp, base 17.1); 10M yacht pos 10.75 (4 imp, base 12.6, first-page edge); 25M yacht pos 9.25 (8 imp, base 9.5). Direction positive but small samples; site-wide avg position drifted 44->48-51 (long-tail impressions), clicks Dec10-12: 0,1,1. Next read ~2026-12-21+ (14 days post-merge)."
+        },
+        {
+          "date": "2026-12-18",
+          "gsc_data_through": "2026-12-16",
+          "note": "~9 days post-merge: 10M yachts pos 16.4 (28 imp, base 17.1; flat vs 14.2 last read), 10M yacht 10.7 (3 imp), 25M yacht 9.0 (3 imp), homepage 'off market yachts for sale' 8.1 (1 click/8 imp). Clicks Dec 11-16: 1,1,1,2,2,2 (up from 0-1/day). First German click (/de/megayacht-kaufen, 'yacht kaufen luxus', pos 41). Mixed/neutral on rankings; wait to ~2027-01-04 for verdict."
         }
       ]
     },
