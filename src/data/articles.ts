@@ -1259,6 +1259,9 @@ export const ALL_ARTICLES: Article[] = [
     inventoryLinks: [
       { href: "/superyachts-for-sale", label: "Superyachts for sale" },
       { href: "/yachts-for-sale-10-million-25-million", label: "$10M – $25M opportunities" },
+      { href: "/benetti-yachts-for-sale", label: "Benetti yachts for sale" },
+      { href: "/feadship-yachts-for-sale", label: "Feadship yachts for sale" },
+      { href: "/lurssen-yachts-for-sale", label: "Lürssen yachts for sale" },
     ],
   },
 
@@ -1400,6 +1403,7 @@ export const ALL_ARTICLES: Article[] = [
       { href: "/yachts-for-sale-under-10-million", label: "Yachts for sale under $10M" },
       { href: "/yachts-for-sale-10-million-25-million", label: "$10M – $25M opportunities" },
       { href: "/yachts-for-sale-100-130-feet", label: "100–130 ft opportunities" },
+      { href: "/benetti-yachts-for-sale", label: "Benetti yachts for sale" },
       { href: "/request-private-access", label: "Register your criteria" },
     ],
     inventoryPreview: {
@@ -1717,6 +1721,9 @@ export const ALL_ARTICLES: Article[] = [
         href: "/superyachts-for-sale",
         label: "Superyachts for sale",
       },
+      { href: "/benetti-yachts-for-sale", label: "Benetti yachts for sale" },
+      { href: "/feadship-yachts-for-sale", label: "Feadship yachts for sale" },
+      { href: "/lurssen-yachts-for-sale", label: "Lürssen yachts for sale" },
       {
         href: "/request-private-access",
         label: "Register your criteria",
@@ -1834,6 +1841,9 @@ export const ALL_ARTICLES: Article[] = [
     inventoryLinks: [
       { href: "/superyachts-for-sale", label: "Superyachts for sale" },
       { href: "/mega-yachts-for-sale", label: "Mega yachts for sale" },
+      { href: "/benetti-yachts-for-sale", label: "Benetti yachts for sale" },
+      { href: "/feadship-yachts-for-sale", label: "Feadship yachts for sale" },
+      { href: "/lurssen-yachts-for-sale", label: "Lürssen yachts for sale" },
     ],
   },
 
