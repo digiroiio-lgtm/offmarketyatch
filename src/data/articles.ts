@@ -1220,15 +1220,15 @@ export const ALL_ARTICLES: Article[] = [
           columns: ["Cost item", "Published range", "Basis", "Source type"],
           rows: [
             ["Total annual running cost", "10–15%, up to 10–25%", "Of purchase price per year", "Broker and trade guides"],
-            ["Crew", "30–40%", "Of the annual operating budget", "Trade press"],
-            ["Maintenance", "2–4% to 10%", "Of vessel value per year", "Broker and trade guides"],
-            ["Hull insurance", "0.75–2%, up to 1–5%", "Of insured value per year", "Insurance broker and trade guides"],
+            ["Crew", "Largest single cost line (no consistent percentage published)", "Of the annual operating budget", "Broker and trade guides"],
+            ["Maintenance", "2–10%, rising with age", "Of vessel value or purchase price per year", "Broker and trade guides"],
+            ["Hull insurance", "0.75–5% (about 1.5% typical, higher in storm zones)", "Of insured hull value per year", "Insurance broker and trade guides"],
           ],
           note:
             "These are rules of thumb from broker and publisher content, not audited data, and the sources disagree with each other. Use them as a planning range, not a quote. Dockage, fuel, management fees and refit reserve vary too much by yacht and cruising area to give a sourced range here.",
         },
         paragraphs: [
-          "Several broker and trade guides put total annual running cost at roughly 10–15% of a yacht's purchase price, and some go as high as 25%. Some guides call the ten percent rule unreliable and say it understates costs on larger vessels.",
+          "Several broker and trade guides put total annual running cost at roughly 10–15% of a yacht's purchase price, and some go as high as 25%. Some guides call the ten percent rule unreliable, because a yacht's market value and its running cost are not directly linked.",
           "The sources disagree most on maintenance and insurance, where published ranges differ several-fold. Age, class, cruising area and use (private or charter) account for much of the gap, which is why a budget built from a real survey and a management quote is worth more than any percentage.",
         ],
       },
@@ -1281,12 +1281,11 @@ export const ALL_ARTICLES: Article[] = [
         { label: "Yachtbuyer: custom yachts, key running costs", url: "https://www.yachtbuyer.com/en-us/advice/custom-yachts-key-running-costs" },
         { label: "Superyacht News: what it really costs to run a superyacht", url: "https://www.superyachtnews.com/owner/what-it-really-costs-to-run-a-superyacht" },
         { label: "BOAT International: hidden costs of owning a superyacht", url: "https://www.boatinternational.com/yachts/luxury-yacht-advice/hidden-costs-owning-superyacht-yacht-maintenance-insurance-docking" },
-        { label: "Yatco: yacht maintenance cost", url: "https://www.yatco.com/yacht-maintenance-cost/" },
         { label: "The Luxury Playbook: costs and expenses of yacht maintenance and operation", url: "https://theluxuryplaybook.com/costs-and-expenses-of-yacht-maintenance-and-operation/" },
         { label: "Sun Coast Insurance: how much does yacht insurance cost", url: "https://www.suncoastinsurance.com/blog/how-much-does-yacht-insurance-cost" },
       ],
       notes: [
-        "The ranges are rules of thumb collected in December 2026 from the publications above, mostly from search-result summaries rather than the full pages. They are not audited figures, the sources conflict, and they should be re-checked against each page before relying on them.",
+        "The ranges are rules of thumb taken from the publications above and checked against the pages in December 2026. They are not audited figures and the sources do not agree with each other.",
       ],
     },
     inventoryLinks: [
