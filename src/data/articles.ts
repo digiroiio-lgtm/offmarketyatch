@@ -1151,7 +1151,7 @@ export const ALL_ARTICLES: Article[] = [
     hub: "budget",
     readingMinutes: 7,
     published: "2026-08-11",
-    updated: "2026-11-27",
+    updated: "2026-12-18",
     keyTakeaway:
       "A used superyacht typically costs $5 million to $15 million at 100 to 130 feet, $10 million to $30 million at 130 to 165 feet, and $25 million to $80 million at 165 to 200 feet. Budget roughly ten percent of the purchase price each year to run it, with crew the largest cost.",
     intro: [
@@ -1214,6 +1214,25 @@ export const ALL_ARTICLES: Article[] = [
         ],
       },
       {
+        heading: "What published sources say about running costs",
+        table: {
+          caption: "Running-cost rules of thumb published by brokers and trade press",
+          columns: ["Cost item", "Published range", "Basis", "Source type"],
+          rows: [
+            ["Total annual running cost", "10–15%, up to 10–25%", "Of purchase price per year", "Broker and trade guides"],
+            ["Crew", "Largest single cost line (no consistent percentage published)", "Of the annual operating budget", "Broker and trade guides"],
+            ["Maintenance", "2–10%, rising with age", "Of vessel value or purchase price per year", "Broker and trade guides"],
+            ["Hull insurance", "0.75–5% (about 1.5% typical, higher in storm zones)", "Of insured hull value per year", "Insurance broker and trade guides"],
+          ],
+          note:
+            "These are rules of thumb from broker and publisher content, not audited data, and the sources disagree with each other. Use them as a planning range, not a quote. Dockage, fuel, management fees and refit reserve vary too much by yacht and cruising area to give a sourced range here.",
+        },
+        paragraphs: [
+          "Several broker and trade guides put total annual running cost at roughly 10–15% of a yacht's purchase price, and some go as high as 25%. Some guides call the ten percent rule unreliable, because a yacht's market value and its running cost are not directly linked.",
+          "The sources disagree most on maintenance and insurance, where published ranges differ several-fold. Age, class, cruising area and use (private or charter) account for much of the gap, which is why a budget built from a real survey and a management quote is worth more than any percentage.",
+        ],
+      },
+      {
         heading: "The costs buyers underestimate",
         paragraphs: [
           "Refit is the big one. A major refit on a 150 foot yacht — paint, interior, machinery survey items — comfortably reaches seven figures, and it arrives on a five-to-eight-year cycle whether or not it has been budgeted for.",
@@ -1256,6 +1275,19 @@ export const ALL_ARTICLES: Article[] = [
       "how-to-buy-a-10-million-dollar-yacht",
       "private-yacht-acquisition-guide",
     ],
+    sources: {
+      links: [
+        { label: "Fraser Yachts: hidden costs in yacht ownership", url: "https://www.fraseryachts.com/en/hidden-costs-in-yacht-ownership/" },
+        { label: "Yachtbuyer: custom yachts, key running costs", url: "https://www.yachtbuyer.com/en-us/advice/custom-yachts-key-running-costs" },
+        { label: "Superyacht News: what it really costs to run a superyacht", url: "https://www.superyachtnews.com/owner/what-it-really-costs-to-run-a-superyacht" },
+        { label: "BOAT International: hidden costs of owning a superyacht", url: "https://www.boatinternational.com/yachts/luxury-yacht-advice/hidden-costs-owning-superyacht-yacht-maintenance-insurance-docking" },
+        { label: "The Luxury Playbook: costs and expenses of yacht maintenance and operation", url: "https://theluxuryplaybook.com/costs-and-expenses-of-yacht-maintenance-and-operation/" },
+        { label: "Sun Coast Insurance: how much does yacht insurance cost", url: "https://www.suncoastinsurance.com/blog/how-much-does-yacht-insurance-cost" },
+      ],
+      notes: [
+        "The ranges are rules of thumb taken from the publications above and checked against the pages in December 2026. They are not audited figures and the sources do not agree with each other.",
+      ],
+    },
     inventoryLinks: [
       { href: "/superyachts-for-sale", label: "Superyachts for sale" },
       { href: "/yachts-for-sale-10-million-25-million", label: "$10M – $25M opportunities" },
