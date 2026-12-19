@@ -1,41 +1,19 @@
 import type { Metadata } from "next";
-import { canonical, SITE } from "@/lib/site";
+import { breadcrumbSchema, pageMetadata } from "@/lib/seo";
 import LocaleLink from "@/components/LocaleLink";
 import PageHero from "@/components/PageHero";
 import Breadcrumb from "@/components/Breadcrumb";
 import SchemaOrg from "@/components/SchemaOrg";
 
-export const metadata: Metadata = {
-  title: { absolute: "Global Yacht Shows & Yachting Events 2026–2028" },
+export const metadata: Metadata = pageMetadata({
+  title: "Global Yacht Shows & Yachting Events 2026–2028",
+  absoluteTitle: true,
   description:
     "The key yacht shows and events for buyers and sellers: Monaco Yacht Show, FLIBS, Cannes, Dubai and Palm Beach, where private off-market deals are made.",
-  alternates: {
-    canonical: canonical("/yacht-shows"),
-  },
-  openGraph: {
-    url: canonical("/yacht-shows"),
-    title: "Global Yacht Shows & Yachting Events 2026–2028",
-    description:
-      "Monaco Yacht Show, FLIBS, Cannes, Dubai, Palm Beach — where qualified buyers and off-market deal flow converge.",
-    images: [{ url: "/og-default.jpg", width: 1200, height: 630, alt: "OffMarketYacht.com" }],
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Global Yacht Shows & Yachting Events 2026–2028",
-    description:
-      "Where global yacht deals, UHNW buyers, and off-market opportunities converge. Private deal flow runs ahead of the public event calendar.",
-    images: ["/og-default.jpg"],
-  },
-};
+  path: "/yacht-shows",
+});
 
-const breadcrumbSchema = {
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  itemListElement: [
-    { "@type": "ListItem", position: 1, name: "Home", item: SITE.url },
-    { "@type": "ListItem", position: 2, name: "Global Yacht Shows", item: canonical("/yacht-shows") },
-  ],
-};
+const showsBreadcrumb = breadcrumbSchema([{ name: "Global Yacht Shows", path: "/yacht-shows" }]);
 
 const showsATier = [
   {
@@ -176,7 +154,7 @@ const eventSchemas = showsATier.map((s) => ({
 export default function YachtShowsPage() {
   return (
     <>
-      <SchemaOrg schema={[breadcrumbSchema, ...eventSchemas]} />
+      <SchemaOrg schema={[showsBreadcrumb, ...eventSchemas]} />
       <Breadcrumb items={[{ label: "Global Yacht Shows" }]} />
 
       <PageHero
