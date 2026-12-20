@@ -362,7 +362,7 @@ export const SEGMENT_PAGES: LandingPage[] = [
       { href: "/luxury-yachts-for-sale", label: "Luxury Yachts" },
       {
         href: "/private-market-intelligence/how-to-buy-a-10-million-dollar-yacht",
-        label: "Guide: 10 Million Dollar Yachts",
+        label: "Guide: How to Buy a 10 Million Dollar Yacht",
       },
       {
         href: "/private-market-intelligence/buying-a-refitted-superyacht",
@@ -389,6 +389,22 @@ export const SEGMENT_PAGES: LandingPage[] = [
     inventoryHeading: "Opportunities between $10M and $25M",
     emptyMessage:
       "Nothing is currently published in this bracket. Much of it never is — submit your criteria and we will approach the market directly.",
+    keyTakeaway:
+      "A yacht priced between $10 million and $25 million is typically 120 to 165 feet, run by 8 to 12 permanent crew. Annual running costs are conventionally around ten percent of value, roughly $1 million to $2.5 million. Most are held through a company, and diligence usually takes four to eight weeks.",
+    table: {
+      caption: "What a $10M–$25M yacht typically involves",
+      columns: ["Item", "Typical at $10M–$25M"],
+      rows: [
+        ["Length", "Roughly 120–165 ft"],
+        ["Permanent crew", "8–12"],
+        ["Annual running cost", "Around 10% of value, about $1M–$2.5M"],
+        ["Ownership", "Usually a special purpose vehicle; may be a share sale"],
+        ["Diligence", "Typically 4–8 weeks from accepted offer to closing"],
+        ["Deposit", "Around 10% in escrow on signing the memorandum of agreement"],
+      ],
+      note:
+        "Indicative only. Builder, age, refit history and flag move any individual yacht within these ranges.",
+    },
     answers: [
       {
         question: "What do you get for $10 to $25 million?",
@@ -430,6 +446,7 @@ export const SEGMENT_PAGES: LandingPage[] = [
     ],
     related: [
       { href: "/yachts-for-sale-under-10-million", label: "Under $10M" },
+      { href: "/yachts-for-sale-100-130-feet", label: "100–130 ft" },
       { href: "/superyachts-for-sale-over-25-million", label: "Over $25M" },
       { href: "/yachts-for-sale-130-165-feet", label: "130–165 ft" },
       { href: "/superyachts-for-sale", label: "Superyachts for Sale" },
@@ -649,8 +666,9 @@ export const SEGMENT_PAGES: LandingPage[] = [
     ],
     related: [
       { href: "/yachts-for-sale-60-80-feet", label: "60–80 ft" },
-      { href: "/yachts-for-sale-100-130-feet", label: "100–130 ft" },
+      { href: "/yachts-for-sale-100-130-feet", label: "100 ft and larger: 100–130 ft" },
       { href: "/yachts-for-sale-under-5-million", label: "Under $5M" },
+      { href: "/yachts-for-sale-under-10-million", label: "Under $10M" },
       { href: "/motor-yachts-for-sale", label: "Motor Yachts" },
       { href: "/yachts-for-sale-florida", label: "Florida" },
     ],
@@ -714,9 +732,10 @@ export const SEGMENT_PAGES: LandingPage[] = [
     ],
     related: [
       { href: "/yachts-for-sale-130-165-feet", label: "130–165 ft" },
-      { href: "/yachts-for-sale-80-100-feet", label: "80–100 ft" },
+      { href: "/yachts-for-sale-80-100-feet", label: "Under 100 ft: 80–100 ft" },
       { href: "/superyachts-for-sale", label: "Superyachts for Sale" },
       { href: "/yachts-for-sale-under-10-million", label: "Under $10M" },
+      { href: "/yachts-for-sale-10-million-25-million", label: "$10M – $25M" },
       {
         href: "/private-market-intelligence/how-to-buy-a-10-million-dollar-yacht",
         label: "Guide: 10 Million Dollar Yachts",
@@ -1008,6 +1027,8 @@ export const SEGMENT_PAGES: LandingPage[] = [
     inventoryHeading: "Multihull opportunities",
     emptyMessage:
       "No catamaran opportunities are currently published. Register your criteria — sail or power, length, use and budget — and we will search the private market directly.",
+    keyTakeaway:
+      "A large catamaran gives more living space per foot, sits level at anchor and draws less water than a monohull. The trade-offs are beam, which limits some marinas and haul-out yards, and a thin second-hand market at larger sizes. Above roughly 70 feet most run with a small professional crew of two to four.",
     answers: [
       {
         question: "Why buy a catamaran instead of a monohull?",
@@ -1052,6 +1073,7 @@ export const SEGMENT_PAGES: LandingPage[] = [
       { href: "/yachts-for-sale-caribbean", label: "Caribbean" },
       { href: "/yachts-for-sale-under-5-million", label: "Under $5M" },
       { href: "/yachts-for-sale-80-100-feet", label: "80–100 ft" },
+      { href: "/motor-yachts-for-sale", label: "Motor Yachts" },
       { href: "/private-market-intelligence/yacht-survey-and-sea-trial-explained", label: "Survey & Sea Trial" },
     ],
     breadcrumb: [{ label: "Catamarans for Sale" }],

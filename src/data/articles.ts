@@ -1544,6 +1544,7 @@ export const ALL_ARTICLES: Article[] = [
     ],
     related: [
       "how-to-buy-a-10-million-dollar-yacht",
+      "how-to-buy-a-25-million-dollar-yacht",
       "yacht-survey-and-sea-trial-explained",
       "buying-a-refitted-superyacht",
     ],
@@ -1712,6 +1713,14 @@ export const ALL_ARTICLES: Article[] = [
       {
         href: "/yachts-for-sale-10-million-25-million",
         label: "$10M – $25M opportunities",
+      },
+      {
+        href: "/superyachts-for-sale-over-25-million",
+        label: "Superyachts over $25M",
+      },
+      {
+        href: "/yachts-for-sale-130-165-feet",
+        label: "130–165 ft opportunities",
       },
       {
         href: "/superyachts-for-sale",
