@@ -69,6 +69,14 @@
       "scope": "1 new commit (#36, 6 listings); lint/tsc/build/confidentiality; local crawl 153 URLs; live sample 8/8 200; GSC watch queries",
       "deductions": {},
       "notes": "NO MATERIAL CHANGE; CWV/GSC sitemap unmeasured; lead delivery issue reported by owner 2026-12-17 (Formspree side suspected, not verifiable by AOGE)"
+    },
+    {
+      "date": "2026-12-21",
+      "score": 100,
+      "previous": 100,
+      "scope": "3 commits since 12-18 (#43 earlier; #46 central metadata for yacht-shows/mox-yacht, #47 internal links + answer blocks); lint/tsc/build/confidentiality; local crawl 153 URLs; live sample 10/10 200; GSC daily trend",
+      "deductions": {},
+      "notes": "No new defects. og:type + BreadcrumbList gaps on /yacht-shows and /partners/mox-yacht closed by #46 (owner-approved, live-verified). Crawl flags ~104 links to intentionally noindex DE draft pages (informational, by design). GSC: impressions ~600/day -> ~280/day from 12-16, avg position 45->60; no site fault found (all 200, indexable) -> watch, likely SERP volatility. tech-006 still open (owner action)."
     }
   ]
 }

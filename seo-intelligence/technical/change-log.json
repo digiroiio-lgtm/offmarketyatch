@@ -90,6 +90,23 @@
       "deploy": "success",
       "smoke": "6 new listing pages 200 with POTENTIAL OPPORTUNITY badge; listing index 200; in listings sitemap",
       "note": "inventory change, owner-approved; no seller/broker contact by AOGE"
+    },
+    {
+      "date": "2026-12-20",
+      "pr": 46,
+      "title": "yacht-shows + mox-yacht via central pageMetadata/breadcrumbSchema (og:type, BreadcrumbList)",
+      "status": "merged (owner-approved)",
+      "deploy": "success",
+      "smoke": "both URLs 200; og:type + BreadcrumbList present live"
+    },
+    {
+      "date": "2026-12-20",
+      "pr": 47,
+      "title": "Internal links, 10M-25M/catamaran answer blocks, 100ft page roles (no title/H1/description changes)",
+      "status": "merged (owner-approved)",
+      "deploy": "success",
+      "smoke": "4 changed URLs 200; new table live on 10M-25M",
+      "measurement": "verdict ~2027-01-04"
     }
   ]
 }
