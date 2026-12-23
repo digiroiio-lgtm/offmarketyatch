@@ -320,20 +320,100 @@ async function forwardToFormspree(lead: StoredLead, userAgent?: string): Promise
   }
 }
 
+/**
+ * Second notification channel: a plain-text email straight to the team, so a
+ * lead never depends on Formspree's spam filter alone. Uses Resend's REST API
+ * (no extra dependency). Resolves `null` when not configured, otherwise whether
+ * the email was accepted.
+ *
+ * Env: RESEND_API_KEY, LEAD_NOTIFY_TO (comma-separated), LEAD_NOTIFY_FROM
+ * (a sender on a domain verified in Resend).
+ */
+async function forwardToEmail(lead: StoredLead): Promise<boolean | null> {
+  const apiKey = process.env.RESEND_API_KEY;
+  const to = (process.env.LEAD_NOTIFY_TO ?? "")
+    .split(",")
+    .map((address) => address.trim())
+    .filter(Boolean);
+  if (!apiKey || to.length === 0) return null;
+
+  const lines = [
+    `Type: ${KIND_LABELS[lead.kind]}`,
+    `Lead ID: ${lead.id}`,
+    `Received: ${lead.receivedAt}`,
+    "",
+    `Name: ${lead.contact.name}`,
+    `Email: ${lead.contact.email}`,
+    `Phone: ${lead.contact.phone}`,
+  ];
+  if (lead.contact.country) lines.push(`Country: ${lead.contact.country}`);
+  if (lead.contact.preferredContact) lines.push(`Preferred contact: ${lead.contact.preferredContact}`);
+  if (lead.contact.company) lines.push(`Company: ${lead.contact.company}`);
+  if (lead.listingReference) lines.push(`Listing: ${lead.listingReference}`);
+  if (lead.sourceUrl) lines.push(`Source: ${lead.sourceUrl}`);
+  const answers = Object.entries(lead.answers);
+  if (answers.length > 0) {
+    lines.push("", "Answers:");
+    for (const [key, value] of answers) lines.push(`- ${key}: ${value}`);
+  }
+
+  try {
+    const response = await fetch("https://api.resend.com/emails", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        Authorization: `Bearer ${apiKey}`,
+      },
+      body: JSON.stringify({
+        from: process.env.LEAD_NOTIFY_FROM ?? "OffMarketYacht <onboarding@resend.dev>",
+        to,
+        reply_to: lead.contact.email,
+        subject: `[OffMarketYacht] ${KIND_LABELS[lead.kind]}${
+          lead.listingReference ? ` — ${lead.listingReference}` : ""
+        }`,
+        text: lines.join("\n"),
+      }),
+      signal: AbortSignal.timeout(8000),
+    });
+    if (!response.ok) {
+      console.error(
+        JSON.stringify({
+          event: "lead_email_failed",
+          id: lead.id,
+          status: response.status,
+          body: (await response.text().catch(() => "")).slice(0, 300),
+        })
+      );
+      return false;
+    }
+    return true;
+  } catch (error) {
+    console.error(
+      JSON.stringify({
+        event: "lead_email_error",
+        id: lead.id,
+        message: error instanceof Error ? error.message : "unknown",
+      })
+    );
+    return false;
+  }
+}
+
 export async function persistLead(lead: StoredLead, userAgent?: string): Promise<void> {
   console.info(JSON.stringify({ event: "lead_received", lead }));
 
   buffer.unshift(lead);
   if (buffer.length > MAX_BUFFERED_LEADS) buffer.length = MAX_BUFFERED_LEADS;
 
-  const [formspree, webhook] = await Promise.all([
+  const [formspree, webhook, email] = await Promise.all([
     forwardToFormspree(lead, userAgent),
     forwardToWebhook(lead),
+    forwardToEmail(lead),
   ]);
 
   // The in-process buffer is not durable, so if no durable channel accepted
   // the lead, say so rather than confirming a request nobody will see.
-  if (!formspree && webhook !== true) {
+  if (!formspree && webhook !== true && email !== true) {
     throw new Error("lead_delivery_failed");
   }
 

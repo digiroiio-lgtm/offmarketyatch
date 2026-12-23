@@ -106,6 +106,9 @@ and every inventory surface renders a visible disclosure saying so. Set it to
 | `NEXT_PUBLIC_INVENTORY_MODE` | `sample` \| `live`. Drives the visitor-facing disclosure. | `sample` |
 | `ADMIN_USER` / `ADMIN_PASSWORD` | Enables `/admin`. **Admin fails closed** — unset means 404, never a default password. | unset |
 | `LEAD_WEBHOOK_URL` | CRM/Zapier/HubSpot endpoint. Every accepted lead is POSTed here. | unset |
+| `RESEND_API_KEY` | Second lead channel: Resend API key. With `LEAD_NOTIFY_TO` set, every accepted lead is also emailed to the team. | unset |
+| `LEAD_NOTIFY_TO` | Comma-separated recipient addresses for the lead email. | unset |
+| `LEAD_NOTIFY_FROM` | Sender, on a domain verified in Resend (e.g. `OffMarketYacht <leads@yourdomain>`). | `onboarding@resend.dev` (sandbox) |
 | `LEAD_WEBHOOK_TOKEN` | Sent as `Authorization: Bearer` on the webhook. | unset |
 
 ---
