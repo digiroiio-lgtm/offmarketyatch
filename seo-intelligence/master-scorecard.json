@@ -7,8 +7,8 @@
     },
     "growth": {
       "score": 38,
-      "date": "2026-12-16",
-      "note": "28d clicks 35 vs 16; 7d dip; key events still 0; direct traffic anomaly"
+      "date": "2026-12-23",
+      "note": "28d clicks 37 vs 18; 7d dip; key events 0; SG bot continues"
     },
     "competitive": {
       "score": 60,
@@ -21,5 +21,5 @@
       "note": "baseline; entity 25, GEO 30"
     }
   },
-  "updated_at": "2026-12-21"
+  "updated_at": "2026-12-23"
 }

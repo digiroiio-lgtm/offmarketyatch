@@ -182,6 +182,77 @@
       "ga4_key_events": 0,
       "notes": "Direct sessions 54->153 with only 19 engaged (12%): likely bot/low-quality traffic (unverified). DE pages /de/* now get impressions (465 DE). 1st page: 10M guide pos 13.2, 5M guide pos 11.6, 25M guide pos 12.5.",
       "limitations": "low volume; no lead DB; no AI visibility measurement"
+    },
+    {
+      "date": "2026-12-23",
+      "gsc_7d": {
+        "period": "12-16..12-22",
+        "clicks": 5,
+        "impressions": 1761,
+        "ctr": 0.0028,
+        "position": 58.8,
+        "prev": {
+          "clicks": 7,
+          "impressions": 3711,
+          "ctr": 0.0019,
+          "position": 50.4
+        }
+      },
+      "gsc_28d": {
+        "period": "11-25..12-22",
+        "clicks": 37,
+        "impressions": 13518,
+        "ctr": 0.0027,
+        "position": 48.1,
+        "prev": {
+          "clicks": 18,
+          "impressions": 5777,
+          "ctr": 0.0031,
+          "position": 47.8
+        }
+      },
+      "ga4_28d_sessions": {
+        "direct": 158,
+        "organic_search": 84,
+        "ai_assistant": 22
+      },
+      "direct_engaged": 21,
+      "singapore_14d": {
+        "sessions": 96,
+        "engaged": 0
+      },
+      "ga4_events_28d": {
+        "view_request_access": 59,
+        "request_access_click": 47,
+        "request_access_started": 15,
+        "request_access_completed": 8,
+        "generate_lead": 8
+      },
+      "ga4_key_events": 0,
+      "top_pages_28d": {
+        "/": [
+          8,
+          440,
+          36.2
+        ],
+        "10M guide": [
+          4,
+          478,
+          14.4
+        ],
+        "5M guide": [
+          2,
+          37,
+          11.6
+        ],
+        "25M guide": [
+          1,
+          79,
+          12.5
+        ]
+      },
+      "notes": "Bot traffic from Singapore continues (no block applied yet). 7d impressions halved, avg pos 50->59: holiday/long-tail fade, small sample.",
+      "limitations": "low volume; no lead DB; no AI visibility measurement"
     }
   ]
 }
