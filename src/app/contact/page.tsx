@@ -7,6 +7,7 @@ import { breadcrumbSchema, pageMetadata } from "@/lib/seo";
 import { SITE, canonical } from "@/lib/site";
 
 import ContactClient from "./ContactClient";
+import ContactGuide from "./ContactGuide";
 
 export const metadata: Metadata = pageMetadata({
   title: "Contact | Private Yacht Acquisition Enquiries",
@@ -46,6 +47,7 @@ export default function ContactPage() {
       />
 
       <ContactClient />
+      <ContactGuide />
     </>
   );
 }
