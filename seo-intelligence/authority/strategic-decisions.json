@@ -25,7 +25,7 @@
       "implemented": [
         {
           "pr": 41,
-          "status": "draft",
+          "status": "merged",
           "scope": "Florida + mega depth, $5M/$25M internal links, under-$10M detail; DE translation for mega",
           "measure_from": "merge date",
           "window_days": "28-56",
@@ -36,7 +36,11 @@
             "/yachts-for-sale-under-5-million",
             "/yachts-for-sale-10-million-25-million",
             "/superyachts-for-sale-over-25-million"
-          ]
+          ],
+          "merged_at": "2026-12-07",
+          "merge_sha": "d0027fa",
+          "live_verified": "2026-12-24: 7 URLs 200, new sections live (EN + /de/megayacht-kaufen)",
+          "review_window": "2027-01-04..2027-02-01"
         }
       ]
     }
