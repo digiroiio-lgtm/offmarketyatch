@@ -2592,6 +2592,7 @@ export const ALL_ARTICLES: Article[] = [
     ],
     inventoryLinks: [
       { href: "/off-market-yachts", label: "Browse masked profiles" },
+      { href: "/owner-representation", label: "Owner representation" },
       { href: "/request-private-access", label: "Request private access" },
     ],
   },
