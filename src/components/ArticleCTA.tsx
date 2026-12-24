@@ -13,20 +13,27 @@ import { t } from "@/lib/i18n";
  */
 export default function ArticleCTA({
   slug,
+  primary,
   secondary,
 }: {
   slug: string;
+  /** Replaces "Request Private Access" on a guide written for owners. */
+  primary?: { href: string; label: string };
   secondary?: { href: string; label: string };
 }) {
   const locale = useLocale();
   return (
     <div className="mt-6 flex flex-wrap gap-3">
       <LocaleLink
-        href="/request-private-access"
+        href={primary?.href ?? "/request-private-access"}
         className="btn-primary"
-        onClick={() => track("request_access_click", { form: "article_cta", article: slug })}
+        onClick={
+          primary
+            ? undefined
+            : () => track("request_access_click", { form: "article_cta", article: slug })
+        }
       >
-        {t(locale, "Request Private Access")}
+        {primary?.label ?? t(locale, "Request Private Access")}
       </LocaleLink>
       {secondary && (
         <LocaleLink href={secondary.href} className="btn-secondary">

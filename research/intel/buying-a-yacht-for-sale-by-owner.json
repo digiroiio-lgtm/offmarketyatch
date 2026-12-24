@@ -1,0 +1,139 @@
+{
+  "slug": "buying-a-yacht-for-sale-by-owner",
+  "primaryKeyword": "yachts for sale by owner",
+  "collected": "2026-12-24",
+  "demand": {
+    "gsc_impressions_2026-10-25_to_2026-12-22": {
+      "'by owner' cluster, 9 queries": 143
+    }
+  },
+  "sources": [
+    {
+      "accessed": "2026-12-24",
+      "id": "s1",
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter326/All",
+      "title": "2026 Florida Statutes, Chapter 326",
+      "publisher": "flsenate.gov",
+      "official": true
+    },
+    {
+      "accessed": "2026-12-24",
+      "id": "s2",
+      "url": "https://www.rya.org.uk/members-legal-advice/buying-owning/boat-buying-made-easy/",
+      "title": "Boat buying made easy",
+      "publisher": "rya.org.uk",
+      "official": true
+    },
+    {
+      "accessed": "2026-12-24",
+      "id": "s3",
+      "url": "https://www.rya.org.uk/members-legal-advice/buying-owning/tips-for-buying-or-selling-a-boat/",
+      "title": "Tips for buying or selling a boat",
+      "publisher": "rya.org.uk",
+      "official": true
+    },
+    {
+      "accessed": "2026-12-24",
+      "id": "s4",
+      "url": "https://www.dco.uscg.mil/Portals/9/DCO%20Documents/NVDC/Instructions/EXCHANGE_REINSTATEMENT_RETURN%20TO%20DOCUMENTATION%2006-2026.pdf",
+      "title": "NVDC: Exchange, reinstatement or return to documentation",
+      "publisher": "uscg.mil",
+      "official": true
+    },
+    {
+      "accessed": "2026-12-24",
+      "id": "s5",
+      "url": "https://www.dco.uscg.mil/Portals/9/DCO%20Documents/NVDC/Instructions/NOTICE%20OF%20CLAIM%20OF%20LIEN%2003-2025.pdf",
+      "title": "NVDC: Notice of claim of lien",
+      "publisher": "uscg.mil",
+      "official": true
+    },
+    {
+      "accessed": "2026-12-24",
+      "id": "s6",
+      "url": "https://www.dco.uscg.mil/Portals/9/DCO%20Documents/NVDC/Forms/CG-1340_Bill_of_Sale_11_30_2026_v2.pdf",
+      "title": "CG-1340 Bill of Sale",
+      "publisher": "uscg.mil",
+      "official": true
+    },
+    {
+      "accessed": "2026-12-24",
+      "id": "s7",
+      "url": "https://www.russell-cooke.co.uk/news-and-insights/news/buying-or-selling-a-boat-in-the-uk-the-essential-legal-checks",
+      "title": "Buying or selling a boat in the UK: the essential legal checks",
+      "publisher": "russell-cooke.co.uk"
+    }
+  ],
+  "facts": [
+    {
+      "claim": "Florida requires a licence to broker yachts for others and exempts a person who sells his or her own yacht (s. 326.004)",
+      "sources": [
+        "s1"
+      ]
+    },
+    {
+      "claim": "A Florida broker must place transaction funds in a trust account (s. 326.005)",
+      "sources": [
+        "s1"
+      ]
+    },
+    {
+      "claim": "UK Small Ships Register (Part III) does not give legal proof of ownership",
+      "sources": [
+        "s2"
+      ]
+    },
+    {
+      "claim": "The abstract of title is a historical record of transactions and encumbrances; filing or expiry of a lien notice does not alter maritime lien law",
+      "sources": [
+        "s5"
+      ]
+    },
+    {
+      "claim": "Bills of sale not filed are deemed invalid against anyone except the grantor or a person with actual knowledge",
+      "sources": [
+        "s6"
+      ]
+    },
+    {
+      "claim": "Bill of sale for a US-documented vessel must carry the seller's signature acknowledged by a notary",
+      "sources": [
+        "s4",
+        "s6"
+      ]
+    },
+    {
+      "claim": "With a mortgage, part of the purchase money is often paid direct to the lender, which then releases title documents",
+      "sources": [
+        "s3"
+      ]
+    },
+    {
+      "claim": "Written sale and purchase agreement recommended; verbal agreements are valid but hard to prove",
+      "sources": [
+        "s3"
+      ]
+    },
+    {
+      "claim": "Buyers review the chain of bills of sale, VAT records and the registry before purchase",
+      "sources": [
+        "s7",
+        "s3"
+      ]
+    },
+    {
+      "claim": "Independent survey and sea trial recommended before final agreement",
+      "sources": [
+        "s3",
+        "s2"
+      ]
+    },
+    {
+      "claim": "Comparison of sale routes and warning signs",
+      "sources": [
+        "s3"
+      ],
+      "basis": "editorial"
+    }
+  ]
+}

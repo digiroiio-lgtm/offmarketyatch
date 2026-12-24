@@ -130,9 +130,11 @@ export default async function ArticlePage(
               <KeyTakeaway text={article.keyTakeaway} />
               <ArticleCTA
                 slug={article.slug}
-                secondary={article.inventoryLinks.find(
-                  (link) => link.href !== "/request-private-access"
-                )}
+                primary={article.cta?.primary}
+                secondary={
+                  article.cta?.secondary ??
+                  article.inventoryLinks.find((link) => link.href !== "/request-private-access")
+                }
               />
             </div>
           )}
@@ -263,7 +265,14 @@ export default async function ArticlePage(
 
       {article.sources && <SourcesNote sources={article.sources} />}
 
-      <FinalCTA title={article.cta?.title} body={article.cta?.body} />
+      <FinalCTA
+        title={article.cta?.title}
+        body={article.cta?.body}
+        primaryLabel={article.cta?.primary?.label}
+        primaryHref={article.cta?.primary?.href}
+        secondaryLabel={article.cta?.secondary?.label}
+        secondaryHref={article.cta?.secondary?.href}
+      />
     </>
   );
 }
