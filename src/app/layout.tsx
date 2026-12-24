@@ -55,10 +55,10 @@ export default async function RootLayout({ children }: { children: React.ReactNo
     <html lang={LOCALE_CONFIG[locale].htmlLang} dir={LOCALE_CONFIG[locale].dir} className="h-full antialiased" suppressHydrationWarning>
       <body className="flex min-h-full flex-col bg-paper text-ink">
         <LocaleProvider locale={locale}>
-        {/* Applies the stored theme before paint so there is no flash. */}
+        {/* Light is the default; only an explicit stored dark choice applies dark, before paint so there is no flash. */}
         <script
           dangerouslySetInnerHTML={{
-            __html: `try{var t=localStorage.getItem('theme');if(t==='dark'||(t===null&&window.matchMedia('(prefers-color-scheme: dark)').matches)){document.documentElement.classList.add('dark')}}catch(e){}`,
+            __html: `try{if(localStorage.getItem('theme')==='dark'){document.documentElement.classList.add('dark')}}catch(e){}`,
           }}
         />
         <SchemaOrg schema={[organizationSchema(locale), websiteSchema(locale)]} />

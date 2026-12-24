@@ -4,7 +4,7 @@ import LocaleLink from "@/components/LocaleLink";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
 import { useLocale } from "@/components/LocaleProvider";
 import { t } from "@/lib/i18n";
-import { useEffect, useId, useRef, useState } from "react";
+import { useEffect, useId, useRef, useState, useSyncExternalStore } from "react";
 
 import { track } from "@/lib/analytics";
 import { PRIMARY_NAV } from "@/lib/site";
@@ -42,20 +42,37 @@ function ThemeToggle({ dark, onToggle }: { dark: boolean; onToggle: () => void }
   );
 }
 
+function subscribeTheme(onChange: () => void) {
+  const observer = new MutationObserver(onChange);
+  observer.observe(document.documentElement, { attributes: true, attributeFilter: ["class"] });
+  return () => observer.disconnect();
+}
+
+function readTheme() {
+  return document.documentElement.classList.contains("dark");
+}
+
 export default function Header() {
   const locale = useLocale();
   const [mobileOpen, setMobileOpen] = useState(false);
   const [openGroup, setOpenGroup] = useState<string | null>(null);
-  // The pre-hydration script in the root layout has already applied the stored
-  // theme to <html>. Reading it in a lazy initialiser keeps the toggle in sync
-  // without an effect that would trigger a second render pass.
-  const [dark, setDark] = useState(() =>
-    typeof document !== "undefined"
-      ? document.documentElement.classList.contains("dark")
-      : false
-  );
+  // The theme lives on <html>; subscribe to it so the toggle always mirrors the real state.
+  const dark = useSyncExternalStore(subscribeTheme, readTheme, () => false);
   const navRef = useRef<HTMLDivElement>(null);
   const mobileNavId = useId();
+
+  // Re-apply a stored dark choice after hydration. The pre-paint script in the
+  // root layout does the same, but React can replace the <html> element during
+  // hydration and drop the class; this keeps the explicit choice sticky.
+  useEffect(() => {
+    try {
+      if (localStorage.getItem("theme") === "dark") {
+        document.documentElement.classList.add("dark");
+      }
+    } catch {
+      /* storage blocked — default light theme stays */
+    }
+  }, []);
 
   // Close the desktop dropdown on outside click or Escape.
   useEffect(() => {
@@ -78,7 +95,6 @@ export default function Header() {
 
   function toggleTheme() {
     const isDark = document.documentElement.classList.toggle("dark");
-    setDark(isDark);
     try {
       localStorage.setItem("theme", isDark ? "dark" : "light");
     } catch {
