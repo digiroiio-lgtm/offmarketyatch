@@ -8,6 +8,7 @@
 import type { Article } from "@/data/articles";
 
 const PUBLISHED = "2026-12-05";
+const OWNER_SALE_PUBLISHED = "2026-12-24";
 
 const SHIPYARD_CTA = {
   title: "Find the right yacht from this yard, privately.",
@@ -422,5 +423,348 @@ export const INTEL_GUIDES: Article[] = [
       ],
     },
     cta: SHIPYARD_CTA,
+  },
+  {
+    slug: "buying-a-yacht-for-sale-by-owner",
+    title: "Yachts for Sale by Owner: A Buyer's Guide",
+    metaTitle: "Yachts for Sale by Owner: How to Buy Safely",
+    metaDescription:
+      "How buying a yacht directly from its owner works: proof of title, liens, deposit, survey and closing, plus the warning signs that should stop a deal.",
+    standfirst:
+      "Buying straight from the owner removes a middleman. It also removes the person who normally checks the paperwork and holds the money. Here is how to replace both.",
+    cluster: "Buying",
+    hub: "off-market",
+    primaryKeyword: "yachts for sale by owner",
+    readingMinutes: 8,
+    published: OWNER_SALE_PUBLISHED,
+    updated: OWNER_SALE_PUBLISHED,
+    keyTakeaway:
+      "A yacht for sale by owner is sold without a listing broker. The yacht may be just as good, but the buyer has to arrange the safeguards: proof that the seller owns it, a search for mortgages and liens, a written contract, a neutral escrow holder for the deposit, and an independent survey.",
+    intro: [
+      "Some owners sell their own yacht. They may want to save the commission, already know a likely buyer, or simply prefer to handle the conversation themselves. For a buyer, that can mean direct answers from the person who knows the boat best.",
+      "What changes is who does the checking. In a brokered sale, a broker usually gathers the documents, holds the deposit and runs the closing. In an owner sale, nobody does those jobs unless you arrange it. This guide covers what to arrange, and in what order.",
+    ],
+    answers: [
+      {
+        question: "What does 'for sale by owner' mean for a yacht?",
+        answer:
+          "It means the owner is selling the yacht directly, without appointing a broker to list it. The yacht may be advertised openly or offered quietly to people the owner knows. The phrase describes who is selling. It says nothing about price, condition or whether the title is clear.",
+      },
+      {
+        question: "Is it legal to buy a yacht directly from the owner?",
+        answer:
+          "Yes. In Florida, for example, state law requires a licence to broker yachts for other people but exempts a person who sells their own yacht. Rules differ elsewhere, so confirm the position where the yacht is located and registered.",
+      },
+      {
+        question: "Who holds the deposit when there is no broker?",
+        answer:
+          "Nobody, unless the parties appoint someone. A buyer should ask for a neutral holder, such as a maritime lawyer or an escrow or documentation company, under written release terms. Paying the deposit straight into the owner's personal account leaves the buyer relying on the owner to give it back.",
+      },
+    ],
+    sections: [
+      {
+        heading: "By owner, off-market or brokered: what is the difference?",
+        paragraphs: [
+          "These terms are often mixed up, but they answer different questions. 'By owner' tells you who is selling. 'Off-market' tells you how widely the sale is known. An owner can sell directly and advertise everywhere, and a broker can sell a yacht that is never advertised at all.",
+        ],
+        table: {
+          caption: "Three ways a pre-owned yacht can be sold",
+          columns: ["", "For sale by owner", "Public broker listing", "Off-market sale"],
+          rows: [
+            ["Who you deal with", "The owner", "The listing broker", "The owner's representative"],
+            ["Is it advertised?", "Often, on classified sites or by word of mouth", "Yes, on listing portals", "No, shown selectively"],
+            ["Who gathers documents", "The buyer has to ask", "Usually the broker", "Usually the representative"],
+            ["Who holds the deposit", "Must be agreed", "Usually the broker's escrow account", "Must be agreed in the contract"],
+            ["When identity is shared", "Usually at once", "Usually at once", "In stages, often after an NDA"],
+          ],
+          note: "Typical practice, not a rule. Confirm each point for the yacht in front of you.",
+        },
+      },
+      {
+        heading: "Step 1: Confirm the seller can sell",
+        paragraphs: [
+          "Start here, before you travel or talk about price. Ask for the current registration and the bill of sale that shows how the seller acquired the yacht. The name on both should match the person you are dealing with.",
+          "Many larger yachts belong to a company rather than a person. In that case, ask for proof that the company exists and that the person signing has authority to act for it. If there are co-owners, every one of them needs to sign.",
+          "Registration is not always proof of ownership. The Royal Yachting Association notes that the UK's Small Ships Register, for example, does not give legal proof of who owns a boat. Ask for the chain of past bills of sale as well.",
+        ],
+      },
+      {
+        heading: "Step 2: Search for mortgages and liens",
+        paragraphs: [
+          "Debts can follow a yacht to its new owner. For a yacht documented with the US Coast Guard, order an abstract of title from the National Vessel Documentation Center. It is a historical record of the ownership transfers, mortgages and lien notices filed against the vessel.",
+          "Treat a clean abstract as good news, not as the final word. It shows only what has been filed, and a yard, crew or supplier claim may not appear. Ask the seller for recent yard, marina and crew statements, and have the contract say that the yacht is sold free of debts.",
+          "If there is a mortgage, involve the lender early. The usual solution is for part of the purchase money to go straight to the lender, which then releases its claim. Agree the sequence in writing before anyone transfers funds.",
+        ],
+      },
+      {
+        heading: "Step 3: Put the deal and the deposit in writing",
+        paragraphs: [
+          "A verbal deal can be binding and still be impossible to prove. Use a written purchase agreement, prepared or reviewed by a maritime lawyer who acts for you and not for the seller.",
+          "The deposit is where owner sales most often need extra care. A licensed Florida broker must place funds from a transaction in a trust account. A private owner selling their own yacht is not a broker, so that protection does not apply automatically. Name a neutral holder in the contract instead.",
+        ],
+        bullets: [
+          "The full legal names of buyer and seller, and the yacht's name, hull number and official number.",
+          "The price, the deposit, who holds it and exactly when it is returned.",
+          "Your right to withdraw after an unsatisfactory survey or sea trial.",
+          "A list of what is included, such as tenders, toys, spares and electronics.",
+          "Who carries the risk and insurance until closing, and where closing takes place.",
+        ],
+      },
+      {
+        heading: "Step 4: Survey, sea trial and closing",
+        paragraphs: [
+          "Choose and pay your own surveyor. An old report supplied by the seller is useful background, but it was written for someone else at another time. Include a haul-out, an engine inspection and a sea trial with the owner or captain present.",
+          "At closing, the signed bill of sale, the releases for any mortgage and the money should change hands together. For a US-documented yacht, the seller's signature on the Coast Guard bill of sale must be notarised. File it promptly: the form itself warns that an unfiled sale may not hold against other people.",
+          "Tax depends on where the yacht is delivered, where it will be used and how you will own it. Get advice before you agree a closing location, not after.",
+        ],
+      },
+      {
+        heading: "Warning signs that should stop you",
+        paragraphs: [
+          "Most owners are honest and simply unused to selling a yacht. The signs below do not prove fraud, but each is a reason to pause until you have a clear answer.",
+        ],
+        bullets: [
+          "The seller's name does not match the registration, or the explanation keeps changing.",
+          "You are asked to pay a deposit before seeing the yacht or its papers.",
+          "The seller refuses an independent survey, a sea trial or a neutral escrow holder.",
+          "Bank details arrive or change by email. Always confirm them by phone on a number you already had.",
+          "The price is far lower than similar yachts and there is pressure to decide today.",
+        ],
+      },
+      {
+        heading: "When a representative is worth having",
+        paragraphs: [
+          "Buying direct can work well when the yacht is modest in size, the title is simple and you have bought a boat before. The case for a representative grows with the price, a foreign flag, a company owner or a mortgage.",
+          "A buyer's representative can also reach owners who would sell but have never advertised. Those yachts will not appear in a search for owner listings, because the owner has chosen not to be found that way.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Is a yacht cheaper when it is sold by the owner?",
+        answer:
+          "Not necessarily. The owner may save a commission, but nothing obliges them to pass that on, and many owners price from what they have spent. Compare with similar yachts and let the survey findings guide your offer.",
+      },
+      {
+        question: "Can I find large yachts for sale by owner?",
+        answer:
+          "Direct owner sales are easier to find among smaller boats. Owners of larger yachts often use a broker or a private representative, because of crew, flag and company ownership. If you are looking for a larger yacht without a public listing, a private search is usually the more practical route.",
+      },
+      {
+        question: "Do I need a lawyer to buy a yacht from its owner?",
+        answer:
+          "It is not always required by law, but it is sensible. Without a broker, nobody else is responsible for the contract, the title search or the closing documents. A maritime lawyer in the country of registration can cover all three.",
+      },
+      {
+        question: "What documents should the owner give me?",
+        answer:
+          "Ask for the registration, past bills of sale, builder's certificate if available, mortgage details, tax or VAT evidence, class and flag certificates where relevant, engine and maintenance records, recent yard invoices and an inventory.",
+      },
+      {
+        question: "Does OffMarketYacht list yachts for sale by owner?",
+        answer:
+          "We are not a classifieds site. We work with confidential opportunities, shown as masked profiles, where the identity is disclosed to a qualified buyer under the owner's terms. If you tell us what you are looking for, we can search privately for it.",
+      },
+    ],
+    related: [
+      "how-to-buy-a-yacht-privately",
+      "yacht-survey-and-sea-trial-explained",
+      "yacht-purchase-process-united-states",
+      "how-to-sell-a-yacht-privately",
+    ],
+    inventoryLinks: [
+      { href: "/off-market-yachts", label: "Browse private opportunities" },
+      { href: "/private-yachts-for-sale", label: "Private yachts for sale" },
+      { href: "/yachts-for-sale-florida", label: "Yachts for sale in Florida" },
+      { href: "/request-private-access", label: "Start a private search" },
+    ],
+    sources: {
+      links: [
+        { label: "Florida Statutes, Chapter 326: Yacht and Ship Brokers' Act", url: "https://www.flsenate.gov/Laws/Statutes/2026/Chapter326/All" },
+        { label: "US Coast Guard NVDC: instructions and forms", url: "https://www.dco.uscg.mil/Our-Organization/Assistant-Commandant-for-Prevention-Policy-CG-5P/Inspections-Compliance-CG-5PC-/National-Vessel-Documentation-Center/Instructions-and-Forms/" },
+        { label: "Royal Yachting Association: buying a second-hand boat", url: "https://www.rya.org.uk/members-legal-advice/buying-owning/boat-buying-made-easy/" },
+        { label: "Royal Yachting Association: tips for buying or selling a boat", url: "https://www.rya.org.uk/members-legal-advice/buying-owning/tips-for-buying-or-selling-a-boat/" },
+      ],
+      notes: [
+        "General information, not legal or tax advice. Title, lien and licensing rules depend on the yacht's flag and location.",
+      ],
+    },
+    cta: {
+      title: "Looking for a yacht that is not advertised?",
+      body: "Tell us the size, type and budget you have in mind. We search the private market and come back with what is genuinely there, under the owner's terms.",
+    },
+  },
+  {
+    slug: "how-to-sell-a-yacht-privately",
+    title: "How to Sell a Yacht Privately",
+    metaTitle: "Selling a Yacht Privately: An Owner's Guide",
+    metaDescription:
+      "How to sell a yacht privately, step by step: documents, asking price, who sees what and when, checking buyers, and closing without a public listing.",
+    standfirst:
+      "A private sale lets you test interest without telling the whole market. It works when the yacht is prepared, the price is honest and information is released in stages.",
+    cluster: "Process",
+    hub: "ownership",
+    primaryKeyword: "selling a yacht privately",
+    readingMinutes: 8,
+    published: OWNER_SALE_PUBLISHED,
+    updated: OWNER_SALE_PUBLISHED,
+    keyTakeaway:
+      "To sell a yacht privately, prepare the ownership and maintenance file first, set an asking price you can support with evidence, and show the yacht only to buyers who have been checked. Share details in stages, keep the deposit with a neutral holder, and close with a signed bill of sale and cleared debts.",
+    intro: [
+      "Owners choose a private sale for different reasons. Some do not want crew, guests or business contacts to know. Some want to learn what buyers think before committing to a public campaign. Others simply do not want strangers on board every weekend.",
+      "A private sale can meet all of those aims, but it has a cost: fewer people will see the yacht. This guide explains how to prepare, how to control what is shared, and when a public listing would serve you better.",
+    ],
+    answers: [
+      {
+        question: "Can I sell my yacht without a broker?",
+        answer:
+          "In many places, yes. Florida law, for example, requires a licence to sell yachts for other people but not to sell your own. Selling alone means you also take on the jobs a broker normally does: checking buyers, arranging viewings, holding the process together and preparing the closing.",
+      },
+      {
+        question: "What is the difference between selling privately and selling by owner?",
+        answer:
+          "Selling by owner means you act without a broker, even if you advertise publicly. Selling privately means the yacht is not advertised, whether you act alone or through a representative. You can do one, the other or both.",
+      },
+      {
+        question: "Does a private sale achieve a better price?",
+        answer:
+          "There is no reliable evidence that it does, in either direction. A private sale protects discretion and avoids a public price history. A public listing reaches more buyers. The right choice depends on which matters more to you.",
+      },
+    ],
+    sections: [
+      {
+        heading: "Decide whether private is the right route",
+        paragraphs: [
+          "The choice is not permanent, but the order matters. You can try a private sale first and list publicly later. You cannot take back a public listing once buyers have seen the yacht, its price and how long it has been waiting.",
+        ],
+        table: {
+          caption: "Private sale or public listing: which suits you?",
+          columns: ["Your situation", "Private sale", "Public listing"],
+          rows: [
+            ["You want crew and contacts not to know", "Good fit", "Poor fit"],
+            ["You need to sell by a fixed date", "Risky, fewer buyers see it", "Better fit"],
+            ["You are unsure about the price", "Lets you test quietly", "The asking price becomes visible"],
+            ["The yacht is a popular production model", "Possible", "Often better, buyers search by model"],
+            ["The yacht is rare or custom", "Good fit, the likely buyers are few", "Possible"],
+          ],
+          note: "A general guide. Many owners start privately and set a date to review the decision.",
+        },
+      },
+      {
+        heading: "Prepare the file before you speak to a buyer",
+        paragraphs: [
+          "Serious buyers and their lawyers ask for the same papers every time. A complete file keeps a deal moving. A missing bill of sale or an unexplained mortgage can end one, often after weeks of work.",
+          "Order your own title record too. For a US-documented yacht, that is the abstract of title from the Coast Guard's National Vessel Documentation Center. Old mortgages sometimes still show as open because nobody filed the release. It is easier to fix that now than in the week of closing.",
+        ],
+        bullets: [
+          "Ownership: registration, past bills of sale, builder's certificate and company papers if a company owns the yacht.",
+          "Debts: the lender's name, the balance and how the mortgage will be released.",
+          "Tax: the original invoice and proof of VAT or import status.",
+          "Condition: engine and generator hours, service records, class and flag certificates, refit invoices.",
+          "Inventory: what is included, and just as clearly, what is not.",
+        ],
+      },
+      {
+        heading: "Set an asking price you can explain",
+        paragraphs: [
+          "What you paid and what you spent on the last refit matter to you more than to a buyer. A buyer compares your yacht with others of similar size, age, builder and condition. Start with those, then adjust for engine hours, survey dates and work that will soon be due.",
+          "Remember that published asking prices are not sale prices. Ask at least one broker or valuer with recent experience of similar yachts, and ask how they reached the figure. Be careful with a high number offered mainly to win your business.",
+          "Consider a survey of your own before you sell. You will learn what the buyer's surveyor is likely to find, and you can repair it, price it in or disclose it in advance.",
+        ],
+      },
+      {
+        heading: "Release information in stages",
+        paragraphs: [
+          "Discretion comes from deciding in advance who learns what, and when. Rare features, a home port or a recognisable photo can identify a yacht as surely as its name, so check those as well.",
+        ],
+        table: {
+          caption: "A simple disclosure plan",
+          columns: ["Stage", "What the buyer sees", "What you need first"],
+          rows: [
+            ["1. First contact", "Size, type, age range and general region", "The buyer's name and what they are looking for"],
+            ["2. Serious interest", "Name, builder, photos and specification", "A signed NDA and evidence of funds"],
+            ["3. Viewing", "The yacht itself, by appointment", "Your approval of the buyer and the date"],
+            ["4. Offer accepted", "Maintenance, class and ownership records", "A signed contract and a deposit with a neutral holder"],
+          ],
+          note: "Adjust the stages to the yacht. The principle is that each step is your decision.",
+        },
+      },
+      {
+        heading: "Check the buyer as carefully as they check the yacht",
+        paragraphs: [
+          "Every viewing costs time and a little privacy. Before you share the yacht's identity, find out who the buyer is, whether they are acting for someone else, how they intend to pay and when they want to complete. A genuine buyer expects these questions.",
+          "Proof of funds should come from a bank, lawyer or recognised adviser, and you should confirm it with them directly. Be wary of anyone who offers more than you asked, sends an overpayment and requests a refund, or wants the yacht moved before the money has cleared.",
+        ],
+      },
+      {
+        heading: "From offer to closing",
+        paragraphs: [
+          "Once a price is agreed, put it in a written contract. The Royal Yachting Association recommends a written sale agreement for every boat purchase, because verbal terms are hard to prove. The contract should cover the deposit, survey, sea trial, inventory, closing place and what happens if either side withdraws.",
+          "The buyer will then survey and test the yacht, and may ask for repairs or a lower price. Decide in advance what you would accept. If there is a mortgage, agree with the lender how it will be repaid from the sale money.",
+          "At closing, you sign the bill of sale and the money is released. For a US-documented yacht, your signature must be acknowledged by a notary, and a mortgage release has to be completed by the lender, not by you. Keep copies, then cancel insurance, berth and crew arrangements only after ownership has passed.",
+        ],
+      },
+      {
+        heading: "What a representative does, and what it costs",
+        paragraphs: [
+          "A representative puts distance between you and the market. They answer first questions without naming you, check buyers, manage the disclosure stages and keep the deal moving. In return, they are paid a commission, which should be agreed in writing before any work starts.",
+          "With OffMarketYacht, a first enquiry publishes nothing. We do not circulate the yacht, contact your crew or marina, or disclose your identity without your separate instruction for each. We also do not put a value on a yacht from a web form, because a figure without an inspection would not be worth much.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "How long does it take to sell a yacht privately?",
+        answer:
+          "It varies too much for an honest average. A yacht with complete papers, a realistic price and a buyer already looking can move quickly. A rare yacht may wait for the right person. Set a review date at the start so that you decide the next step calmly.",
+      },
+      {
+        question: "Do I pay tax when I sell my yacht?",
+        answer:
+          "It depends on where you live, how the yacht is owned and how it has been used. In the UK, the RYA notes that VAT is not charged on a second-hand boat sold between private individuals. Company ownership or charter use can change the answer, so ask a tax adviser before you accept an offer.",
+      },
+      {
+        question: "Can I sell a yacht that still has a mortgage?",
+        answer:
+          "Yes, with the lender involved. Commonly, part of the buyer's money is paid straight to the lender, and the lender then releases its claim. Tell the buyer early. A mortgage is routine, but one discovered late damages trust.",
+      },
+      {
+        question: "Should I tell the crew that the yacht is for sale?",
+        answer:
+          "That is your decision, and timing matters. Crew who hear it from someone else may leave. Many owners tell the captain first, once a serious buyer needs a viewing, and brief the rest of the crew when a contract is signed.",
+      },
+      {
+        question: "What happens if a private sale does not work?",
+        answer:
+          "You can still list the yacht publicly. Because it was never advertised, there is no public record of an earlier price or of time on the market. Use what buyers told you to review the price and the presentation first.",
+      },
+    ],
+    related: [
+      "off-market-vs-public-yacht-listings",
+      "off-market-yacht-confidentiality",
+      "how-yacht-pocket-listings-work",
+      "buying-a-yacht-for-sale-by-owner",
+    ],
+    inventoryLinks: [
+      { href: "/sell-your-yacht-privately", label: "Sell your yacht privately" },
+      { href: "/owner-representation", label: "Owner representation" },
+      { href: "/off-market-yachts", label: "See how masked profiles look" },
+    ],
+    sources: {
+      links: [
+        { label: "Florida Statutes, Chapter 326: Yacht and Ship Brokers' Act", url: "https://www.flsenate.gov/Laws/Statutes/2026/Chapter326/All" },
+        { label: "US Coast Guard NVDC: exchange and transfer of documentation (PDF)", url: "https://www.dco.uscg.mil/Portals/9/DCO%20Documents/NVDC/Instructions/EXCHANGE_REINSTATEMENT_RETURN%20TO%20DOCUMENTATION%2006-2026.pdf" },
+        { label: "Royal Yachting Association: tips for buying or selling a boat", url: "https://www.rya.org.uk/members-legal-advice/buying-owning/tips-for-buying-or-selling-a-boat/" },
+      ],
+      notes: [
+        "General information, not legal or tax advice. Rules depend on the yacht's flag, its location and how it is owned.",
+      ],
+    },
+    cta: {
+      title: "Thinking about selling, quietly?",
+      body: "Start with a confidential conversation. Nothing is published or shared from a first enquiry, and every later step needs your approval.",
+      primary: { href: "/sell-your-yacht-privately", label: "Sell Your Yacht Privately" },
+      secondary: { href: "/owner-representation", label: "How We Represent Owners" },
+    },
   },
 ];

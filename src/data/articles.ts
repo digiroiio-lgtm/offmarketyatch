@@ -60,8 +60,16 @@ export interface Article {
    * pages never compete for the same query.
    */
   primaryKeyword?: string;
-  /** Buyer-intent call to action closing the article, in place of the default. */
-  cta?: { title: string; body: string };
+  /**
+   * Call to action closing the article, in place of the default. `primary` and
+   * `secondary` replace the buyer buttons on a guide written for owners.
+   */
+  cta?: {
+    title: string;
+    body: string;
+    primary?: { href: string; label: string };
+    secondary?: { href: string; label: string };
+  };
   readingMinutes: number;
   published: string;
   updated: string;
