@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 
+import LocaleLink from "@/components/LocaleLink";
 import OpportunityGrid from "@/components/OpportunityGrid";
 import { track } from "@/lib/analytics";
 import { LENGTH_BANDS, PRICE_BANDS, priceBandFor } from "@/lib/format";
@@ -66,10 +67,18 @@ export default function MarketExplorer({
   opportunities,
   initialFilters,
   showChips = true,
+  previewLimit,
+  viewAllHref,
 }: {
   opportunities: PublicOpportunity[];
   initialFilters?: Partial<Filters>;
   showChips?: boolean;
+  /**
+   * Show only this many cards while no search or filter is active, then link to
+   * `viewAllHref`. Keeps long pages short; any filter still searches everything.
+   */
+  previewLimit?: number;
+  viewAllHref?: string;
 }) {
   const locale = useLocale();
   const [filters, setFilters] = useState<Filters>({ ...EMPTY, ...initialFilters });
@@ -152,6 +161,9 @@ export default function MarketExplorer({
   const activeCount = (Object.keys(filters) as FilterKey[]).filter(
     (key) => key !== "q" && filters[key]
   ).length;
+  const filtering = activeCount > 0 || filters.q.trim().length > 0;
+  const previewing = previewLimit !== undefined && !filtering && results.length > previewLimit;
+  const shown = previewing ? results.slice(0, previewLimit) : results;
 
   return (
     <div>
@@ -269,7 +281,14 @@ export default function MarketExplorer({
       </div>
 
       <div className="mt-8">
-        <OpportunityGrid opportunities={results} priorityCount={3} locale={locale} />
+        <OpportunityGrid opportunities={shown} priorityCount={3} locale={locale} />
+        {previewing && viewAllHref && (
+          <div className="mt-10 text-center">
+            <LocaleLink href={viewAllHref} className="btn-secondary">
+              {t(locale, "View all opportunities")} ({results.length}) →
+            </LocaleLink>
+          </div>
+        )}
       </div>
     </div>
   );

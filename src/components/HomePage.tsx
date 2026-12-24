@@ -178,7 +178,7 @@ export default function HomePage() {
               </LocaleLink>
             ))}
           </nav>
-          <MarketExplorer opportunities={all} />
+          <MarketExplorer opportunities={all} previewLimit={12} viewAllHref="/off-market-yachts" />
         </div>
       </section>
 
