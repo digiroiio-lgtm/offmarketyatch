@@ -21,7 +21,7 @@ export default function StickyMobileCTA() {
   if (SUPPRESSED_PREFIXES.some((prefix) => basePath.startsWith(prefix))) return null;
 
   return (
-    <div className="fixed inset-x-0 bottom-0 z-40 border-t border-deal-room-line bg-deal-room/95 px-4 py-3 backdrop-blur md:hidden">
+    <div className="fixed inset-x-0 bottom-0 z-40 border-t border-deal-room-line bg-chrome/95 px-4 py-3 backdrop-blur md:hidden">
       <div className="flex gap-2.5">
         <LocaleLink
           href="/off-market-yachts"

@@ -76,16 +76,16 @@ export default function OpportunityVisual({
       >
         <defs>
           <linearGradient id={gradientId} x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stopColor="#151b23" />
-            <stop offset={`${horizon}%`} stopColor="#0d1218" />
-            <stop offset="100%" stopColor="#06080b" />
+            <stop offset="0%" stopColor="var(--visual-sky)" />
+            <stop offset={`${horizon}%`} stopColor="var(--visual-haze)" />
+            <stop offset="100%" stopColor="var(--visual-sea)" />
           </linearGradient>
         </defs>
 
         <rect width="400" height="200" fill={`url(#${gradientId})`} />
 
         {/* Measurement rule — the deal-room motif, not decoration */}
-        <g stroke="#ffffff" strokeOpacity="0.09" strokeWidth="0.5">
+        <g stroke="var(--visual-hull)" strokeOpacity="0.16" strokeWidth="0.5">
           {Array.from({ length: 21 }, (_, i) => (
             <line key={i} x1={i * 20} y1="176" x2={i * 20} y2={i % 5 === 0 ? 166 : 171} />
           ))}
@@ -98,20 +98,20 @@ export default function OpportunityVisual({
           y1={horizon + 62}
           x2="400"
           y2={horizon + 62}
-          stroke="#ffffff"
-          strokeOpacity="0.12"
+          stroke="var(--visual-hull)"
+          strokeOpacity="0.2"
           strokeWidth="0.5"
         />
 
         {/* Vessel profile study */}
         <g transform={`translate(0, ${horizon - 18})`}>
-          <path d={path} fill="#ffffff" fillOpacity="0.14" />
-          <path d={path} fill="none" stroke="#ffffff" strokeOpacity="0.32" strokeWidth="0.6" />
+          <path d={path} fill="var(--visual-hull)" style={{ fillOpacity: "var(--visual-hull-fill)" }} />
+          <path d={path} fill="none" stroke="var(--visual-hull)" strokeOpacity="0.45" strokeWidth="0.6" />
         </g>
       </svg>
 
       {image.treatment !== "authorized" && (
-        <span className="label-mono absolute bottom-2.5 left-3 text-white/45">
+        <span className="label-mono absolute bottom-2.5 left-3 text-[var(--visual-label)]">
           {t(locale, image.treatment === "silhouette" ? "Profile study" : "Illustrative")} · {t(locale, "not the vessel")}
         </span>
       )}

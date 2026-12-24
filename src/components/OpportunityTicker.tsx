@@ -56,10 +56,10 @@ function TickerCell({ opportunity, locale = "en" }: { opportunity: PublicOpportu
   return (
     <div className="flex shrink-0 items-center gap-3 border-r border-deal-room-line px-6 py-3.5">
       <span className="label-mono text-accent">{t(locale, headline)}</span>
-      <span className="label-mono text-white/40">{opportunity.reference}</span>
+      <span className="label-mono text-ink-inverse-muted">{opportunity.reference}</span>
       <span className="text-[13px] text-ink-inverse-muted">{displayYachtText(locale, opportunity.titlePublic)}</span>
-      <span className="text-[13px] text-white/35">{opportunity.locationPublic}</span>
-      <span className="font-mono text-[13px] tabular-nums text-white/75">
+      <span className="text-[13px] text-ink-inverse-muted">{opportunity.locationPublic}</span>
+      <span className="font-mono text-[13px] tabular-nums text-ink-inverse">
         {opportunity.priceLabel}
       </span>
     </div>

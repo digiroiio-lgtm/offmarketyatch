@@ -62,7 +62,7 @@ export default function OpportunityCard({
         */}
         <div className="absolute inset-x-3 top-3 flex items-start justify-between gap-2">
           <BadgeRow badges={opportunity.badges} limit={compact ? 1 : 2} onDark locale={locale} />
-          <span className="label-mono shrink-0 border border-white/20 px-2 py-1 text-white/70">
+          <span className="label-mono shrink-0 border border-ink-inverse/25 px-2 py-1 text-ink-inverse-muted">
             {opportunity.reference}
           </span>
         </div>

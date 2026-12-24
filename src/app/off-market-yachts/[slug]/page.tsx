@@ -257,7 +257,7 @@ export default async function OpportunityDetailPage(
 
           <div className="flex flex-col justify-center px-0 py-12 lg:py-16 lg:pl-14">
             <div className="flex flex-wrap items-center gap-3">
-              <span className="label-mono border border-white/20 px-2 py-1 text-white/70">
+              <span className="label-mono border border-ink-inverse/25 px-2 py-1 text-ink-inverse-muted">
                 {opportunity.reference}
               </span>
               <BadgeRow badges={opportunity.badges} limit={4} onDark />

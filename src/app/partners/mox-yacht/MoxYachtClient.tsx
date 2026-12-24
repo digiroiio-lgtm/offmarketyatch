@@ -106,7 +106,7 @@ function GalleryCardSVG({ gradient }: { gradient: string }) {
 export default function MoxYachtClient() {
   const locale = useLocale();
   return (
-    <div className="min-h-screen bg-deal-room text-ink-inverse">
+    <div className="dark min-h-screen bg-deal-room text-ink-inverse">
       {/* ── Hero ──────────────────────────────────────────────────────────── */}
       <section className="relative overflow-hidden border-b border-deal-room-line bg-deal-room px-6 py-24 sm:px-10 sm:py-32">
         <HeroSVG />
@@ -125,7 +125,7 @@ export default function MoxYachtClient() {
           {/* Sponsor indicator */}
           <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-accent/15 px-4 py-2">
             <span className="h-1.5 w-1.5 rounded-full bg-accent" />
-            <span className="text-[10px] uppercase tracking-[0.28em] text-accent/70">{t(locale, "Verified Marine Partner")}</span>
+            <span className="text-[10px] uppercase tracking-[0.28em] text-accent">{t(locale, "Verified Marine Partner")}</span>
           </div>
 
           {/* MOX wordmark */}
@@ -146,7 +146,7 @@ export default function MoxYachtClient() {
           <div className="flex flex-wrap items-center justify-center gap-4">
             <LocaleLink
               href="/contact"
-              className="inline-flex h-12 items-center rounded-xl bg-accent px-8 text-[12px] font-semibold uppercase tracking-wider text-ink transition-colors hover:bg-[#e2c99a]"
+              className="inline-flex h-12 items-center rounded-xl bg-accent px-8 text-[12px] font-semibold uppercase tracking-wider text-accent-ink transition-colors hover:bg-[#e2c99a]"
             >
               {t(locale, "Schedule Consultation")}
             </LocaleLink>
@@ -275,7 +275,7 @@ export default function MoxYachtClient() {
                 </svg>
                 {/* Label */}
                 <div className="absolute bottom-6 right-8 text-right">
-                  <p className="text-[11px] font-medium text-accent/70">Antalya, TR</p>
+                  <p className="text-[11px] font-medium text-accent">Antalya, TR</p>
                   <p className="text-[10px] text-ink-muted">{t(locale, "Mediterranean Hub")}</p>
                 </div>
               </div>
@@ -295,7 +295,7 @@ export default function MoxYachtClient() {
           <div className="flex flex-col items-center gap-3 sm:flex-row sm:justify-center">
             <LocaleLink
               href="/contact"
-              className="inline-flex h-12 items-center rounded-xl bg-accent px-8 text-[12px] font-semibold uppercase tracking-wider text-ink transition-colors hover:bg-[#e2c99a]"
+              className="inline-flex h-12 items-center rounded-xl bg-accent px-8 text-[12px] font-semibold uppercase tracking-wider text-accent-ink transition-colors hover:bg-[#e2c99a]"
             >
               {t(locale, "Contact MOX YACHT")}
             </LocaleLink>
