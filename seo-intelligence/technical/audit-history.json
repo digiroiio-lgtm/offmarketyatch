@@ -77,6 +77,14 @@
       "scope": "3 commits since 12-18 (#43 earlier; #46 central metadata for yacht-shows/mox-yacht, #47 internal links + answer blocks); lint/tsc/build/confidentiality; local crawl 153 URLs; live sample 10/10 200; GSC daily trend",
       "deductions": {},
       "notes": "No new defects. og:type + BreadcrumbList gaps on /yacht-shows and /partners/mox-yacht closed by #46 (owner-approved, live-verified). Crawl flags ~104 links to intentionally noindex DE draft pages (informational, by design). GSC: impressions ~600/day -> ~280/day from 12-16, avg position 45->60; no site fault found (all 200, indexable) -> watch, likely SERP volatility. tech-006 still open (owner action)."
+    },
+    {
+      "date": "2026-12-24",
+      "score": 100,
+      "previous": 100,
+      "scope": "#48 (lead email channel, inactive until env keys), #49 (contact guide EN+DE) merged since 12-21; lint/tsc/build/confidentiality; local crawl 153 URLs; live sample 10/10 200; internal smoke test (50 listings, H1/H2, thin, orphans, links); GSC daily trend",
+      "deductions": {},
+      "notes": "No defects. /contact 73->181 words (still <250, utility page). Internal smoke: 0 orphans (nav/footer), 0 broken links, 1 duplicate H1 (OMY-1306/1307, titles differ), editorial inbound weak for croatia/spain/luxury/sunseeker/owner-representation/pre-owned guides (minor). GSC impressions recovering: 284 (12-19) -> 412 (12-22) after drop from ~600. tech-006: root cause = Formspree spam folder (owner confirmed submissions arrive; test landed in Spam); #48 merged, awaiting owner to set RESEND_API_KEY/LEAD_NOTIFY_TO/LEAD_NOTIFY_FROM in Vercel."
     }
   ]
 }

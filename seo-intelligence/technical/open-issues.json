@@ -51,9 +51,10 @@
       "id": "tech-006",
       "status": "open",
       "severity": "critical",
-      "title": "Owner reports contact/lead forms not arriving (site shows 'request received'); code unchanged since Oct; Formspree-side delivery suspected (quota/spam/verification)",
-      "action": "Owner to check Formspree submissions (incl. spam), quota, notification email; AOGE cannot access Formspree/Vercel logs",
-      "first_seen": "2026-12-17"
+      "title": "Lead notifications: Formspree sends submissions to Spam folder (root cause found 2026-12-22)",
+      "action": "Owner: review Formspree Spam (23), mark real leads Not spam, loosen spam filter; set RESEND_API_KEY, LEAD_NOTIFY_TO, LEAD_NOTIFY_FROM in Vercel and redeploy; then AOGE sends a test lead. PR #48 merged.",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-24"
     }
   ]
 }

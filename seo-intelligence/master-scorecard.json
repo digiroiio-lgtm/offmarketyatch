@@ -2,8 +2,8 @@
   "tasks": {
     "technical": {
       "score": 100,
-      "date": "2026-12-21",
-      "note": "CWV/GSC sitemap unmeasured; tech-006 lead delivery open (owner action); GSC impressions halved since 12-16 (watch)"
+      "date": "2026-12-24",
+      "note": "tech-006 root cause Formspree spam; Resend keys pending (owner); GSC impressions recovering"
     },
     "growth": {
       "score": 38,
@@ -21,5 +21,5 @@
       "note": "baseline; entity 25, GEO 30"
     }
   },
-  "updated_at": "2026-12-23"
+  "updated_at": "2026-12-24"
 }
