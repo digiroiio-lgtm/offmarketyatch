@@ -219,6 +219,21 @@ export const CORE_PAGES: LandingPage[] = [
           "Sometimes, where the yacht operates commercially and the owner is willing. It is not usually possible on a privately used vessel, and it is never something we would promise before speaking to the owner's side.",
       },
       {
+        question: "How do you buy a luxury yacht privately?",
+        answer:
+          "Start with a written brief: budget ceiling, length range, how the yacht will be used and where it will cruise. A private search then approaches owners and their representatives directly, qualified buyers are introduced under confidentiality, and an agreed offer moves to a memorandum of agreement, survey and closing. The buyer is not named to the owner's side until they have been qualified.",
+      },
+      {
+        question: "What does the luxury yacht market look like?",
+        answer:
+          "Above roughly $5 million the buyer pool is small and well connected, comparable sales are few, and much of the activity is never publicly listed. That is why private channels matter at this level, and why valuation depends on the specific hull rather than on a market average.",
+      },
+      {
+        question: "What does a luxury yacht cost to run each year?",
+        answer:
+          "Conventionally around ten percent of the yacht's value per year. Crew payroll is typically the largest share, followed by dockage, insurance, maintenance and a refit reserve.",
+      },
+      {
         question: "What is included in the sale?",
         answer:
           "Tenders, toys, spares and interior items vary from sale to sale and are itemised in the inventory schedule attached to the memorandum of agreement. Assume nothing is included until it appears on that schedule.",

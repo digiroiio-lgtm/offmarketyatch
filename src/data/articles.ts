@@ -1259,6 +1259,7 @@ export const ALL_ARTICLES: Article[] = [
     inventoryLinks: [
       { href: "/superyachts-for-sale", label: "Superyachts for sale" },
       { href: "/yachts-for-sale-10-million-25-million", label: "$10M – $25M opportunities" },
+      { href: "/luxury-yachts-for-sale", label: "Luxury Yachts" },
     ],
   },
 
@@ -1400,6 +1401,7 @@ export const ALL_ARTICLES: Article[] = [
       { href: "/yachts-for-sale-under-10-million", label: "Yachts for sale under $10M" },
       { href: "/yachts-for-sale-10-million-25-million", label: "$10M – $25M opportunities" },
       { href: "/yachts-for-sale-100-130-feet", label: "100–130 ft opportunities" },
+      { href: "/luxury-yachts-for-sale", label: "Luxury Yachts" },
       { href: "/request-private-access", label: "Register your criteria" },
     ],
     inventoryPreview: {
@@ -1726,6 +1728,7 @@ export const ALL_ARTICLES: Article[] = [
         href: "/superyachts-for-sale",
         label: "Superyachts for sale",
       },
+      { href: "/luxury-yachts-for-sale", label: "Luxury Yachts" },
       {
         href: "/request-private-access",
         label: "Register your criteria",
@@ -1843,6 +1846,7 @@ export const ALL_ARTICLES: Article[] = [
     inventoryLinks: [
       { href: "/superyachts-for-sale", label: "Superyachts for sale" },
       { href: "/mega-yachts-for-sale", label: "Mega yachts for sale" },
+      { href: "/luxury-yachts-for-sale", label: "Luxury Yachts" },
     ],
   },
 
