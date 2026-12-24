@@ -8,7 +8,7 @@ import Breadcrumb from "@/components/Breadcrumb";
 import FAQSection from "@/components/FAQSection";
 import DataTable from "@/components/DataTable";
 import FinalCTA from "@/components/FinalCTA";
-import GuideContents, { sectionId } from "@/components/GuideContents";
+import GuideContents, { guideEntries, sectionId } from "@/components/GuideContents";
 import KeyTakeaway from "@/components/KeyTakeaway";
 import OpportunityGrid from "@/components/OpportunityGrid";
 import SourcesNote from "@/components/SourcesNote";
@@ -142,7 +142,7 @@ export default async function ArticlePage(
             ))}
           </div>
           <div className="container-prose mt-10">
-            <GuideContents sections={article.sections} faqs={article.faqs} />
+            <GuideContents heading="In this guide" entries={guideEntries(article.sections, article.faqs)} />
           </div>
         </div>
 

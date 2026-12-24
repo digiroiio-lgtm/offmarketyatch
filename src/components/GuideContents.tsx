@@ -11,15 +11,28 @@ export function sectionId(heading: string): string {
     .replace(/^-|-$/g, "");
 }
 
-/** Jump list for a guide. Every entry repeats a heading already on the page. */
-export default function GuideContents({ sections, faqs }: { sections: ArticleSection[]; faqs: FAQ[] }) {
+export interface ContentsEntry {
+  id: string;
+  label: string;
+}
+
+/**
+ * Built by the page, not inside the component: localised routes translate a
+ * component's props before it renders, so ids derived in here would follow the
+ * translated heading and stop matching the anchors.
+ */
+export function guideEntries(sections: ArticleSection[], faqs: FAQ[]): ContentsEntry[] {
   const entries = sections.map((section) => ({ id: sectionId(section.heading), label: section.heading }));
   if (faqs.length > 0) entries.push({ id: "faq-heading", label: "Frequently Asked Questions" });
+  return entries;
+}
 
+/** Jump list for a guide. Every entry repeats a heading already on the page. */
+export default function GuideContents({ heading, entries }: { heading: string; entries: ContentsEntry[] }) {
   return (
     <nav aria-labelledby="contents-heading" className="border border-line bg-paper-raised px-6 py-5">
       <p id="contents-heading" className="label-mono text-accent">
-        In this guide
+        {heading}
       </p>
       <ol className="mt-3 gap-x-8 sm:columns-2">
         {entries.map((entry, index) => (
