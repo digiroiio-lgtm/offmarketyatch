@@ -2,77 +2,22 @@
 
 import LocaleLink from "@/components/LocaleLink";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
+import ThemeSwitcher, { useThemeSync } from "@/components/ThemeSwitcher";
 import { useLocale } from "@/components/LocaleProvider";
 import { t } from "@/lib/i18n";
-import { useEffect, useId, useRef, useState, useSyncExternalStore } from "react";
+import { useEffect, useId, useRef, useState } from "react";
 
 import { track } from "@/lib/analytics";
 import { PRIMARY_NAV } from "@/lib/site";
-
-function ThemeToggle({ dark, onToggle }: { dark: boolean; onToggle: () => void }) {
-  const locale = useLocale();
-  return (
-    <button
-      type="button"
-      role="switch"
-      aria-checked={dark}
-      onClick={onToggle}
-      aria-label={t(locale, dark ? "Switch to light theme" : "Switch to dark theme")}
-      className="flex h-8 w-8 items-center justify-center rounded-[2px] border border-white/15 text-ink-inverse-muted transition-colors hover:border-white/40 hover:text-ink-inverse"
-    >
-      {dark ? (
-        <svg className="h-3.5 w-3.5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-          <path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" />
-        </svg>
-      ) : (
-        <svg
-          className="h-3.5 w-3.5"
-          fill="none"
-          stroke="currentColor"
-          strokeWidth="1.8"
-          strokeLinecap="round"
-          viewBox="0 0 24 24"
-          aria-hidden="true"
-        >
-          <circle cx="12" cy="12" r="4.2" />
-          <path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.5 1.5M17.6 17.6l1.5 1.5M4.9 19.1l1.5-1.5M17.6 6.4l1.5-1.5" />
-        </svg>
-      )}
-    </button>
-  );
-}
-
-function subscribeTheme(onChange: () => void) {
-  const observer = new MutationObserver(onChange);
-  observer.observe(document.documentElement, { attributes: true, attributeFilter: ["class"] });
-  return () => observer.disconnect();
-}
-
-function readTheme() {
-  return document.documentElement.classList.contains("dark");
-}
 
 export default function Header() {
   const locale = useLocale();
   const [mobileOpen, setMobileOpen] = useState(false);
   const [openGroup, setOpenGroup] = useState<string | null>(null);
-  // The theme lives on <html>; subscribe to it so the toggle always mirrors the real state.
-  const dark = useSyncExternalStore(subscribeTheme, readTheme, () => false);
   const navRef = useRef<HTMLDivElement>(null);
   const mobileNavId = useId();
 
-  // Re-apply a stored dark choice after hydration. The pre-paint script in the
-  // root layout does the same, but React can replace the <html> element during
-  // hydration and drop the class; this keeps the explicit choice sticky.
-  useEffect(() => {
-    try {
-      if (localStorage.getItem("theme") === "dark") {
-        document.documentElement.classList.add("dark");
-      }
-    } catch {
-      /* storage blocked — default light theme stays */
-    }
-  }, []);
+  useThemeSync();
 
   // Close the desktop dropdown on outside click or Escape.
   useEffect(() => {
@@ -92,15 +37,6 @@ export default function Header() {
       document.removeEventListener("keydown", onKeyDown);
     };
   }, [openGroup]);
-
-  function toggleTheme() {
-    const isDark = document.documentElement.classList.toggle("dark");
-    try {
-      localStorage.setItem("theme", isDark ? "dark" : "light");
-    } catch {
-      /* storage blocked — the theme still applies for this page view */
-    }
-  }
 
   return (
     <header className="sticky top-0 z-50 border-b border-deal-room-line bg-deal-room">
@@ -129,7 +65,7 @@ export default function Header() {
         </LocaleLink>
 
         <nav
-          className="hidden h-full flex-1 items-center justify-center gap-7 lg:flex"
+          className="hidden h-full flex-1 items-center justify-center gap-7 xl:flex"
           aria-label={t(locale, "Primary navigation")}
         >
           {PRIMARY_NAV.map((group) =>
@@ -182,8 +118,8 @@ export default function Header() {
           )}
         </nav>
 
-        <div className="ml-auto hidden shrink-0 items-center gap-3 lg:flex">
-          <ThemeToggle dark={dark} onToggle={toggleTheme} />
+        <div className="ml-auto hidden shrink-0 items-center gap-3 xl:flex">
+          <ThemeSwitcher />
           <LanguageSwitcher />
           <LocaleLink
             href="/request-private-access"
@@ -196,7 +132,7 @@ export default function Header() {
 
         <button
           type="button"
-          className="ml-auto flex flex-col gap-[5px] p-2 lg:hidden"
+          className="ml-auto flex flex-col gap-[5px] p-2 xl:hidden"
           onClick={() => setMobileOpen((o) => !o)}
           aria-label={t(locale, "Toggle navigation menu")}
           aria-expanded={mobileOpen}
@@ -223,7 +159,7 @@ export default function Header() {
       {mobileOpen && (
         <nav
           id={mobileNavId}
-          className="max-h-[calc(100dvh-68px)] overflow-y-auto border-t border-deal-room-line bg-deal-room px-5 pb-8 pt-4 lg:hidden"
+          className="max-h-[calc(100dvh-68px)] overflow-y-auto border-t border-deal-room-line bg-deal-room px-5 pb-8 pt-4 xl:hidden"
           aria-label={t(locale, "Mobile navigation")}
         >
           {PRIMARY_NAV.map((group) =>
@@ -255,11 +191,13 @@ export default function Header() {
             )
           )}
 
-          <div className="mt-6 flex items-center justify-between">
-            <span className="text-[13px] text-ink-inverse-muted">
-              {t(locale, dark ? "Dark theme" : "Light theme")}
-            </span>
-            <div className="flex items-center gap-3"><LanguageSwitcher /><ThemeToggle dark={dark} onToggle={toggleTheme} /></div>
+          <div className="mt-6">
+            <p className="mb-2 text-[13px] text-ink-inverse-muted">{t(locale, "Theme")}</p>
+            <ThemeSwitcher showLabels />
+          </div>
+          <div className="mt-5 flex items-center justify-between">
+            <span className="text-[13px] text-ink-inverse-muted">{t(locale, "Language")}</span>
+            <LanguageSwitcher />
           </div>
 
           <LocaleLink
