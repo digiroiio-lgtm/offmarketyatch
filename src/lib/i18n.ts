@@ -242,6 +242,8 @@ const MESSAGES: Record<string, Message> = {
   "Dark": { it: "Scuro", de: "Dunkel", fr: "Sombre", ar: "داكن" },
   "Device setting": { it: "Dispositivo", de: "Wie Gerät", fr: "Appareil", ar: "إعداد الجهاز" },
   "Language": { it: "Lingua", de: "Sprache", fr: "Langue", ar: "اللغة" },
+  "In this guide": { it: "In questa guida", de: "In diesem Leitfaden", fr: "Dans ce guide", ar: "في هذا الدليل" },
+  "At a glance": { it: "In sintesi", de: "Auf einen Blick", fr: "En bref", ar: "نظرة سريعة" },
   "Toggle navigation menu": { it: "Apri o chiudi il menu", de: "Navigationsmenü öffnen oder schließen", fr: "Ouvrir ou fermer le menu", ar: "فتح أو إغلاق قائمة التنقل" },
   "By Type & Builder": { it: "Per tipologia e cantiere", de: "Nach Typ und Werft", fr: "Par type et chantier", ar: "حسب النوع وحوض البناء" },
   "International Inventory": { it: "Inventario internazionale", de: "Internationales Angebot", fr: "Inventaire international", ar: "المخزون الدولي" },

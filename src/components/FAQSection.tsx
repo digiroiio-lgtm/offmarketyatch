@@ -22,7 +22,7 @@ export default function FAQSection({
   return (
     <section className="section-tight" aria-labelledby="faq-heading">
       <div className="container-site">
-        <h2 id="faq-heading" className="display mb-8 text-[30px] text-ink sm:text-[34px]">
+        <h2 id="faq-heading" className="display mb-8 scroll-mt-24 text-[30px] text-ink sm:text-[34px]">
           {heading}
         </h2>
         <div className="border-t border-line">

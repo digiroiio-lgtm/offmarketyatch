@@ -8,6 +8,7 @@ import Breadcrumb from "@/components/Breadcrumb";
 import FAQSection from "@/components/FAQSection";
 import DataTable from "@/components/DataTable";
 import FinalCTA from "@/components/FinalCTA";
+import GuideContents, { guideEntries, sectionId } from "@/components/GuideContents";
 import KeyTakeaway from "@/components/KeyTakeaway";
 import OpportunityGrid from "@/components/OpportunityGrid";
 import SourcesNote from "@/components/SourcesNote";
@@ -140,6 +141,9 @@ export default async function ArticlePage(
               <p key={index}>{paragraph}</p>
             ))}
           </div>
+          <div className="container-prose mt-10">
+            <GuideContents heading="In this guide" entries={guideEntries(article.sections, article.faqs)} />
+          </div>
         </div>
 
         {/* AI-citable answers, placed high so answer engines find them first */}
@@ -195,7 +199,9 @@ export default async function ArticlePage(
           <div className="container-prose prose-editorial">
             {article.sections.map((section) => (
               <section key={section.heading}>
-                <h2>{section.heading}</h2>
+                <h2 id={sectionId(section.heading)} className="scroll-mt-24">
+                  {section.heading}
+                </h2>
                 {section.paragraphs.map((paragraph, index) => (
                   <p key={index}>{paragraph}</p>
                 ))}
