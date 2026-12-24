@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 
 import Breadcrumb from "@/components/Breadcrumb";
+import heroPhoto from "@/assets/photos/turquoise-shore.jpg";
 import PageHero from "@/components/PageHero";
 import SchemaOrg from "@/components/SchemaOrg";
 import { breadcrumbSchema, pageMetadata } from "@/lib/seo";
@@ -38,6 +39,8 @@ export default function ContactPage() {
       <Breadcrumb items={[{ label: "Contact" }]} />
 
       <PageHero
+        photo={heroPhoto}
+        photoPosition="object-right"
         eyebrow="Contact"
         h1="Start a confidential conversation."
         standfirst="Acquisition enquiries, private sale discussions and broker cooperation."

@@ -58,7 +58,7 @@ export default function Footer() {
           className="mt-14 border-t border-deal-room-line pt-8"
         >
           <p className="label-mono mb-4 text-accent">{t(locale, "By Type & Builder")}</p>
-          <div className="flex flex-wrap gap-x-7 gap-y-2">
+          <div className="grid grid-cols-2 gap-x-7 gap-y-2.5 sm:flex sm:flex-wrap sm:gap-y-2">
             {TYPE_BUILDER_NAV.map((link) => (
               <LocaleLink
                 key={link.href}
@@ -76,7 +76,7 @@ export default function Footer() {
           className="mt-14 border-t border-deal-room-line pt-8"
         >
           <p className="label-mono mb-4 text-accent">{t(locale, "International Inventory")}</p>
-          <div className="flex flex-wrap gap-x-7 gap-y-2">
+          <div className="grid grid-cols-2 gap-x-7 gap-y-2.5 sm:flex sm:flex-wrap sm:gap-y-2">
             {INTERNATIONAL_NAV.map((link) => (
               <LocaleLink
                 key={link.href}

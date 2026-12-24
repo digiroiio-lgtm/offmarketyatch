@@ -5,6 +5,7 @@ import Breadcrumb from "@/components/Breadcrumb";
 import FAQSection from "@/components/FAQSection";
 import FinalCTA from "@/components/FinalCTA";
 import KeyTakeaway from "@/components/KeyTakeaway";
+import heroPhoto from "@/assets/photos/miami-palms.jpg";
 import PageHero from "@/components/PageHero";
 import SchemaOrg from "@/components/SchemaOrg";
 import PrivateAccessForm from "@/components/forms/PrivateAccessForm";
@@ -65,6 +66,8 @@ export default function FamilyOfficesPage() {
       <Breadcrumb items={[{ label: "Family Offices" }]} />
 
       <PageHero
+        photo={heroPhoto}
+        photoPosition="object-left-bottom"
         eyebrow="Family Offices"
         h1="Yacht acquisition, run as an acquisition."
         standfirst="A defined brief, a target universe, structured diligence and discreet execution."

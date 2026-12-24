@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import Breadcrumb from "@/components/Breadcrumb";
 import FAQSection from "@/components/FAQSection";
 import FinalCTA from "@/components/FinalCTA";
+import heroPhoto from "@/assets/photos/dock-cleat.jpg";
 import PageHero from "@/components/PageHero";
 import SchemaOrg from "@/components/SchemaOrg";
 import { breadcrumbSchema, faqSchema, pageMetadata } from "@/lib/seo";
@@ -49,6 +50,7 @@ export default function OwnerRepresentationPage() {
       <Breadcrumb items={[{ label: "Owner Representation" }]} />
 
       <PageHero
+        photo={heroPhoto}
         eyebrow="For Owners"
         h1="Owner representation, without the public listing."
         standfirst="Control who learns your yacht is available, and when."

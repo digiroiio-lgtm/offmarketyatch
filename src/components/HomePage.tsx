@@ -1,7 +1,10 @@
+import Image from "next/image";
 import LocaleLink from "@/components/LocaleLink";
 
 import FAQSection from "@/components/FAQSection";
 import FinalCTA from "@/components/FinalCTA";
+import coastPhoto from "@/assets/photos/mallorca-coast.jpg";
+import { NauticalIcon } from "@/components/NauticalArt";
 import MarketExplorer from "@/components/MarketExplorer";
 import OpportunityGrid from "@/components/OpportunityGrid";
 import OpportunityTicker from "@/components/OpportunityTicker";
@@ -191,6 +194,13 @@ export default function HomePage() {
               <h2 id="why-heading" className="display text-[34px] text-ink sm:text-[44px]">
                 The best opportunity may never hit the public market.
               </h2>
+              <Image
+                src={coastPhoto}
+                alt=""
+                placeholder="blur"
+                sizes="(min-width: 1024px) 560px, 100vw"
+                className="mt-9 aspect-[16/9] w-full rounded-[2px] object-cover dark:opacity-80"
+              />
             </div>
             <div className="prose-editorial">
               <p>
@@ -316,28 +326,35 @@ export default function HomePage() {
             {[
               {
                 step: "01",
+                icon: "compass" as const,
                 title: "Search",
                 body: "Browse available private opportunities. Every listing is masked to the level its owner has authorised.",
               },
               {
                 step: "02",
+                icon: "flag" as const,
                 title: "Request Access",
                 body: "Tell us what you are looking for, or request detail against a specific reference.",
               },
               {
                 step: "03",
+                icon: "chart" as const,
                 title: "Qualify",
                 body: "We verify buyer requirements against the owner's terms. A person reviews every request.",
               },
               {
                 step: "04",
+                icon: "anchor" as const,
                 title: "Connect",
                 body: "Relevant confidential information or introductions can be provided where authorized.",
               },
             ].map((item) => (
               <li key={item.step} className="bg-paper-raised p-7">
-                <span className="label-mono text-accent">{item.step}</span>
-                <h3 className="mt-4 text-[19px] font-semibold text-ink">{item.title}</h3>
+                <div className="flex items-start justify-between">
+                  <NauticalIcon name={item.icon} />
+                  <span className="label-mono text-accent">{item.step}</span>
+                </div>
+                <h3 className="mt-5 text-[19px] font-semibold text-ink">{item.title}</h3>
                 <p className="mt-3 text-[14.5px] leading-relaxed text-ink-muted">{item.body}</p>
               </li>
             ))}
