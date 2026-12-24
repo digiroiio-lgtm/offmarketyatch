@@ -26,10 +26,10 @@ export default function LanguageSwitcher() {
       aria-label={t(locale, "Select language")}
       value={locale}
       onChange={(event) => changeLanguage(event.target.value as Locale)}
-      className="h-8 max-w-[92px] rounded-[2px] border border-white/15 bg-deal-room px-2 text-[11px] font-semibold text-ink-inverse-muted outline-none hover:border-white/40"
+      className="h-8 max-w-[92px] rounded-[2px] border border-ink-inverse/20 bg-chrome px-2 text-[11px] font-semibold text-ink-inverse-muted outline-none hover:border-ink-inverse/50"
     >
       {OPTIONS.map((option) => (
-        <option key={option.value} value={option.value} className="bg-deal-room text-ink-inverse">
+        <option key={option.value} value={option.value} className="bg-chrome text-ink-inverse">
           {option.label}
         </option>
       ))}

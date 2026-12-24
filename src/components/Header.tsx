@@ -39,7 +39,7 @@ export default function Header() {
   }, [openGroup]);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-deal-room-line bg-deal-room">
+    <header className="sticky top-0 z-50 border-b border-deal-room-line bg-chrome">
       <a
         href="#main"
         className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-3 focus:z-50 focus:rounded-[2px] focus:bg-accent focus:px-4 focus:py-2 focus:text-[12px] focus:font-semibold focus:uppercase focus:tracking-widest focus:text-white"
@@ -56,7 +56,7 @@ export default function Header() {
           className="flex shrink-0 flex-col justify-center leading-none"
           aria-label="OffMarketYacht — home"
         >
-          <span className="text-[15px] font-semibold tracking-[0.14em] text-white sm:text-[16px]">
+          <span className="text-[15px] font-semibold tracking-[0.14em] text-ink-inverse sm:text-[16px]">
             OFF<span className="text-accent">MARKET</span>YACHT
           </span>
           <span className="label-mono mt-[5px] text-ink-inverse-muted">
@@ -75,7 +75,7 @@ export default function Header() {
                   type="button"
                   onClick={() => setOpenGroup((p) => (p === group.label ? null : group.label))}
                   aria-expanded={openGroup === group.label}
-                  className="flex items-center gap-1.5 text-[13px] text-ink-inverse-muted transition-colors hover:text-white"
+                  className="flex items-center gap-1.5 text-[13px] text-ink-inverse-muted transition-colors hover:text-ink-inverse"
                 >
                   {t(locale, group.label)}
                   <svg
@@ -98,7 +98,7 @@ export default function Header() {
                         key={child.href}
                         href={child.href}
                         onClick={() => setOpenGroup(null)}
-                        className="block px-4 py-2.5 text-[13px] text-ink-inverse-muted transition-colors hover:bg-white/5 hover:text-white"
+                        className="block px-4 py-2.5 text-[13px] text-ink-inverse-muted transition-colors hover:bg-ink-inverse/5 hover:text-ink-inverse"
                       >
                         {t(locale, child.label)}
                       </LocaleLink>
@@ -110,7 +110,7 @@ export default function Header() {
               <LocaleLink
                 key={group.href}
                 href={group.href!}
-                className="text-[13px] text-ink-inverse-muted transition-colors hover:text-white"
+                className="text-[13px] text-ink-inverse-muted transition-colors hover:text-ink-inverse"
               >
                 {t(locale, group.label)}
               </LocaleLink>
@@ -124,7 +124,7 @@ export default function Header() {
           <LocaleLink
             href="/request-private-access"
             onClick={() => track("request_access_click", { form: "header" })}
-            className="inline-flex h-9 items-center rounded-[2px] bg-accent px-5 text-[11px] font-semibold uppercase tracking-[0.12em] text-white transition-colors hover:bg-accent-hover"
+            className="inline-flex h-9 items-center rounded-[2px] bg-accent px-5 text-[11px] font-semibold uppercase tracking-[0.12em] text-accent-ink transition-colors hover:bg-accent-hover"
           >
             {t(locale, "Private Access")}
           </LocaleLink>
@@ -139,17 +139,17 @@ export default function Header() {
           aria-controls={mobileNavId}
         >
           <span
-            className={`block h-px w-6 bg-white transition-transform duration-200 ${
+            className={`block h-px w-6 bg-ink-inverse transition-transform duration-200 ${
               mobileOpen ? "translate-y-[6px] rotate-45" : ""
             }`}
           />
           <span
-            className={`block h-px w-6 bg-white transition-opacity duration-200 ${
+            className={`block h-px w-6 bg-ink-inverse transition-opacity duration-200 ${
               mobileOpen ? "opacity-0" : ""
             }`}
           />
           <span
-            className={`block h-px w-6 bg-white transition-transform duration-200 ${
+            className={`block h-px w-6 bg-ink-inverse transition-transform duration-200 ${
               mobileOpen ? "-translate-y-[6px] -rotate-45" : ""
             }`}
           />
@@ -159,7 +159,7 @@ export default function Header() {
       {mobileOpen && (
         <nav
           id={mobileNavId}
-          className="max-h-[calc(100dvh-68px)] overflow-y-auto border-t border-deal-room-line bg-deal-room px-5 pb-8 pt-4 xl:hidden"
+          className="max-h-[calc(100dvh-68px)] overflow-y-auto border-t border-deal-room-line bg-chrome px-5 pb-8 pt-4 xl:hidden"
           aria-label={t(locale, "Mobile navigation")}
         >
           {PRIMARY_NAV.map((group) =>
@@ -172,7 +172,7 @@ export default function Header() {
                       key={child.href}
                       href={child.href}
                       onClick={() => setMobileOpen(false)}
-                      className="py-2 text-[14px] text-ink-inverse-muted transition-colors hover:text-white"
+                      className="py-2 text-[14px] text-ink-inverse-muted transition-colors hover:text-ink-inverse"
                     >
                       {t(locale, child.label)}
                     </LocaleLink>
@@ -184,7 +184,7 @@ export default function Header() {
                 key={group.href}
                 href={group.href!}
                 onClick={() => setMobileOpen(false)}
-                className="block border-b border-deal-room-line py-4 text-[15px] text-white"
+                className="block border-b border-deal-room-line py-4 text-[15px] text-ink-inverse"
               >
                 {t(locale, group.label)}
               </LocaleLink>
@@ -206,7 +206,7 @@ export default function Header() {
               track("request_access_click", { form: "mobile_nav" });
               setMobileOpen(false);
             }}
-            className="mt-5 flex w-full items-center justify-center rounded-[2px] bg-accent px-5 py-3.5 text-[12px] font-semibold uppercase tracking-[0.12em] text-white"
+            className="mt-5 flex w-full items-center justify-center rounded-[2px] bg-accent px-5 py-3.5 text-[12px] font-semibold uppercase tracking-[0.12em] text-accent-ink"
           >
             {t(locale, "Request Private Access")}
           </LocaleLink>

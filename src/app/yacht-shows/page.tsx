@@ -328,7 +328,7 @@ export default function YachtShowsPage() {
               { event: "Dubai", role: "Gulf Mandates", desc: "Gulf principals, sovereign wealth-adjacent buyers, and high-liquidity acquisition mandates." },
             ].map(({ event, role, desc }) => (
               <div key={event} className="rounded-xl border border-deal-room-line bg-deal-room-raised p-5">
-                <p className="mb-1 text-[10px] font-semibold uppercase tracking-widest text-accent/70">{role}</p>
+                <p className="mb-1 text-[10px] font-semibold uppercase tracking-widest text-accent">{role}</p>
                 <h3 className="mb-3 text-base font-bold text-ink-inverse">{event}</h3>
                 <p className="text-xs leading-relaxed text-ink-inverse-muted">{desc}</p>
               </div>

@@ -14,7 +14,7 @@ export default function Footer() {
         <div className="grid gap-12 lg:grid-cols-[1.1fr_3fr]">
           <div>
             <LocaleLink href="/" className="flex flex-col leading-none">
-              <span className="text-[17px] font-semibold tracking-[0.14em] text-white">
+              <span className="text-[17px] font-semibold tracking-[0.14em] text-ink-inverse">
                 OFF<span className="text-accent">MARKET</span>YACHT
               </span>
               <span className="label-mono mt-2 text-ink-inverse-muted">{t(locale, SITE.tagline)}</span>
@@ -25,7 +25,7 @@ export default function Footer() {
             <div className="mt-6 space-y-1.5 text-[14px]">
               <a
                 href={`mailto:${SITE.email}`}
-                className="block transition-colors hover:text-white"
+                className="block transition-colors hover:text-ink-inverse"
               >
                 {SITE.email}
               </a>
@@ -41,7 +41,7 @@ export default function Footer() {
                     <li key={link.href}>
                       <LocaleLink
                         href={link.href}
-                        className="text-[13.5px] transition-colors hover:text-white"
+                        className="text-[13.5px] transition-colors hover:text-ink-inverse"
                       >
                         {t(locale, link.label)}
                       </LocaleLink>
@@ -63,7 +63,7 @@ export default function Footer() {
               <LocaleLink
                 key={link.href}
                 href={link.href}
-                className="text-[13.5px] transition-colors hover:text-white"
+                className="text-[13.5px] transition-colors hover:text-ink-inverse"
               >
                 {t(locale, link.label)}
               </LocaleLink>
@@ -81,7 +81,7 @@ export default function Footer() {
               <LocaleLink
                 key={link.href}
                 href={link.href}
-                className="text-[13.5px] transition-colors hover:text-white"
+                className="text-[13.5px] transition-colors hover:text-ink-inverse"
               >
                 {t(locale, link.label)}
               </LocaleLink>

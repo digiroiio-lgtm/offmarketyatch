@@ -47,10 +47,10 @@ export function Badge({
   const tone = BADGE_TONE[badge] ?? "geo";
   const onDarkClass =
     tone === "status"
-      ? "border-accent/60 text-accent"
+      ? "border-accent-on-deal/60 text-accent-on-deal"
       : tone === "caution"
-        ? "border-lock/60 text-lock"
-        : "border-white/20 text-white/65";
+        ? "border-ink-inverse/25 text-ink-inverse-muted"
+        : "border-ink-inverse/25 text-ink-inverse-muted";
 
   return (
     <span

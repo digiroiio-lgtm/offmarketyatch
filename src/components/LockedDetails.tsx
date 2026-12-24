@@ -40,7 +40,7 @@ export default function LockedDetails({
 
       <ul className="grid gap-px border-b border-deal-room-line bg-deal-room-line sm:grid-cols-2">
         {fields.map((field) => (
-          <li key={field} className="flex items-center gap-3 bg-deal-room px-6 py-4 sm:px-8">
+          <li key={field} className="flex items-center gap-3 bg-deal-room px-6 py-4 sm:px-8 sm:last:odd:col-span-2">
             <svg
               className="h-4 w-4 shrink-0 text-lock"
               fill="none"

@@ -19,7 +19,7 @@ export default function FinalCTA({
   locale?: Locale;
 }) {
   return (
-    <section className="relative overflow-hidden bg-deal-room">
+    <section className="relative surface-dark overflow-hidden bg-deal-room">
       <div aria-hidden="true" className="grid-texture absolute inset-0 opacity-70" />
       <div className="container-site relative py-20 text-center lg:py-28">
         <h2 className="display mx-auto max-w-3xl text-[34px] text-ink-inverse sm:text-[46px]">

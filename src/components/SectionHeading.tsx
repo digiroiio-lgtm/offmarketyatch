@@ -49,7 +49,7 @@ export default function SectionHeading({
         <LocaleLink
           href={linkHref}
           className={`shrink-0 text-[12px] font-semibold uppercase tracking-[0.12em] transition-colors ${
-            onDark ? "text-accent hover:text-white" : "text-accent hover:text-ink"
+            onDark ? "text-accent hover:text-ink-inverse" : "text-accent hover:text-ink"
           }`}
         >
           {linkLabel} →

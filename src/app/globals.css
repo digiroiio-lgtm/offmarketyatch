@@ -20,32 +20,47 @@
   --paper: #f7f6f3;
   --paper-raised: #ffffff;
   --paper-sunken: #efedE8;
-  --deal-room: #0c0f13;
-  --deal-room-raised: #141920;
-  --deal-room-line: #232a33;
+  /* "Deal room" is the brand panel: pale sea-blue in light, near-black in dark. */
+  --deal-room: #e6eef2;
+  --deal-room-raised: #ffffff;
+  --deal-room-line: #c6d5dd;
+  /* Header, mobile menu and sticky bar */
+  --chrome: #ffffff;
 
   /* Ink */
   --ink: #0c0f13;
   --ink-strong: #000000;
   --ink-muted: #5b6672;
   --ink-faint: #626c77;
-  --ink-inverse: #f4f3f0;
-  --ink-inverse-muted: #97a1ad;
+  /* Text on deal-room panels */
+  --ink-inverse: #0f2230;
+  --ink-inverse-muted: #475866;
 
   /* Lines */
   --line: #e2e0da;
   --line-strong: #cfccc4;
 
   /* Accent — burnt copper. Used for action and emphasis only. */
-  --accent: #a85c2c;
-  --accent-hover: #8f4c22;
+  --accent: #9a5024;
+  --accent-hover: #82421c;
   --accent-soft: #f0e3d8;
   --accent-ink: #ffffff;
 
   /* Status — reserved for genuine system state */
-  --signal: #2f7d5f;
+  --signal: #29704f;
   --signal-soft: #e3f0ea;
-  --lock: #7a6a55;
+  --lock: #6f604c;
+
+  /* Yacht profile studies: sky, haze, water and hull */
+  --visual-sky: #f1f6f8;
+  --visual-haze: #d9e6ec;
+  --visual-sea: #a9c3cf;
+  --visual-hull: #17384c;
+  --visual-hull-fill: 0.5;
+  --visual-label: #17384c;
+
+  /* Accent for small text on deal-room panels */
+  --accent-on-deal: #94501f;
 
   --radius: 2px;
   --radius-lg: 4px;
@@ -56,6 +71,7 @@
   --paper-raised: #12171d;
   --paper-sunken: #070a0c;
   --deal-room: #070a0c;
+  --chrome: #070a0c;
   --deal-room-raised: #12171d;
   --deal-room-line: #212832;
 
@@ -77,6 +93,62 @@
   --signal: #52b98d;
   --signal-soft: #10251d;
   --lock: #a08d72;
+
+  --visual-sky: #151b23;
+  --visual-haze: #0d1218;
+  --visual-sea: #06080b;
+  --visual-hull: #ffffff;
+  --visual-hull-fill: 0.14;
+  --visual-label: rgba(255, 255, 255, 0.6);
+
+  --accent-on-deal: #d08750;
+}
+
+/* A panel that stays dark in both themes (closing call to action).
+   It re-points the same tokens locally: navy in light, unchanged in dark. */
+.surface-dark {
+  --paper: #0a0d10;
+  --paper-raised: #12171d;
+  --paper-sunken: #070a0c;
+  --deal-room: #12293a;
+  --chrome: #070a0c;
+  --deal-room-raised: #1a3548;
+  --deal-room-line: #2c4a5e;
+
+  --ink: #eceae5;
+  --ink-strong: #ffffff;
+  --ink-muted: #9aa4b0;
+  --ink-faint: #7d8894;
+  --ink-inverse: #eceae5;
+  --ink-inverse-muted: #b9c6d0;
+
+  --line: #212832;
+  --line-strong: #2d3540;
+
+  --accent: #d08750;
+  --accent-hover: #e09a66;
+  --accent-soft: #2a1f16;
+  --accent-ink: #0a0d10;
+
+  --signal: #52b98d;
+  --signal-soft: #10251d;
+  --lock: #a08d72;
+
+  --visual-sky: #151b23;
+  --visual-haze: #0d1218;
+  --visual-sea: #06080b;
+  --visual-hull: #ffffff;
+  --visual-hull-fill: 0.14;
+  --visual-label: rgba(255, 255, 255, 0.6);
+
+  --accent-on-deal: #d08750;
+  color: var(--ink-inverse);
+}
+.dark .surface-dark {
+  --deal-room: #070a0c;
+  --deal-room-raised: #12171d;
+  --deal-room-line: #212832;
+  --ink-inverse-muted: #9aa4b0;
 }
 
 @theme inline {
@@ -84,6 +156,9 @@
   --color-paper-raised: var(--paper-raised);
   --color-paper-sunken: var(--paper-sunken);
   --color-deal-room: var(--deal-room);
+  --color-accent-ink: var(--accent-ink);
+  --color-chrome: var(--chrome);
+  --color-accent-on-deal: var(--accent-on-deal);
   --color-deal-room-raised: var(--deal-room-raised);
   --color-deal-room-line: var(--deal-room-line);
   --color-ink: var(--ink);
@@ -248,15 +323,15 @@ body {
   border-color: var(--ink);
   background: var(--paper-raised);
 }
-/* For use on deal-room (dark) panels regardless of theme */
+/* Secondary button on deal-room panels */
 .btn-onDark {
   @apply border;
-  border-color: rgba(255, 255, 255, 0.28);
-  color: #f4f3f0;
+  border-color: color-mix(in srgb, var(--ink-inverse) 32%, transparent);
+  color: var(--ink-inverse);
 }
 .btn-onDark:hover {
-  border-color: #f4f3f0;
-  background: rgba(255, 255, 255, 0.07);
+  border-color: var(--ink-inverse);
+  background: color-mix(in srgb, var(--ink-inverse) 7%, transparent);
 }
 .btn-sm {
   @apply px-4 py-2.5 text-[11px];
@@ -326,10 +401,10 @@ select.form-input option {
 .grid-texture {
   background-image: linear-gradient(
       to right,
-      rgba(255, 255, 255, 0.045) 1px,
+      color-mix(in srgb, var(--ink-inverse) 4.5%, transparent) 1px,
       transparent 1px
     ),
-    linear-gradient(to bottom, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+    linear-gradient(to bottom, color-mix(in srgb, var(--ink-inverse) 4.5%, transparent) 1px, transparent 1px);
   background-size: 64px 64px;
 }
 
@@ -378,8 +453,7 @@ html[dir="rtl"] .text-right { text-align: left; }
 html[dir="rtl"] .ml-auto { margin-left: 0 !important; margin-right: auto !important; }
 html[dir="rtl"] .mr-auto { margin-right: 0 !important; margin-left: auto !important; }
 
-/* Small accent text on the always-dark surfaces (header, hero, footer) needs a
-   lighter tone than the light-theme accent to stay readable (WCAG AA). */
+/* Small accent text on deal-room panels needs its own tone to stay readable (WCAG AA). */
 .bg-deal-room .text-accent {
-  color: #d08750;
+  color: var(--accent-on-deal);
 }

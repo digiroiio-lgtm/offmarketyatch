@@ -101,7 +101,7 @@ export default function ThemeSwitcher({ showLabels = false }: { showLabels?: boo
     <div
       role="group"
       aria-label={t(locale, "Theme")}
-      className={`rounded-[2px] border border-white/15 ${showLabels ? "grid grid-cols-3" : "flex shrink-0"}`}
+      className={`rounded-[2px] border border-ink-inverse/20 ${showLabels ? "grid grid-cols-3" : "flex shrink-0"}`}
     >
       {OPTIONS.map((option) => {
         const active = preference === option.value;
@@ -114,9 +114,9 @@ export default function ThemeSwitcher({ showLabels = false }: { showLabels?: boo
             aria-label={label}
             title={label}
             onClick={() => choose(option.value)}
-            className={`flex items-center justify-center gap-2 transition-colors ${
-              showLabels ? "min-h-11 px-2 py-2 text-[13px]" : "h-[30px] w-[30px]"
-            } ${active ? "bg-white/15 text-white" : "text-ink-inverse-muted hover:text-ink-inverse"}`}
+            className={`flex items-center justify-center gap-1.5 transition-colors ${
+              showLabels ? "min-h-11 whitespace-nowrap px-1 py-2 text-[13px]" : "h-[30px] w-[30px]"
+            } ${active ? "bg-ink-inverse/10 text-ink-inverse" : "text-ink-inverse-muted hover:text-ink-inverse"}`}
           >
             <svg
               className="h-3.5 w-3.5 shrink-0"
