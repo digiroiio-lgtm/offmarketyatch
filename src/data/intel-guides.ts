@@ -128,7 +128,7 @@ export const INTEL_GUIDES: Article[] = [
           "Once a suitable yacht is identified, offer, survey, sea trial and closing typically take weeks to a few months, depending on the yacht's location, survey findings and the flag and ownership structure. Finding the right yacht privately can take longer than the transaction itself.",
       },
     ],
-    related: ["how-to-buy-a-superyacht", "buying-a-refitted-superyacht", "off-market-yacht-confidentiality"],
+    related: ["how-to-buy-a-superyacht", "buying-a-refitted-superyacht", "buying-a-pre-owned-feadship", "off-market-yacht-confidentiality"],
     inventoryLinks: [
       { href: "/lurssen-yachts-for-sale", label: "Lürssen yachts for sale" },
       { href: "/mega-yachts-for-sale", label: "Mega yachts for sale" },
@@ -263,7 +263,7 @@ export const INTEL_GUIDES: Article[] = [
           "No. The identity of a masked yacht is shared only with a qualified buyer, under a non-disclosure agreement and the owner's terms.",
       },
     ],
-    related: ["buying-a-refitted-superyacht", "how-to-buy-a-superyacht", "yacht-survey-and-sea-trial-explained"],
+    related: ["buying-a-refitted-superyacht", "how-to-buy-a-superyacht", "buying-a-pre-owned-lurssen", "yacht-survey-and-sea-trial-explained"],
     inventoryLinks: [
       { href: "/feadship-yachts-for-sale", label: "Feadship yachts for sale" },
       { href: "/superyachts-for-sale", label: "Superyachts for sale" },
@@ -398,7 +398,7 @@ export const INTEL_GUIDES: Article[] = [
           "No. The identity of a masked yacht is disclosed only to a qualified buyer, under a non-disclosure agreement and the owner's terms.",
       },
     ],
-    related: ["how-to-buy-a-10-million-dollar-yacht", "buying-a-refitted-superyacht", "yacht-survey-and-sea-trial-explained"],
+    related: ["how-to-buy-a-10-million-dollar-yacht", "buying-a-refitted-superyacht", "buying-a-pre-owned-feadship", "yacht-survey-and-sea-trial-explained"],
     inventoryLinks: [
       { href: "/benetti-yachts-for-sale", label: "Benetti yachts for sale" },
       { href: "/superyachts-for-sale", label: "Superyachts for sale" },
