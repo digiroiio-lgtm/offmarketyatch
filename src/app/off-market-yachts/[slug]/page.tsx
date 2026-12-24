@@ -5,6 +5,7 @@ import { notFound, permanentRedirect } from "next/navigation";
 import { BadgeRow } from "@/components/Badge";
 import Breadcrumb from "@/components/Breadcrumb";
 import FAQSection, { type FAQ } from "@/components/FAQSection";
+import YachtGlance from "@/components/YachtGlance";
 import FinalCTA from "@/components/FinalCTA";
 import LockedDetails from "@/components/LockedDetails";
 import OpportunityGrid from "@/components/OpportunityGrid";
@@ -301,6 +302,8 @@ export default async function OpportunityDetailPage(
           </div>
         </div>
       </section>
+
+      <YachtGlance specs={specs} />
 
       {isPotential && (
         <section className="border-b border-line bg-paper-sunken">
