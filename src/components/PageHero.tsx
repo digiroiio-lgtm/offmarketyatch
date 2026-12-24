@@ -1,3 +1,6 @@
+import type { StaticImageData } from "next/image";
+
+import { HeroArt, HeroPhoto, WaveEdge } from "@/components/NauticalArt";
 import LocaleLink from "@/components/LocaleLink";
 import { t, type Locale } from "@/lib/i18n";
 
@@ -11,6 +14,8 @@ export default function PageHero({
   secondaryCtaLabel,
   secondaryCtaHref,
   locale = "en",
+  photo,
+  photoPosition,
 }: {
   eyebrow?: string;
   h1: string;
@@ -20,17 +25,20 @@ export default function PageHero({
   secondaryCtaLabel?: string;
   secondaryCtaHref?: string;
   locale?: Locale;
+  /** Mood photograph; without one the hero carries the compass rose. */
+  photo?: StaticImageData;
+  photoPosition?: string;
 }) {
   return (
     <section className="relative overflow-hidden bg-deal-room">
       <div aria-hidden="true" className="grid-texture absolute inset-0" />
-      <div className="container-site relative py-16 lg:py-20">
+      <div className="container-site relative z-10 pb-10 pt-16 lg:pb-24 lg:pt-20">
         {eyebrow && <p className="label-mono text-accent">{eyebrow && t(locale, eyebrow)}</p>}
-        <h1 className="display mt-6 max-w-4xl text-[38px] text-ink-inverse sm:text-[50px]">
+        <h1 className="display mt-6 max-w-4xl text-[38px] text-ink-inverse sm:text-[50px] lg:max-w-[600px]">
           {t(locale, h1)}
         </h1>
         {standfirst && (
-          <p className="mt-5 max-w-2xl text-[18px] leading-relaxed text-ink-inverse-muted">
+          <p className="mt-5 max-w-2xl text-[18px] lg:max-w-[520px] leading-relaxed text-ink-inverse-muted">
             {standfirst && t(locale, standfirst)}
           </p>
         )}
@@ -45,6 +53,8 @@ export default function PageHero({
           )}
         </div>
       </div>
+      {photo ? <HeroPhoto src={photo} position={photoPosition} /> : <HeroArt />}
+      <WaveEdge />
     </section>
   );
 }

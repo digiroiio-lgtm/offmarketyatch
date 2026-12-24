@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import heroPhoto from "@/assets/photos/mooring-post.jpg";
+import { HeroPhoto, WaveEdge } from "@/components/NauticalArt";
 import LocaleLink from "@/components/LocaleLink";
 
 import AnswerBlock from "@/components/AnswerBlock";
@@ -63,18 +65,20 @@ export default function SellPrivatelyPage() {
 
       <section className="relative overflow-hidden bg-deal-room">
         <div aria-hidden="true" className="grid-texture absolute inset-0" />
-        <div className="container-site relative py-16 lg:py-24">
+        <div className="container-site relative z-10 pb-10 pt-16 lg:pb-28 lg:pt-24">
           <p className="label-mono text-accent">Considering Selling Your Yacht?</p>
           <h1 className="display mt-6 max-w-3xl text-[44px] text-ink-inverse sm:text-[60px]">
             Sell quietly.
           </h1>
-          <p className="mt-6 max-w-2xl text-[18px] leading-relaxed text-ink-inverse-muted">
+          <p className="mt-6 max-w-2xl text-[18px] leading-relaxed text-ink-inverse-muted lg:max-w-[520px]">
             Explore buyer demand without immediately placing your yacht on the public market.
           </p>
           <LocaleLink href="#enquiry" className="btn-primary mt-9">
             Discuss a Private Sale
           </LocaleLink>
         </div>
+        <HeroPhoto src={heroPhoto} position="object-right" />
+        <WaveEdge />
       </section>
 
       <section className="section-tight">

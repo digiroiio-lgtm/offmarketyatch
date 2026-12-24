@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { HeroArt, WaveEdge } from "@/components/NauticalArt";
 import LocaleLink from "@/components/LocaleLink";
 
 import Breadcrumb from "@/components/Breadcrumb";
@@ -44,17 +45,19 @@ export default function IntelligenceHub() {
 
       <section className="relative overflow-hidden bg-deal-room">
         <div aria-hidden="true" className="grid-texture absolute inset-0" />
-        <div className="container-site relative py-16 lg:py-20">
+        <div className="container-site relative z-10 py-16 lg:py-20">
           <p className="label-mono text-accent">Private Market Intelligence</p>
-          <h1 className="display mt-6 max-w-3xl text-[38px] text-ink-inverse sm:text-[52px]">
+          <h1 className="display mt-6 max-w-3xl text-[38px] lg:max-w-[600px] text-ink-inverse sm:text-[52px]">
             How the private yacht market actually works.
           </h1>
-          <p className="mt-6 max-w-2xl text-[18px] leading-relaxed text-ink-inverse-muted">
+          <p className="mt-6 max-w-2xl lg:max-w-[540px] text-[18px] leading-relaxed text-ink-inverse-muted">
             Written for buyers who want to understand the mechanics before committing capital.
             No sales copy, no invented statistics, and an explicit note wherever the honest
             answer is that the data does not exist.
           </p>
         </div>
+        <HeroArt />
+        <WaveEdge />
       </section>
 
       <section className="section">

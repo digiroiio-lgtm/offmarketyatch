@@ -58,6 +58,7 @@
   --visual-hull: #17384c;
   --visual-hull-fill: 0.5;
   --visual-label: #17384c;
+  --chart-land: #f7f6f3;
 
   /* Accent for small text on deal-room panels */
   --accent-on-deal: #94501f;
@@ -100,6 +101,7 @@
   --visual-hull: #ffffff;
   --visual-hull-fill: 0.14;
   --visual-label: rgba(255, 255, 255, 0.6);
+  --chart-land: #161d25;
 
   --accent-on-deal: #d08750;
 }
@@ -406,6 +408,16 @@ select.form-input option {
     ),
     linear-gradient(to bottom, color-mix(in srgb, var(--ink-inverse) 4.5%, transparent) 1px, transparent 1px);
   background-size: 64px 64px;
+}
+
+/* Lets the chart dissolve into the hero instead of ending on a hard edge */
+.hero-art-fade {
+  mask-image: linear-gradient(to bottom, transparent, #000 25%);
+}
+@media (min-width: 64rem) {
+  .hero-art-fade {
+    mask-image: linear-gradient(to right, transparent, #000 38%);
+  }
 }
 
 /* ─── Motion ──────────────────────────────────────────────────────────────── */

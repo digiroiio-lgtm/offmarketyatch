@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import LocaleLink from "@/components/LocaleLink";
 import HomePage from "@/components/HomePage";
+import { HeroArt, WaveEdge } from "@/components/NauticalArt";
+import { chartRegionFor } from "@/data/nautical-charts";
 import { isLocale, SUPPORTED_LOCALES } from "@/lib/i18n";
 import { localizedPageMetadata } from "@/lib/seo";
 import { translateReactTree } from "@/lib/translate-tree";
@@ -106,12 +108,12 @@ export default async function LandingRoute(props: PageProps<"/[landing]">) {
       {/* Hero */}
       <section className="relative overflow-hidden bg-deal-room">
         <div aria-hidden="true" className="grid-texture absolute inset-0" />
-        <div className="container-site relative py-16 lg:py-20">
+        <div className="container-site relative z-10 pb-10 pt-16 lg:pb-24 lg:pt-20">
           <p className="label-mono text-accent">Private Market Access</p>
-          <h1 className="display mt-6 max-w-4xl text-[38px] text-ink-inverse sm:text-[52px]">
+          <h1 className="display mt-6 max-w-4xl text-[38px] text-ink-inverse sm:text-[52px] lg:max-w-[600px]">
             {page.h1}
           </h1>
-          <p className="mt-5 max-w-2xl text-[18px] leading-relaxed text-ink-inverse-muted">
+          <p className="mt-5 max-w-2xl text-[18px] leading-relaxed text-ink-inverse-muted lg:max-w-[540px]">
             {page.standfirst}
           </p>
           <div className="mt-9 flex flex-wrap gap-3">
@@ -127,6 +129,8 @@ export default async function LandingRoute(props: PageProps<"/[landing]">) {
             </LocaleLink>
           </div>
         </div>
+        <HeroArt region={chartRegionFor(page.slug)} />
+        <WaveEdge />
       </section>
 
       {/* Unique editorial intro */}

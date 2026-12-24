@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 
 import Breadcrumb from "@/components/Breadcrumb";
 import FinalCTA from "@/components/FinalCTA";
+import heroPhoto from "@/assets/photos/greek-bay.jpg";
 import PageHero from "@/components/PageHero";
 import SchemaOrg from "@/components/SchemaOrg";
 import { breadcrumbSchema, pageMetadata } from "@/lib/seo";
@@ -21,6 +22,7 @@ export default function AboutPage() {
       <Breadcrumb items={[{ label: "About" }]} />
 
       <PageHero
+        photo={heroPhoto}
         eyebrow="About"
         h1="The private side of the yacht market."
         standfirst="A confidential acquisition platform, not a listing site."
