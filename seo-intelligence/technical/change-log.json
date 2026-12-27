@@ -123,6 +123,70 @@
       "status": "merged (owner-approved); inactive until env vars set",
       "deploy": "success",
       "smoke": "site 200"
+    },
+    {
+      "date": "2026-12-24",
+      "pr": 50,
+      "title": "Internal links to under-linked pages",
+      "status": "merged (owner-approved)",
+      "deploy": "success",
+      "smoke": "site 200"
+    },
+    {
+      "date": "2026-12-24",
+      "pr": 51,
+      "title": "Luxury yachts page FAQs + links",
+      "status": "merged (owner-approved)",
+      "deploy": "success",
+      "smoke": "site 200"
+    },
+    {
+      "date": "2026-12-24",
+      "pr": 52,
+      "title": "Design sprint 1: light theme default",
+      "status": "merged (owner-approved)",
+      "deploy": "success",
+      "smoke": "site 200"
+    },
+    {
+      "date": "2026-12-24",
+      "pr": 53,
+      "title": "Three-way theme choice, header overflow fix",
+      "status": "merged (owner-approved)",
+      "deploy": "success",
+      "smoke": "site 200"
+    },
+    {
+      "date": "2026-12-24",
+      "pr": 54,
+      "title": "Design sprint 2: light surfaces, AA contrast",
+      "status": "merged (owner-approved)",
+      "deploy": "success",
+      "smoke": "site 200"
+    },
+    {
+      "date": "2026-12-24",
+      "pr": 55,
+      "title": "Design sprint 3: charts, icons, photos",
+      "status": "merged (owner-approved)",
+      "deploy": "success",
+      "smoke": "site 200"
+    },
+    {
+      "date": "2026-12-24",
+      "pr": 56,
+      "title": "Design sprint 4a: guide contents, listing summary",
+      "status": "merged (owner-approved)",
+      "deploy": "success",
+      "smoke": "site 200"
+    },
+    {
+      "date": "2026-12-24",
+      "pr": 57,
+      "title": "Two guides: yachts for sale by owner, selling privately",
+      "status": "merged (owner-approved)",
+      "deploy": "success",
+      "smoke": "site 200"
     }
   ]
 }
