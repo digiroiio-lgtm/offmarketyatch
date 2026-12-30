@@ -19,7 +19,7 @@
       "title": "Next 16 typegen: `tsc --noEmit` fails on clean checkout until `next build` generates PageProps/RouteContext types",
       "action": "Run tsc after build in QA order",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-27"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "tech-003",
@@ -27,7 +27,7 @@
       "severity": "minor",
       "title": "2 unused-var lint warnings in public/omy-ga4-values.js (analytics file, out of auto-fix scope)",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-27"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "tech-004",
@@ -54,17 +54,18 @@
       "title": "Lead notifications: Formspree sends submissions to Spam folder (root cause found 2026-12-22)",
       "action": "Owner: review Formspree Spam (23), mark real leads Not spam, loosen spam filter; set RESEND_API_KEY, LEAD_NOTIFY_TO, LEAD_NOTIFY_FROM in Vercel and redeploy; then AOGE sends a test lead. PR #48 merged.",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-27"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "tech-007",
-      "status": "new",
+      "status": "unchanged",
       "severity": "major",
       "title": "German pages lost all Search Console impressions (174 on 11 Dec -> 0 from 20 Dec); no on-site defect found",
       "action": "Owner: URL Inspection in Search Console for /de, /de/megayacht-kaufen, /de/luxusyacht-kaufen; report coverage status. No code change without that evidence.",
       "likely_cause": "inference: December core update on pages published 6 Dec",
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27"
+      "last_seen": "2026-12-30",
+      "note": "first sign of return: /de/was-kostet-eine-yacht 3 impressions 26-28 Dec"
     }
   ]
 }
