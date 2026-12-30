@@ -41,6 +41,34 @@
           "merge_sha": "d0027fa",
           "live_verified": "2026-12-24: 7 URLs 200, new sections live (EN + /de/megayacht-kaufen)",
           "review_window": "2027-01-04..2027-02-01"
+        },
+        {
+          "pr": 58,
+          "status": "draft",
+          "date": "2026-12-30",
+          "scope": "$10M guide metaTitle + metaDescription only (owner request 2026-12-24, after window end 2026-12-29)",
+          "before": {
+            "title": "$10 Million Yacht: Size, Crew, Running Costs & How to Buy"
+          },
+          "after": {
+            "title": "10 Million Dollar Yachts: Size, Crew, Costs & How to Buy"
+          },
+          "evidence": {
+            "2026-11-30..12-27": {
+              "clicks": 4,
+              "impr": 435,
+              "ctr": 0.0092,
+              "pos": 15.8
+            },
+            "2026-11-02..11-29": {
+              "clicks": 2,
+              "impr": 537,
+              "ctr": 0.0037,
+              "pos": 14.4
+            },
+            "top_query": "10 million dollar yachts 78 impr pos 16"
+          },
+          "window_days": "28-56 from merge"
         }
       ]
     }
