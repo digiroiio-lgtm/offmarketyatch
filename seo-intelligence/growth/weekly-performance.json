@@ -253,6 +253,51 @@
       },
       "notes": "Bot traffic from Singapore continues (no block applied yet). 7d impressions halved, avg pos 50->59: holiday/long-tail fade, small sample.",
       "limitations": "low volume; no lead DB; no AI visibility measurement"
+    },
+    {
+      "date": "2026-12-30",
+      "gsc_7d": {
+        "period": "12-23..12-29",
+        "clicks": 5,
+        "impressions": 2643,
+        "ctr": 0.0019,
+        "position": 56.5,
+        "prev": {
+          "clicks": 5,
+          "impressions": 2173,
+          "ctr": 0.0023,
+          "position": 58.8
+        }
+      },
+      "gsc_28d": {
+        "period": "12-02..12-29",
+        "clicks": 34,
+        "impressions": 12808,
+        "ctr": 0.0027,
+        "position": 51.0,
+        "prev": {
+          "clicks": 25,
+          "impressions": 8557,
+          "ctr": 0.0029,
+          "position": 46.4
+        }
+      },
+      "ga4_28d_sessions": {
+        "direct": 136,
+        "organic_search": 64,
+        "ai_assistant": 16
+      },
+      "direct_engaged": 10,
+      "ga4_events_28d": {
+        "view_request_access": 39,
+        "request_access_click": 23,
+        "request_access_started": 8,
+        "request_access_completed": 5,
+        "generate_lead": 5
+      },
+      "ga4_key_events": 0,
+      "notes": "Singapore bot absent from top countries in last 14d (US 19, TR 5, DE 4): spike appears to have stopped (cause unverified: block applied or bot left). Direct 28d still inflated by earlier bot sessions. 10M guide pos 15.9 (was 13-14).",
+      "limitations": "low volume; no lead DB; no AI visibility measurement"
     }
   ]
 }

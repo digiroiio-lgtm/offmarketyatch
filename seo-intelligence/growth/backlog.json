@@ -77,7 +77,7 @@
       "impact": "medium",
       "effort": "low",
       "risk": "low",
-      "status": "open - owner: GA4 exclusion + Vercel bot protection"
+      "status": "monitor - SG bot not seen in last 14d (12-30); cause unverified"
     }
   ]
 }
