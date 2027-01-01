@@ -29,7 +29,7 @@
       "score": 72,
       "effort": "medium",
       "risk": "low",
-      "status": "largely delivered by PR #31/#41/#42 (5M/10M/25M guides); measure to 2026-12-29/2027-01-05, no new work",
+      "status": "measured: window closed, no measurable 10M gain (pos ~14-17, core update blurs); #41/#42 window to 2027-01-05; no new pages",
       "source_task": "competitive",
       "impact": "medium",
       "confidence": "medium"
@@ -51,7 +51,7 @@
       "score": 64,
       "effort": "medium",
       "risk": "low",
-      "status": "open - head page 'off market yachts for sale' unstable pos 15-32",
+      "status": "open - head page pos 32 (30 impr/28d); new private-sale guides (PR #57) need measurement before more work",
       "source_task": "competitive",
       "impact": "medium",
       "confidence": "medium"
@@ -132,5 +132,5 @@
       "status": "open - owner"
     }
   ],
-  "updated_at": "2026-12-18"
+  "updated_at": "2027-01-01"
 }

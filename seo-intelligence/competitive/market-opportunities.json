@@ -69,5 +69,20 @@
       "status": "open",
       "source_task": "competitive"
     }
-  ]
+  ],
+  "verified_facts_2027-01-01": [
+    {
+      "fact": "Jan-Nov 2026 pre-owned 24m+ sales value USD 6.08bn vs 6.66bn (N&J, company-reported); 574 yachts 79ft+ sold (+5 units)",
+      "confidence": "secondary, unverified"
+    },
+    {
+      "fact": "BOATPro: ~500 superyachts sold YTD Nov 2026 (EUR 7.6bn); Boat International roundup: 557 yachts 24m+ sold in 2026 as of 22 Dec",
+      "confidence": "snippet only"
+    },
+    {
+      "fact": "Denison: 416 superyachts sold Jan-Sep 2026 (+13%); IYC 80ft+ 675 yachts first 9 months (-9%, USD 7.3bn)",
+      "confidence": "company-reported; thresholds differ"
+    }
+  ],
+  "note_2027-01-01": "Units roughly flat to up, value down: volume-vs-value conflict between sources (thresholds/currency differ). Use as direction, not as a number to publish."
 }

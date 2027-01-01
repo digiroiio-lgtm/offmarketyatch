@@ -20,6 +20,18 @@
         "No new off-market buyer-advisory entrant with 2026 launch found"
       ],
       "serp_offmarketyacht_present": "0 of 8 queries (tool order, not live Google)"
+    },
+    {
+      "date": "2027-01-01",
+      "method": "WebSearch snippets only; competitor hosts blocked",
+      "changes": [
+        "No confirmed competitor news dated 2026-12-18 or later (search index thin after mid-Dec)",
+        "IYC ownership headline (Al Seer Marine, 2026-12-14) and Peninsula acquisition (Sep 2026) remain single-sourced/unverified",
+        "AI-assistant discovery: YachtWorld, Boat Trader, Denison (ChatGPT apps) and YATCO AI assistant already live; no new launches",
+        "No new off-market buyer-advisory entrant with 2026 launch confirmed (Elliman Yachts Mar 2026 pre-window)",
+        "Calculator SERP unchanged: only consumer/ownership-cost calculators (Yachtway, LuxCalculator, Sailo); no superyacht-broker calculator"
+      ],
+      "serp_offmarketyacht_present": "0 of 8 queries (tool order, not live Google)"
     }
   ]
 }
