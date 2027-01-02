@@ -105,6 +105,16 @@
         "Indexability & sitemaps": -2
       },
       "notes": "NO MATERIAL CHANGE. tech-007: only /de/was-kostet-eine-yacht has impressions (3, 26-28 Dec, pos 10.7); other German pages 0; index status unverified. GSC daily 456/458/429 (26-28 Dec), avg position 54.1 on 28 Dec (best since 15 Dec), 2 clicks. 10M guide pos 14.4 (26-28 Dec, 26 impr) vs 14.2 (1-7 Dec); #42 link-support window closed 29 Dec: no measurable gain, confounded by core update. New guides (#57): 0 impressions."
+    },
+    {
+      "date": "2027-01-02",
+      "score": 99.5,
+      "previous": 98,
+      "scope": "no commits on main since 554b858; lint/tsc/build/confidentiality/i18n/intel/research; local crawl 155 URLs (crawler rewritten after container reset: status,title,desc,canonical,noindex,h1,og,ld,alt,hreflang reciprocity,links); live sample 10/10 200; GSC to 31 Dec",
+      "deductions": {
+        "Indexability & sitemaps": -0.5
+      },
+      "notes": "NO MATERIAL CHANGE on site. tech-007 downgraded major->minor: 4 German pages served in Google again 29-31 Dec (luerssen, luxusyacht, megayacht, was-kostet; 1 impression each), so they are indexed; volume still near zero. New buyer guide (#57) first 3 impressions (pos 79); seller guide 0. GSC 395/418/404 per day (29-31 Dec), 4 clicks in 3 days. Confidentiality audit needs build output first (run after build)."
     }
   ]
 }
