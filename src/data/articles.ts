@@ -1274,9 +1274,9 @@ export const ALL_ARTICLES: Article[] = [
   {
     slug: "how-to-buy-a-10-million-dollar-yacht",
     title: "10 Million Dollar Yachts: What $10M Buys and How to Buy One",
-    metaTitle: "$10 Million Yacht: Size, Crew, Running Costs & How to Buy",
+    metaTitle: "10 Million Dollar Yachts: Size, Crew, Costs & How to Buy",
     metaDescription:
-      "A $10 million yacht is typically 110–140 ft with 5–8 crew and about $1M a year to run. What each budget buys, compared in one table, and how to buy.",
+      "What does a 10 million dollar yacht buy? Typically 110–140 ft, 5–8 crew and about $1M a year to run. Compare budgets and see how to buy one.",
     standfirst: "What the money buys, and what the ownership actually involves.",
     cluster: "Buying",
     hub: "budget",
